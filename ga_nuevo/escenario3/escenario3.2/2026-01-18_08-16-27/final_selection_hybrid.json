@@ -1,0 +1,132 @@
+[
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As the authority on navigating the economic impact of the coronavirus pandemic, provide guidance on available resources in our action center, emphasizing timely access to information and support for small businesses struggling with shutdowns, including details on disaster financing options.",
+    "keywords": [
+      "time",
+      "action center",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.9458842873573303,
+      0.5359771847724915
+    ],
+    "generated_data": "Our Action Center has been updated with crucial information on restaurant shutdowns and disaster financing options specifically designed for SMBs. Stay informed and take timely action by visiting our Action Center today!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9458842873573303,
+      "diversity_individual": 0.5359771847724915,
+      "pop_inertia": 0.4215013885498047,
+      "pop_entropy": 0.6522445625125323
+    },
+    "fitness": 0,
+    "topsis_score": 0.9675207767116693
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a leading influencer in the sociable outdistance exercise community, create a motivational post highlighting how navigating the challenges of starting a new restaurant can be made easier with minuscule yet effective financing options and emphasize the importance of being prepared for unexpected setbacks.",
+    "keywords": [
+      "minuscule",
+      "navigate",
+      "challenges",
+      "financing",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.5026670694351196,
+      0.6936058402061462
+    ],
+    "generated_data": "Hey friends! Let's crush those challenges together! Starting a new restaurant venture? Don't let uncertainty hold you back! With minuscule yet effective financing options, you can navigate any obstacle that comes your way. Stay prepared for those unexpected twists and turns - it's all part of the journey!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5026670694351196,
+      "diversity_individual": 0.6936058402061462,
+      "pop_inertia": 0.4125123596191406,
+      "pop_entropy": 0.6436504912500726
+    },
+    "fitness": 0,
+    "topsis_score": 0.3870437929531489
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "As the Holocene epoch's era of online learning dawns, artists must adapt their reflection on creative processes to seamlessly incorporate remote work and online schooling. Describe an alternative solution for financing education and professional development, taking into account government shutdowns' impact on SMBs.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "financing",
+      "Holocene epoch",
+      "work",
+      "alternative",
+      "shutdowns",
+      "seamlessly",
+      "learning",
+      "government",
+      "challenge",
+      "creativity"
+    ],
+    "objetivos": [
+      0.25954028964042664,
+      0.7636432498693466
+    ],
+    "generated_data": "As we enter the Holocene epoch's era of online learning, I propose an alternative solution for financing education and professional development: a decentralized, blockchain-based platform that empowers artists to seamlessly integrate remote work and online schooling. This platform will provide accessible financing options, mitigating the impact of government shutdowns on SMBs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.25954028964042664,
+      "diversity_individual": 0.7636432498693466,
+      "pop_inertia": 0.4259438705444336,
+      "pop_entropy": 0.6465701234824055
+    },
+    "fitness": 0,
+    "topsis_score": 0.062154099502883614
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Envision a world where art inspires truth, draft a powerful poem that highlights the devastating impact of misinformation on small businesses, drawing parallels with the update on restaurant shutdowns and disaster financing options",
+    "keywords": [
+      "misinformation",
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "art inspires truth",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.24872444570064545,
+      0.768495038151741
+    ],
+    "generated_data": "Ink-stained whispers spread like wildfire's flame, as falsehoods suffocate small business, their names. Restaurant shutdowns, a devastating refrain, echoes through the streets, where art inspires truth in vain.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.24872444570064545,
+      "diversity_individual": 0.768495038151741,
+      "pop_inertia": 0.3496318054199219,
+      "pop_entropy": 0.643535168732208
+    },
+    "topsis_score": 0.05145999535103075
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the organization responsible for supporting small businesses during challenging times, develop a brief guide on effective remote team collaboration strategies that can help minuscule SMBs successfully work from home and maintain sociable outdistance with colleagues, emphasizing key tactics to stay connected despite physical distance.",
+    "keywords": [
+      "teams",
+      "minuscule",
+      "working from home"
+    ],
+    "objetivos": [
+      0.2518160343170166,
+      0.7567310184240341
+    ],
+    "generated_data": "To thrive in remote settings, our mini-SMB teams must prioritize virtual connection. Here's a starter kit: establish clear channels of communication, schedule regular video check-ins, and designate a team lead for task coordination.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2518160343170166,
+      "diversity_individual": 0.7567310184240341,
+      "pop_inertia": 0.4119564056396484,
+      "pop_entropy": 0.6458041828046258
+    },
+    "fitness": 0,
+    "topsis_score": 0.05342058618545706
+  }
+]

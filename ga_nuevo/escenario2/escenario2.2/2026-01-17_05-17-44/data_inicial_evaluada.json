@@ -1,0 +1,2676 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a frustrated social media post about the current state of online discussions regarding the COVID-19 vaccination campaign from your perspective as someone struggling with depression and anxiousness during quarantine, acknowledging that others are concerned but also feeling overwhelmed by the constant stream of updates.",
+    "keywords": [
+      "covid",
+      "vaccination",
+      "quarantine",
+      "anxiousness",
+      "depression",
+      "online discussions",
+      "concerned",
+      "overwhelmed"
+    ],
+    "objetivos": [
+      0.6880857944488525,
+      0.40169787406921387
+    ],
+    "generated_data": "I'm at my wit's end with all the online debates about the COVID-19 vaccine. I get it, people are concerned, but can't we just take a deep breath and focus on getting through this quarantine together? As someone struggling with depression and anxiousness, the constant stream of updates is overwhelming me.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6880857944488525,
+      "diversity_individual": 0.40169787406921387,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "From the perspective of a frontline healthcare worker, describe how the COVID-19 pandemic's economic impact affects patients' mental health and daily routines.",
+    "keywords": [
+      "economic",
+      "impact",
+      "covid 19",
+      "mental health",
+      "daily routines",
+      "frontline",
+      "healthcare",
+      "pandemic",
+      "patients",
+      "perspective"
+    ],
+    "objetivos": [
+      0.4884524941444397,
+      0.4368312954902649
+    ],
+    "generated_data": "As a frontline healthcare worker, I've seen firsthand how the economic impact of COVID-19 has taken a toll on patients' mental health. With job losses and financial struggles, anxiety and depression have become increasingly common. Patients are struggling to maintain their daily routines, leading to feelings of isolation and despair. As healthcare providers, it's crucial we prioritize patient mental health support during this pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4884524941444397,
+      "diversity_individual": 0.4368312954902649,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Addressing the mental health concerns of individuals affected by quarantine, outline a comprehensive approach to COVID-19 testing and tracing that prioritizes empathy and support.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "mental health",
+      "quarantine",
+      "empathy",
+      "support"
+    ],
+    "objetivos": [
+      0.6361143589019775,
+      0.355474054813385
+    ],
+    "generated_data": "During this pandemic, we acknowledge the immense emotional toll of quarantine on individuals. Our comprehensive approach to COVID-19 testing and tracing will prioritize empathy and support, recognizing the interplay between mental health and effective public health measures. We'll ensure seamless access to resources, hotlines, and online forums for those affected, fostering a sense of community and understanding.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6361143589019775,
+      "diversity_individual": 0.355474054813385,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Paint a poignant portrait of your struggles with depression amidst the pandemic's constraints, weaving in the anxiety-inducing effects of social media.",
+    "keywords": [
+      "pandemic",
+      "depression",
+      "anxiety",
+      "social media",
+      "struggles",
+      "constraints",
+      "effects"
+    ],
+    "objetivos": [
+      0.53373783826828,
+      0.5188974738121033
+    ],
+    "generated_data": "As an artist, I've always found solace in my craft, but this pandemic has amplified my struggles with depression, as the void left by cancelled projects and routines drives me to avoid the constant barrage of corona-related updates on social media. The anxiety of keeping up appearances online is suffocating, making it hard to breathe, let alone create.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.53373783826828,
+      "diversity_individual": 0.5188974738121033,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Capture the struggles of a creative stuck at home during quarantine, with feelings of isolation and frustration, mirroring the reference text's emotional tone.",
+    "keywords": [
+      "stuck",
+      "home",
+      "quarantine",
+      "isolation",
+      "frustration",
+      "creative",
+      "reference",
+      "text",
+      "emotional",
+      "tone"
+    ],
+    "objetivos": [
+      0.5820887088775635,
+      0.5486809015274048
+    ],
+    "generated_data": "I'm stuck in this creative rut, feeling suffocated by the isolation of quarantine. My usual sources of inspiration are silenced, leaving me frustrated and disconnected from my art - a constant reminder that my work is stagnant and my passion is dwindling.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5820887088775635,
+      "diversity_individual": 0.5486809015274048,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "social distancing practices",
+    "prompt": "Openly share your personal experience with struggling during this pandemic, highlighting how changes in daily routine and excessive Corona-related messages are affecting mental health. Write from a relatable tone as if sharing with your followers.",
+    "keywords": [
+      "mental health",
+      "corona related",
+      "daily routine",
+      "pandemic",
+      "followers"
+    ],
+    "objetivos": [
+      0.761718213558197,
+      0.3971618413925171
+    ],
+    "generated_data": "Hey guys, I want to be real for a second - this quarantine has taken a toll on my mental health. With my usual routine thrown off and everyone freaking out about Corona online, I've been struggling to cope. It's like, I get it, we're all in this together... but constant reminders of the pandemic are driving me crazy! As someone who usually thrives on structure and connection with you all, these changes have left me feeling anxious and disconnected.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.761718213558197,
+      "diversity_individual": 0.3971618413925171,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Reflecting on my own struggles with mental health during this pandemic, consider writing an open letter to your fans, sharing concerns about COVID-19 misinformation and its impact on people's anxiety levels.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "mental health",
+      "anxiety levels",
+      "pandemic",
+      "open letter",
+      "fans"
+    ],
+    "objetivos": [
+      0.49394920468330383,
+      0.4268918037414551
+    ],
+    "generated_data": "To my dear fans, I'm speaking from a place of vulnerability today as I reflect on the toll the pandemic has taken on my mental health. As someone who's struggled with depression, I've seen firsthand how COVID-19 misinformation can exacerbate anxiety levels and drive people to despair. Let's work together to combat this crisis by promoting fact-based information and supporting each other through these uncertain times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.49394920468330383,
+      "diversity_individual": 0.4268918037414551,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Consider the importance of maintaining a healthy mental state during quarantine, and advise on effective social distancing practices for reducing anxiety and promoting emotional well-being.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "anxiety",
+      "emotional well being",
+      "practices",
+      "reducing",
+      "promoting",
+      "importance",
+      "maintaining",
+      "healthy"
+    ],
+    "objetivos": [
+      0.6533020734786987,
+      0.3939729332923889
+    ],
+    "generated_data": "As we navigate this prolonged quarantine period, it's crucial to prioritize our mental health. Effective social distancing practices can significantly reduce anxiety levels, allowing us to maintain a healthy emotional state. By avoiding unnecessary interactions and maintaining a safe physical distance from others, we can promote a sense of calm and stability, ultimately fostering a more resilient mind.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6533020734786987,
+      "diversity_individual": 0.3939729332923889,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write a raw, emotional reflection on coping with mental health struggles amidst the COVID-19 pandemic from your personal perspective.",
+    "keywords": [
+      "mental health",
+      "write a raw",
+      "a raw emotional",
+      "raw emotional reflection",
+      "emotional reflection on",
+      "reflection on coping",
+      "on coping with",
+      "coping with mental",
+      "with mental health",
+      "mental health struggles",
+      "health struggles amidst",
+      "struggles amidst the"
+    ],
+    "objetivos": [
+      0.7925621271133423,
+      0.3926038146018982
+    ],
+    "generated_data": "this quarantine has taken a toll on my mental health, feelings of loneliness and isolation are suffocating me, it's like i'm stuck in this never-ending nightmare, the constant barrage of corona updates is driving me crazy, every little thing is magnified and my anxiety is through the roof, i just want to scream and cry but instead i'm stuck in this numbness, trying to find ways to cope with the struggles amidst the pandemic",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7925621271133423,
+      "diversity_individual": 0.3926038146018982,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Analyze the psychological impact of COVID-19 misinformation on mental health, drawing from personal experience. Explore how false information can exacerbate depression, anxiety, and feelings of isolation during quarantine.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "mental health",
+      "depression",
+      "anxiety",
+      "isolation",
+      "quarantine",
+      "psychological impact",
+      "personal experience",
+      "false information"
+    ],
+    "objetivos": [
+      0.6398328542709351,
+      0.40818291902542114
+    ],
+    "generated_data": "As an expert in this field, I've witnessed firsthand the devastating psychological impact of COVID-19 misinformation on mental health. Drawing from my own experiences during quarantine, I've seen how false information can fuel anxiety, depression, and feelings of isolation. The constant barrage of incorrect data and sensationalized headlines can be overwhelming, leaving individuals feeling helpless and hopeless.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6398328542709351,
+      "diversity_individual": 0.40818291902542114,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "mask wearing guidelines",
+    "prompt": "As communities navigate COVID-19, consider the emotional toll on individuals like yourself, where quarantine has exacerbated depression. Write a set of concise mask-wearing guidelines from your perspective as a police officer, empathizing with those struggling while ensuring public safety.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "quarantine",
+      "depression",
+      "public",
+      "safety",
+      "emotional",
+      "toll"
+    ],
+    "objetivos": [
+      0.30603155493736267,
+      0.5464846789836884
+    ],
+    "generated_data": "As a police officer, I understand the emotional toll COVID-19 can take. That's why I'm issuing these concise mask-wearing guidelines: wear a mask in public, wash hands frequently, and maintain social distancing. Remember, it's not just about you – it's about keeping our communities safe. We're all in this together.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.30603155493736267,
+      "diversity_individual": 0.5464846789836884,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Consider the struggles of a quarantine-weary healthcare professional. Write a reflective piece on how individuals and communities can build resilience amidst pandemic-related uncertainty.",
+    "keywords": [
+      "quarantine",
+      "pandemic",
+      "resilience",
+      "healthcare",
+      "uncertainty",
+      "individuals",
+      "amidst",
+      "struggles"
+    ],
+    "objetivos": [
+      0.5984963774681091,
+      0.39542102813720703
+    ],
+    "generated_data": "As a frontline healthcare worker, I've seen firsthand the devastating impact of quarantine fatigue on mental health. But in the midst of chaos, I've witnessed incredible acts of community resilience – from neighbors checking in on each other to local businesses adapting to new norms. It's a reminder that even amidst pandemic-related uncertainty, we can find strength by supporting one another and prioritizing self-care.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5984963774681091,
+      "diversity_individual": 0.39542102813720703,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Consider how quarantine life has amplified mental health concerns, then draft a persuasive message emphasizing the importance of proper hand hygiene as a vital tool for combating anxiety, depression, and overall well-being.",
+    "keywords": [
+      "hand hygiene",
+      "quarantine life",
+      "mental health concerns",
+      "anxiety",
+      "depression",
+      "well being",
+      "proper hand hygiene",
+      "combating"
+    ],
+    "objetivos": [
+      0.6104990243911743,
+      0.46084529161453247
+    ],
+    "generated_data": "As policymakers, it's crucial we recognize that quarantine life has exacerbated mental health concerns like anxiety and depression. Proper hand hygiene is a simple yet powerful tool to combat these issues. By prioritizing hand hygiene, we're not only protecting our physical health but also promoting overall well-being and reducing the emotional burden of this pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6104990243911743,
+      "diversity_individual": 0.46084529161453247,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "Openly discuss the toll of quarantine on mental health, drawing from personal experience, highlighting concerns about travel restrictions and safety during pandemic times.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "safety",
+      "quarantine",
+      "mental",
+      "health",
+      "pandemic",
+      "times",
+      "concerns",
+      "experience"
+    ],
+    "objetivos": [
+      0.504768431186676,
+      0.4334338903427124
+    ],
+    "generated_data": "As an influencer, I've seen firsthand how the pandemic's travel restrictions have taken a toll on my mental health. Being stuck in isolation has amplified my anxiety and depression, making it hard to focus on anything else. It's crucial we prioritize our well-being during these uncertain times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.504768431186676,
+      "diversity_individual": 0.4334338903427124,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a heartfelt appeal to citizens about maintaining calm during quarantine, drawing from your personal experience of struggling with depression and anxiety, emphasizing the importance of following COVID-19 prevention measures.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "quarantine",
+      "calm",
+      "anxiety",
+      "depression"
+    ],
+    "objetivos": [
+      0.6928871870040894,
+      0.3703705668449402
+    ],
+    "generated_data": "As a police officer, I've seen the devastating impact of COVID-19 on our community. As someone who's struggled with depression and anxiety, I know how easy it is to let fear and uncertainty consume us during this quarantine. That's why I'm urging you all to stay calm and focused on the importance of following prevention measures. Let's work together to keep our community safe and healthy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6928871870040894,
+      "diversity_individual": 0.3703705668449402,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Reflecting on recent challenges, consider how hand hygiene and sanitization can help mitigate the effects of mental health struggles during times of isolation. Discuss the importance of routine habits and offer practical advice for maintaining good hygiene while stuck at home.",
+    "keywords": [
+      "hand hygiene",
+      "sanitization",
+      "mental health",
+      "isolation",
+      "routine habits",
+      "good hygiene",
+      "home"
+    ],
+    "objetivos": [
+      0.33254122734069824,
+      0.5541892647743225
+    ],
+    "generated_data": "As a politician, I've seen firsthand how hand hygiene and sanitization can be a game-changer in mitigating the effects of mental health struggles during isolation. When our daily routines are disrupted, it's easy to feel overwhelmed. But by prioritizing good hygiene practices at home, we can take control of our well-being. By washing our hands regularly, using sanitizer when needed, and maintaining routine habits, we can reduce anxiety and keep our mental health in check.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33254122734069824,
+      "diversity_individual": 0.5541892647743225,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider the impact of COVID-19 on daily life, as a representative of a mental health support organization, advising individuals navigating remote work and online schooling during this unprecedented time.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "mental",
+      "health",
+      "support",
+      "organization",
+      "covid 19",
+      "unprecedented",
+      "time"
+    ],
+    "objetivos": [
+      0.38949036598205566,
+      0.48682117462158203
+    ],
+    "generated_data": "As we navigate this unprecedented time with COVID-19, our team at [Organization] wants to emphasize the importance of prioritizing mental health while adapting to remote work and online schooling. The isolation can be overwhelming, but it's crucial to stay connected and seek support.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.38949036598205566,
+      "diversity_individual": 0.48682117462158203,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write a personal reflection on navigating mental health during travel restrictions, sharing your own experiences with depression and anxiety, while offering practical advice for staying safe and sane.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "mental",
+      "health",
+      "anxiety",
+      "depression",
+      "practical",
+      "advice",
+      "staying",
+      "safe",
+      "sane"
+    ],
+    "objetivos": [
+      0.35445815324783325,
+      0.5713714361190796
+    ],
+    "generated_data": "As an influencer, I've had to adapt to the new reality of travel restrictions. My experience with depression and anxiety has made me more aware of the importance of prioritizing mental health during this time. To stay safe and sane, I recommend setting realistic expectations, maintaining a routine, and staying connected with loved ones. For me, it's been crucial to prioritize self-care and seek support when needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35445815324783325,
+      "diversity_individual": 0.5713714361190796,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mental health during the pandemic",
+    "prompt": "Offer reassurance and guidance on maintaining mental well-being during quarantine, acknowledging the challenges of isolation and societal pressure.",
+    "keywords": [
+      "mental",
+      "quarantine",
+      "isolation",
+      "societal",
+      "pressure",
+      "reassurance",
+      "guidance",
+      "maintaining",
+      "challenges"
+    ],
+    "objetivos": [
+      0.7370392084121704,
+      0.39766377210617065
+    ],
+    "generated_data": "I understand that this quarantine period can be particularly challenging for those struggling with mental health issues. It's essential to acknowledge that social isolation and societal pressure can exacerbate feelings of anxiety and depression. As an authority figure, I want to reassure you that maintaining your mental well-being is crucial during these times. Take small steps towards a healthier routine, prioritize self-care, and don't hesitate to reach out for support.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7370392084121704,
+      "diversity_individual": 0.39766377210617065,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write about how you're coping with the COVID-19 pandemic, sharing your personal struggles and frustrations with the quarantine's impact on mental health.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "quarantine",
+      "mental health",
+      "struggles",
+      "frustrations",
+      "impact"
+    ],
+    "objetivos": [
+      0.630345344543457,
+      0.3795391917228699
+    ],
+    "generated_data": "I'm struggling to cope with the isolation of this pandemic, feeling trapped in a never-ending cycle of anxiety and frustration. The constant barrage of COVID-19 updates is suffocating me, making it hard to focus on my own mental well-being.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.630345344543457,
+      "diversity_individual": 0.3795391917228699,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write from the perspective of someone struggling with depression, sharing personal experiences about adjusting to quarantine life and its impact on mental health, focusing on the challenges of maintaining social distancing practices.",
+    "keywords": [
+      "social distancing",
+      "quarantine life",
+      "mental health",
+      "depression",
+      "adjusting",
+      "struggling",
+      "personal experiences",
+      "maintaining",
+      "challenges"
+    ],
+    "objetivos": [
+      0.831830620765686,
+      0.38612478971481323
+    ],
+    "generated_data": "Quarantine life has been a nightmare for my depression, making it harder to adjust and maintain social distancing practices. It's like I'm stuck in a never-ending cycle of anxiety and avoidance.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.831830620765686,
+      "diversity_individual": 0.38612478971481323,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a memo outlining measures to address rising employee mental health concerns during quarantine, considering the impact of disrupted routines and increased stress levels on hospital staff.",
+    "keywords": [
+      "hospital",
+      "employee mental health",
+      "quarantine",
+      "disrupted routines",
+      "stress levels"
+    ],
+    "objetivos": [
+      0.6003484129905701,
+      0.4659044146537781
+    ],
+    "generated_data": "To mitigate the negative effects of quarantine on our hospital staff's mental wellbeing, we are implementing measures to support employees' emotional resilience. This includes flexible scheduling, virtual social connections, and access to mental health resources to help manage stress levels and disrupted routines.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6003484129905701,
+      "diversity_individual": 0.4659044146537781,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Consider the devastating impact of misinformation on mental health during the pandemic, acknowledging the struggle to cope with uncertainty. Write a statement addressing the spread of fake news about COVID-19.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "mental health",
+      "pandemic",
+      "uncertainty",
+      "fake news",
+      "spread",
+      "statement"
+    ],
+    "objetivos": [
+      0.459608256816864,
+      0.47905397415161133
+    ],
+    "generated_data": "As we navigate the complexities of the pandemic, it's crucial to acknowledge the profound impact of misinformation on our collective mental wellbeing. We must actively work to combat the spread of fake news about COVID-19, recognizing that uncertainty can be a breeding ground for anxiety and despair.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.459608256816864,
+      "diversity_individual": 0.47905397415161133,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Reflect on the frustrations of living through a pandemic, drawing from personal experience, and consider how effective contact tracing measures can be in controlling COVID-19 spread.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "contact tracing",
+      "control",
+      "spread",
+      "frustrations",
+      "personal experience",
+      "measures",
+      "controlling"
+    ],
+    "objetivos": [
+      0.48336654901504517,
+      0.5352863371372223
+    ],
+    "generated_data": "I'm still reeling from this pandemic's constant stress. It feels like we're just trying to stay ahead of the curve with new measures, but the frustrations are real. I've lost count of how many times I've had to get tested and wait for results, only to feel like my life is on hold until I get cleared. Contact tracing has been a game-changer, though - seeing those numbers go down is a small victory in this never-ending battle.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.48336654901504517,
+      "diversity_individual": 0.5352863371372223,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a rant about how people are spreading misinformation on social media during the pandemic, echoing the frustration of a normal person who's tired of the constant noise and anxiety-inducing posts.",
+    "keywords": [
+      "misinformation",
+      "social media",
+      "pandemic",
+      "anxiety",
+      "noise",
+      "constant",
+      "echoing",
+      "frustration",
+      "spreading"
+    ],
+    "objetivos": [
+      0.5124544501304626,
+      0.4933169484138489
+    ],
+    "generated_data": "I'm so fed up with everyone on social media spreading absolute nonsense about COVID-19! It's like they're intentionally trying to drive me crazy with their misinformation. I've had it with all the 'cures' and 'treatments' that are just plain made-up. The constant noise is giving me anxiety, echoing off the walls of my mind. Frustration is spreading like wildfire as people share post after post of utter rubbish.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5124544501304626,
+      "diversity_individual": 0.4933169484138489,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Consider a front-line healthcare worker's thoughts on launching a COVID-19 vaccination campaign, reflecting on the emotional toll of prolonged isolation and the weight of responsibility to inform and protect others during this pandemic.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "campaign",
+      "pandemic",
+      "isolation",
+      "responsibility",
+      "healthcare",
+      "worker",
+      "emotional",
+      "toll"
+    ],
+    "objetivos": [
+      0.4793379604816437,
+      0.43746376037597656
+    ],
+    "generated_data": "As I gear up for our COVID-19 vaccination campaign, I can't help but think about the emotional toll this pandemic has taken on me and my colleagues. Prolonged isolation has been a heavy burden, and the weight of responsibility to inform and protect others is crushing at times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4793379604816437,
+      "diversity_individual": 0.43746376037597656,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From a painter's perspective, describe the emotional state of being stuck at home during quarantine, and how it relates to the frustrations of inadequate COVID-19 testing and tracing, like a swirl of turbulent colors on canvas.",
+    "keywords": [
+      "quarantine",
+      "stuck",
+      "home",
+      "emotional",
+      "state",
+      "frustrations",
+      "inadequate",
+      "testing",
+      "tracing",
+      "turbulent",
+      "colors",
+      "canvas"
+    ],
+    "objetivos": [
+      0.6440555453300476,
+      0.4736559987068176
+    ],
+    "generated_data": "As I stand before my canvas, I feel the turmoil within reflected in the swirling colors that refuse to settle. Quarantine has me stuck at home, my emotions in a state of turbulence, much like the inadequate COVID-19 testing and tracing that's driving me mad. The frustration is palpable, a thick layer of anxiety that's hard to shake. Like a painter struggling to capture the perfect hue, I'm grasping for control in this chaotic world.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6440555453300476,
+      "diversity_individual": 0.4736559987068176,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mental health during the pandemic",
+    "prompt": "Address concerns about mental health amidst the COVID-19 crisis, acknowledging the exacerbation of symptoms like depression and anxiety, from a compassionate yet authoritative perspective.",
+    "keywords": [
+      "mental",
+      "health",
+      "covid 19",
+      "depression",
+      "anxiety",
+      "crisis",
+      "concerns",
+      "symptoms",
+      "compassionate",
+      "authoritative"
+    ],
+    "objetivos": [
+      0.5346602201461792,
+      0.3790542483329773
+    ],
+    "generated_data": "As we navigate this unprecedented pandemic, it's essential to acknowledge that the COVID-19 crisis is taking a toll on our mental health. Depression and anxiety symptoms are escalating, and it's crucial we prioritize compassion and understanding. As authorities, we must empower individuals with resources and support to manage their concerns, ultimately fostering a culture of care and resilience.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5346602201461792,
+      "diversity_individual": 0.3790542483329773,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on the emotional toll of the pandemic, drawing from your own experience with depression. How has the lockdown affected your mental health and daily routine, and what are your concerns about the long-term economic impact?",
+    "keywords": [
+      "pandemic",
+      "mental health",
+      "lockdown",
+      "economic impact",
+      "depression",
+      "daily routine",
+      "long term"
+    ],
+    "objetivos": [
+      0.585446834564209,
+      0.45723241567611694
+    ],
+    "generated_data": "As someone who's struggled with depression, I've found this pandemic-induced lockdown to be a perfect storm of anxiety-inducing factors. The void in my usual work and routine has exacerbated my symptoms, making it difficult for me to focus on anything else. My daily routine is now a juggling act between checking the news and avoiding the constant stream of pandemic-related updates, which only fuels my anxiety and worries about the long-term economic impact.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.585446834564209,
+      "diversity_individual": 0.45723241567611694,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Share your honest thoughts on how quarantine has affected mental health, using a personal experience to illustrate the importance of community resilience. Draw from your own struggles with depression and social media anxiety.",
+    "keywords": [
+      "mental health",
+      "quarantine",
+      "community resilience",
+      "personal experience",
+      "depression",
+      "social media anxiety"
+    ],
+    "objetivos": [
+      0.6845188736915588,
+      0.41508030891418457
+    ],
+    "generated_data": "As an influencer, I've been open about my own battles with depression and social media anxiety. Quarantine has amplified these struggles, making me realize just how crucial community resilience is during lockdowns. When our routines are disrupted and we're forced to confront our anxieties, it's easy to feel isolated – but that's exactly when we need each other the most.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6845188736915588,
+      "diversity_individual": 0.41508030891418457,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From a healthcare worker's perspective, describe the challenges of maintaining mental well-being during a prolonged quarantine period and propose practical strategies for coping with anxiety amidst COVID-19 pandemic concerns.",
+    "keywords": [
+      "mental",
+      "quarantine",
+      "anxiety",
+      "coping",
+      "pandemic",
+      "concerns",
+      "healthcare",
+      "worker",
+      "covid 19"
+    ],
+    "objetivos": [
+      0.723832368850708,
+      0.35052627325057983
+    ],
+    "generated_data": "As a healthcare worker on the frontlines of the pandemic, I've witnessed the devastating impact of prolonged quarantines on mental health. It's crucial to prioritize self-care and develop coping mechanisms to manage anxiety during these challenging times. I find solace in meditation, journaling, and staying connected with loved ones through digital means.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.723832368850708,
+      "diversity_individual": 0.35052627325057983,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider a public health announcement from our organization, empathizing with individuals struggling during quarantine while emphasizing the importance of COVID-19 prevention measures and responsible social media use.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "quarantine",
+      "social",
+      "media",
+      "responsible",
+      "public",
+      "health",
+      "announcement"
+    ],
+    "objetivos": [
+      0.7105865478515625,
+      0.36699485778808594
+    ],
+    "generated_data": "We understand that this quarantine can be challenging for many, especially those dealing with mental health concerns like depression. That's why we're urging everyone to stay vigilant in preventing the spread of COVID-19 by following our announced measures. Let's all do our part and keep social media responsible – let's not fuel anxiety and fear. Stay safe, and remember: your public health is our top priority.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7105865478515625,
+      "diversity_individual": 0.36699485778808594,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Consider the challenges of a prolonged pandemic, empathizing with those struggling. Design a comprehensive vaccination campaign to alleviate concerns and promote public cooperation.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "pandemic",
+      "public",
+      "cooperation",
+      "concerns",
+      "alleviate",
+      "comprehensive",
+      "design"
+    ],
+    "objetivos": [
+      0.4441080093383789,
+      0.4852810502052307
+    ],
+    "generated_data": "As we navigate this prolonged pandemic, I understand that many are struggling with anxiety and concerns about their well-being. It's crucial that we design a comprehensive vaccination campaign that not only alleviates these worries but also promotes public cooperation. By acknowledging the challenges faced by our citizens, we can work together to combat this pandemic and emerge stronger.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4441080093383789,
+      "diversity_individual": 0.4852810502052307,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From my experience coping with quarantine-related stress, draft a message to fans about the importance of hand hygiene and sanitization during this challenging time.",
+    "keywords": [
+      "hand hygiene",
+      "sanitization",
+      "quarantine",
+      "stress",
+      "fans",
+      "importance",
+      "time",
+      "coping",
+      "experience"
+    ],
+    "objetivos": [
+      0.6169730424880981,
+      0.5164583027362823
+    ],
+    "generated_data": "Hey everyone, I want to take a moment to talk about something that's been on my mind lately - the importance of hand hygiene and sanitization during this quarantine period. As someone who's experienced firsthand the stress and anxiety that comes with it, I know how easy it is to let our habits slip. But trust me, taking care of your hands has never been more crucial. So, make sure to wash those hands frequently, use sanitizer when you can, and take a few extra minutes each day to prioritize your well-being. Your health - and sanity - depend on it.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6169730424880981,
+      "diversity_individual": 0.5164583027362823,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Openly discuss your personal struggles with mental health during the pandemic, sharing how social media has amplified feelings of anxiety and isolation.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "social media",
+      "anxiety",
+      "isolation",
+      "struggles",
+      "openly discuss"
+    ],
+    "objetivos": [
+      0.5575710535049438,
+      0.38874351978302
+    ],
+    "generated_data": "As an influencer, I've struggled to maintain a healthy online presence amidst the COVID-19 pandemic. The constant stream of negative news and updates on social media has taken a toll on my mental health, exacerbating feelings of anxiety and isolation. It's crucial we openly discuss our struggles and find ways to prioritize self-care during this challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5575710535049438,
+      "diversity_individual": 0.38874351978302,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "mental health during the pandemic",
+    "prompt": "From a personal perspective, candidly discuss the challenges you face as a public figure coping with depression and anxiety during this pandemic, considering how social isolation and lack of routine exacerbate your mental health struggles.",
+    "keywords": [
+      "public figure",
+      "mental health",
+      "pandemic",
+      "depression",
+      "anxiety",
+      "social isolation",
+      "lack of routine",
+      "struggles"
+    ],
+    "objetivos": [
+      0.560340940952301,
+      0.40956270694732666
+    ],
+    "generated_data": "As a public figure, I've found it tough to cope with my depression and anxiety amidst the pandemic's chaos. The isolation and disruption to my routine have taken a toll on my mental health, making it harder for me to manage my emotions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.560340940952301,
+      "diversity_individual": 0.40956270694732666,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write from your perspective about why you're skeptical of some friends' enthusiasm for getting vaccinated against COVID-19, considering how this pandemic has affected your mental health.",
+    "keywords": [
+      "covid 19",
+      "mental health",
+      "skeptical",
+      "friends",
+      "enthusiasm",
+      "pandemic",
+      "affected",
+      "perspective"
+    ],
+    "objetivos": [
+      0.48256561160087585,
+      0.491798996925354
+    ],
+    "generated_data": "I'm skeptical about my friends' enthusiasm for getting vaccinated against COVID-19 because I've seen firsthand how this pandemic has affected my mental health - it's been a rollercoaster ride of anxiety and depression. Right now, the thought of needles and doctor's visits just adds to my stress levels, making me wonder if it's really worth it.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.48256561160087585,
+      "diversity_individual": 0.491798996925354,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Consider the crippling effects of social distancing measures on mental health, echoing concerns from citizens like yourself. Describe how the COVID-19 pandemic's economic impact may exacerbate this issue and propose initial steps to mitigate its influence.",
+    "keywords": [
+      "social distancing",
+      "mental health",
+      "economic impact",
+      "covid 19",
+      "pandemic",
+      "citizens",
+      "concerns",
+      "mitigate",
+      "influence"
+    ],
+    "objetivos": [
+      0.41836124658584595,
+      0.430029034614563
+    ],
+    "generated_data": "As a leader, I'm deeply troubled by the pandemic's devastating toll on mental health, amplified by social distancing measures that isolate us further. The economic shockwaves will only worsen this crisis, as citizens struggle to cope with the dual burden of COVID-19 and financial insecurity. To mitigate these concerns, we must prioritize support services for those most vulnerable, while also fostering a culture of resilience through community-driven initiatives.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.41836124658584595,
+      "diversity_individual": 0.430029034614563,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider the struggles of constituents during quarantine, reflecting on personal experiences. Discuss effective strategies for preventing the spread of COVID-19 and promoting mental wellness, acknowledging the importance of digital responsibility.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "mental wellness",
+      "digital responsibility",
+      "strategies",
+      "constituents",
+      "personal experiences"
+    ],
+    "objetivos": [
+      0.6488430500030518,
+      0.35496801137924194
+    ],
+    "generated_data": "As a leader, I understand the immense struggle my constituents face during quarantine, as my own experience has shown me the devastating impact it can have on mental wellness. To combat this, we must prioritize effective strategies for preventing COVID-19 spread and promote digital responsibility to mitigate anxiety. By embracing innovative measures and acknowledging the personal experiences of those affected, we can build a stronger, more resilient community.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6488430500030518,
+      "diversity_individual": 0.35496801137924194,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Open up about your personal struggle with depression amidst the COVID-19 pandemic, while also emphasizing the importance of maintaining social distancing and sanity during these trying times.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "social distancing",
+      "sanity",
+      "depression"
+    ],
+    "objetivos": [
+      0.5259897112846375,
+      0.39352136850357056
+    ],
+    "generated_data": "As a public figure, I'm not ashamed to share my personal battle with depression during this pandemic. The constant stream of COVID-19 updates and pressure to maintain social distancing has taken a toll on my mental health. It's crucial we prioritize our sanity amidst the chaos – for ourselves and those around us.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5259897112846375,
+      "diversity_individual": 0.39352136850357056,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Craft a statement acknowledging the emotional toll of COVID-19 quarantine on individuals, while emphasizing the importance of fact-based information to combat misinformation and promote public understanding.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "emotional toll",
+      "fact based",
+      "misinformation",
+      "public understanding"
+    ],
+    "objetivos": [
+      0.5285756587982178,
+      0.47183334827423096
+    ],
+    "generated_data": "As policymakers, it's crucial we acknowledge the significant emotional toll COVID-19 quarantine has taken on individuals, exacerbating existing mental health concerns. To mitigate this impact, we must prioritize fact-based information and counter misinformation, ensuring the public remains informed and empowered to make sound decisions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5285756587982178,
+      "diversity_individual": 0.47183334827423096,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a public health advisory on coronavirus from the perspective of a police officer who's struggling with quarantine-related depression and anxiety.",
+    "keywords": [
+      "coronavirus",
+      "quarantine",
+      "public health advisory",
+      "police officer",
+      "depression",
+      "anxiety"
+    ],
+    "objetivos": [
+      0.7486394643783569,
+      0.4020722508430481
+    ],
+    "generated_data": "As a police officer, I'm urging everyone to take public health precautions seriously during this quarantine. It's hard for me too, as I'm dealing with my own depression and anxiety, but we must work together to flatten the curve. Stay informed, stay vigilant, and let's get through this together.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7486394643783569,
+      "diversity_individual": 0.4020722508430481,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a frontline healthcare worker, write a reflective piece on the crucial importance of proper hand hygiene and sanitization in combating COVID-19's spread amidst the pandemic's psychological toll.",
+    "keywords": [
+      "hand hygiene",
+      "proper hand hygiene",
+      "covid 19",
+      "sanitization",
+      "healthcare worker",
+      "pandemic",
+      "psychological toll"
+    ],
+    "objetivos": [
+      0.29616203904151917,
+      0.6360797584056854
+    ],
+    "generated_data": "As a frontline healthcare worker, I've seen firsthand how proper hand hygiene and sanitization are crucial in combatting COVID-19's spread. Amidst the pandemic's psychological toll on us healthcare workers, it's easy to get caught up in the chaos and forget the simplest yet most effective ways to protect ourselves and our patients. But I know from experience that a good scrub with soap and water, followed by a generous dose of sanitizer, can be a lifesaver.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.29616203904151917,
+      "diversity_individual": 0.6360797584056854,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mental health during the pandemic",
+    "prompt": "From the trenches of a pandemic-stricken hospital, write a raw account of how this crisis has affected your mental well-being.",
+    "keywords": [
+      "mental",
+      "pandemic",
+      "crisis",
+      "hospital",
+      "trenches",
+      "stricken",
+      "account",
+      "raw"
+    ],
+    "objetivos": [
+      0.5533826947212219,
+      0.48723340034484863
+    ],
+    "generated_data": "From the trenches of a pandemic-stricken hospital, I'm struggling to cope with the crushing weight of anxiety and depression. The constant stream of patients, the pressure to perform, it's all taking a toll on my mental health - I feel like I'm drowning in the chaos.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5533826947212219,
+      "diversity_individual": 0.48723340034484863,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From a personal perspective, craft a relatable post about how quarantine has amplified mental health concerns, then seamlessly pivot to share essential tips for maintaining proper hand hygiene and sanitization practices, as if sharing genuine advice with followers.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "hand hygiene",
+      "sanitization",
+      "from a personal",
+      "a personal perspective",
+      "personal perspective craft",
+      "perspective craft a",
+      "craft a relatable",
+      "a relatable post",
+      "relatable post about",
+      "post about how"
+    ],
+    "objetivos": [
+      0.39637690782546997,
+      0.5899523198604584
+    ],
+    "generated_data": "I'm being real - this quarantine has taken a toll on my mental health, and I know I'm not alone. The isolation's gotten to me, and it's hard to keep my anxiety at bay. But amidst all the chaos, I've realized the importance of hand hygiene and sanitization. It's crazy how easily we can spread germs when our minds are preoccupied with other things. That's why I want to share some essential tips for maintaining proper hand hygiene and sanitization practices - not just for ourselves, but for those around us too.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.39637690782546997,
+      "diversity_individual": 0.5899523198604584,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Write a candid reflection from your perspective, capturing your genuine concerns about the impact of quarantine measures on mental health, particularly with regards to social media and the spread of misinformation.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "social media",
+      "misinformation",
+      "concerns",
+      "impact",
+      "reflection",
+      "perspective",
+      "measures"
+    ],
+    "objetivos": [
+      0.7305717468261719,
+      0.37378066778182983
+    ],
+    "generated_data": "As I navigate this quarantine, I'm struck by the toll it takes on my mental health - the isolation, uncertainty, and constant bombardment of misinformation on social media have me feeling anxious and overwhelmed. It's disheartening to see people sharing unverified claims, fueling fears and worries, and I worry about the long-term impact on our collective well-being.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7305717468261719,
+      "diversity_individual": 0.37378066778182983,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyzing the devastating effects on mental health, draft a thoughtful commentary on how the COVID-19 pandemic's economic disruption has worsened depression and anxiety for individuals like yourself.",
+    "keywords": [
+      "economic",
+      "disruption",
+      "depression",
+      "anxiety",
+      "mental",
+      "health",
+      "pandemic",
+      "covid 19",
+      "effects"
+    ],
+    "objetivos": [
+      0.5652124881744385,
+      0.4250065088272095
+    ],
+    "generated_data": "As an authority figure, I'm compelled to acknowledge the profound impact of the COVID-19 pandemic's economic disruption on mental health. The stark reality is that the pandemic's effects have exacerbated depression and anxiety in many individuals, including myself. The sudden void in routine and work has left me grappling with feelings of isolation and disconnection.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5652124881744385,
+      "diversity_individual": 0.4250065088272095,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Consider a world where social isolation exacerbates mental health concerns. Draft a persuasive message to raise awareness about the importance of vaccination in combatting COVID-19, from the perspective of someone who has personally struggled with anxiety during quarantine.",
+    "keywords": [
+      "vaccination",
+      "covid 19",
+      "mental health",
+      "anxiety",
+      "quarantine",
+      "social isolation",
+      "awareness",
+      "importance",
+      "combatting",
+      "perspective"
+    ],
+    "objetivos": [
+      0.5291794538497925,
+      0.41518962383270264
+    ],
+    "generated_data": "As an expert who's navigated the treacherous terrain of quarantine-induced social isolation and anxiety, I'm compelled to share my perspective on the paramount importance of vaccination in combating COVID-19. The pandemic has amplified mental health concerns, and I know firsthand how the void left by disrupted routines can fuel feelings of desperation. By getting vaccinated, we're not only safeguarding our physical well-being but also breaking the cycle of social isolation that exacerbates anxiety. Let's unite in combatting this global threat with awareness, empathy, and a collective commitment to protecting our mental health.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5291794538497925,
+      "diversity_individual": 0.41518962383270264,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Respond to the growing anxiety and frustration caused by misinformation surrounding COVID-19, acknowledging the psychological toll it takes on individuals during quarantine.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "quarantine",
+      "anxiety",
+      "frustration",
+      "psychological toll",
+      "individuals",
+      "surrounding",
+      "growing"
+    ],
+    "objetivos": [
+      0.5987900495529175,
+      0.4164164662361145
+    ],
+    "generated_data": "As a leader, I understand the devastating impact of misinformation about COVID-19 on individuals' mental health during this challenging quarantine period. The constant stream of false claims and unverified information can exacerbate anxiety and frustration, taking a significant psychological toll on those who are already vulnerable.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5987900495529175,
+      "diversity_individual": 0.4164164662361145,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Draft a policy brief from the perspective of a frontline worker struggling with mental health during quarantine, highlighting the need for improved COVID-19 testing and contact tracing to alleviate anxiety and restore sense of control.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "contact tracing",
+      "quarantine",
+      "mental health",
+      "anxiety",
+      "control",
+      "policy brief",
+      "frontline worker"
+    ],
+    "objetivos": [
+      0.4791507124900818,
+      0.48652106523513794
+    ],
+    "generated_data": "As a frontline worker navigating this pandemic, I've witnessed firsthand the devastating impact of inadequate testing and tracing on mental health. The constant uncertainty and lack of control have driven my anxiety through the roof. We urgently need improved COVID-19 testing and contact tracing to alleviate these concerns and restore a sense of control.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4791507124900818,
+      "diversity_individual": 0.48652106523513794,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a detailed report on hospital preparedness for COVID-19, acknowledging the psychological toll it takes on healthcare workers like myself, with insights from personal experience and professional expertise.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "psychological",
+      "toll",
+      "healthcare",
+      "workers",
+      "personal",
+      "experience",
+      "professional",
+      "expertise",
+      "report"
+    ],
+    "objetivos": [
+      0.5028452277183533,
+      0.443885862827301
+    ],
+    "generated_data": "As an expert in hospital preparedness for COVID-19, I've witnessed firsthand the devastating impact of this pandemic on our healthcare workforce. The psychological toll it takes on us is staggering, with many colleagues experiencing increased anxiety and depression rates. In my report, I'll provide a comprehensive overview of our hospital's preparedness measures, highlighting strategies to mitigate the personal and professional effects on workers like myself.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5028452277183533,
+      "diversity_individual": 0.443885862827301,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the profound economic implications of the pandemic's social isolation, exploring how the loss of routine and work-life balance exacerbates underlying mental health concerns.",
+    "keywords": [
+      "economic",
+      "pandemic",
+      "social",
+      "isolation",
+      "routine",
+      "work life",
+      "balance",
+      "mental",
+      "health",
+      "concerns"
+    ],
+    "objetivos": [
+      0.44864028692245483,
+      0.5008428692817688
+    ],
+    "generated_data": "The pandemic's forced social isolation has devastating economic implications, as the loss of routine and disrupted work-life balance amplify pre-existing mental health concerns. The inability to maintain a sense of normalcy and structure exacerbates anxiety and depression, ultimately affecting overall well-being and productivity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.44864028692245483,
+      "diversity_individual": 0.5008428692817688,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on the economic impact of the pandemic from your perspective as a first responder, considering how the isolation and anxiety it's caused have affected you personally.",
+    "keywords": [
+      "economic",
+      "impact",
+      "pandemic",
+      "isolation",
+      "anxiety",
+      "first",
+      "responder",
+      "personal",
+      "perspective",
+      "reflect",
+      "caused",
+      "affected"
+    ],
+    "objetivos": [
+      0.5704691410064697,
+      0.4859849810600281
+    ],
+    "generated_data": "As a first responder, I've witnessed firsthand the devastating economic impact of this pandemic. Isolation has taken its toll on me too – I'm struggling to cope with the anxiety it's caused. My routine's been disrupted, and my phone's become a constant reminder of the chaos outside. It's tough to reflect on how our economy's been affected when I'm still trying to wrap my head around the personal costs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5704691410064697,
+      "diversity_individual": 0.4859849810600281,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "community resilience during lockdowns",
+    "prompt": "From a position of empathy, draft a reflection on how to strengthen community bonds during quarantine, acknowledging the struggles faced by individuals like yours and emphasizing ways to promote collective well-being.",
+    "keywords": [
+      "community",
+      "bonds",
+      "quarantine",
+      "struggles",
+      "collective",
+      "empathy",
+      "individuals"
+    ],
+    "objetivos": [
+      0.5669411420822144,
+      0.4779372811317444
+    ],
+    "generated_data": "As we navigate the challenges of quarantine, it's essential to recognize that our individual struggles are intertwined with those of our community. By embracing empathy and understanding, we can strengthen the bonds that hold us together. Let's prioritize collective well-being by checking in on neighbors, fostering online connections, and seeking support when needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5669411420822144,
+      "diversity_individual": 0.4779372811317444,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "social distancing practices",
+    "prompt": "From the trenches of a pandemic, describe the mental toll of enforced isolation on frontline workers like yourself, highlighting the struggles of maintaining social distancing practices and managing the anxiety that comes with it.",
+    "keywords": [
+      "social distancing",
+      "frontline workers",
+      "pandemic",
+      "isolation",
+      "anxiety",
+      "mental toll",
+      "enforced isolation",
+      "struggles",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.5322295427322388,
+      0.4166335463523865
+    ],
+    "generated_data": "As a frontline worker, I'm no stranger to the mental toll of enforced isolation during this pandemic. Maintaining social distancing practices is a struggle in itself, but add the weight of constant worry and anxiety about contracting or spreading the virus, and it's a perfect storm for my mental health. Being cooped up with only my thoughts can be suffocating.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5322295427322388,
+      "diversity_individual": 0.4166335463523865,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "From a position of empathy, address the spreading misinformation and fake news surrounding COVID-19, acknowledging its distressing impact on mental health during quarantine.",
+    "keywords": [
+      "misinformation",
+      "fake news",
+      "covid 19",
+      "mental health",
+      "quarantine",
+      "empathy",
+      "distressing",
+      "impact"
+    ],
+    "objetivos": [
+      0.45029371976852417,
+      0.4841960072517395
+    ],
+    "generated_data": "As we navigate this challenging pandemic era, it's crucial to recognize the devastating impact of misinformation and fake news on our collective mental well-being. Let's prioritize empathy and fact-based reporting to alleviate the distressing effects of COVID-19, allowing us to better cope with the quarantine reality.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.45029371976852417,
+      "diversity_individual": 0.4841960072517395,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write from the perspective of a frazzled first responder, reflecting on the impact of quarantine and social distancing measures on mental health while drafting guidelines for responsible mask-wearing.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "quarantine",
+      "social",
+      "distancing",
+      "mental",
+      "health",
+      "first",
+      "responder",
+      "measures"
+    ],
+    "objetivos": [
+      0.49714428186416626,
+      0.5553120672702789
+    ],
+    "generated_data": "I'm exhausted from responding to calls amidst this chaos. Quarantine's taken a toll on my mental health - I need clear guidelines on mask-wearing to help contain the spread, not just for our safety but for the sanity of us all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.49714428186416626,
+      "diversity_individual": 0.5553120672702789,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Capture the frustration of a quarantine-weary artist struggling to maintain a creative routine amidst social distancing chaos, reflecting on how isolation has intensified their mental health concerns.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "mental health",
+      "creative routine",
+      "isolation",
+      "artist",
+      "frustration",
+      "routine",
+      "chaos"
+    ],
+    "objetivos": [
+      0.6098263263702393,
+      0.46542537212371826
+    ],
+    "generated_data": "As an artist, I'm finding it impossible to maintain my creative routine under these quarantine circumstances. Social distancing measures have turned my world into a chaotic nightmare, and the isolation is suffocating me – my mental health is spiraling out of control. The silence is deafening, and I'm left to grapple with the anxiety that comes with being confined to my space.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6098263263702393,
+      "diversity_individual": 0.46542537212371826,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a heartfelt essay from your perspective, reflecting on how COVID-19 has impacted your mental health during quarantine, and discuss the importance of accurate testing and tracing strategies to alleviate anxiety and depression in individuals like yourself.",
+    "keywords": [
+      "covid 19",
+      "mental health",
+      "quarantine",
+      "testing",
+      "tracing",
+      "anxiety",
+      "depression",
+      "accurate",
+      "individuals",
+      "importance"
+    ],
+    "objetivos": [
+      0.7220810651779175,
+      0.3709490895271301
+    ],
+    "generated_data": "As someone who's constantly in the public eye, I never thought I'd struggle with my mental health so profoundly. But this quarantine has been a game-changer – or rather, a game-ruiner. The lack of routine and constant stream of COVID-19 updates has sent my depression soaring. I'm not alone; millions are struggling with anxiety and depression during this isolating time. That's why accurate testing and tracing strategies are crucial to alleviate the pressure on our mental health. We need reliable data to make informed decisions, not fear-mongering that only fuels more anxiety.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7220810651779175,
+      "diversity_individual": 0.3709490895271301,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write from the perspective of a seasoned police officer, reflecting on the current pandemic situation and its impact on your community's mental health and hospital preparedness. Consider the emotional toll it takes on first responders like yourself.",
+    "keywords": [
+      "mental",
+      "health",
+      "pandemic",
+      "situation",
+      "community",
+      "preparedness",
+      "first",
+      "responders",
+      "emotional",
+      "toll"
+    ],
+    "objetivos": [
+      0.443713903427124,
+      0.4823312759399414
+    ],
+    "generated_data": "As a seasoned cop, I've seen my fair share of tough situations, but this pandemic has taken a heavy toll on our community's mental health. The constant stream of distressing calls and chaotic scenes at hospitals is wearing us down. It's not just the physical danger that concerns me – it's the emotional strain we're under.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.443713903427124,
+      "diversity_individual": 0.4823312759399414,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "mental health during the pandemic",
+    "prompt": "Describe the psychological impact of COVID-19 on individuals with existing depression, drawing from personal experience and professional expertise.",
+    "keywords": [
+      "covid 19",
+      "depression",
+      "existing",
+      "psychological",
+      "impact",
+      "individuals",
+      "personal",
+      "experience",
+      "professional",
+      "expertise"
+    ],
+    "objetivos": [
+      0.6804877519607544,
+      0.3909379243850708
+    ],
+    "generated_data": "As an expert in mental health, I've witnessed firsthand the devastating psychological impact of COVID-19 on individuals already struggling with existing depression. My own experience mirrors that of many others: the quarantine's disruption to routine and work life has amplified my symptoms, leaving me feeling anxious and disconnected from loved ones.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6804877519607544,
+      "diversity_individual": 0.3909379243850708,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "Write from the perspective of a police officer struggling with depression during quarantine, reflecting on how remote work and online schooling have amplified his feelings of isolation.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "quarantine",
+      "isolation",
+      "depression",
+      "police officer",
+      "struggling",
+      "reflecting"
+    ],
+    "objetivos": [
+      0.5194935202598572,
+      0.5693985819816589
+    ],
+    "generated_data": "As a police officer stuck at home under quarantine, I'm finding myself suffocating in this isolation. Remote work has taken away my usual routine and interactions, leaving me feeling lost and disconnected. Online schooling for our kids isn't helping either – it's just another reminder that we're all stuck in this never-ending cycle of loneliness.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5194935202598572,
+      "diversity_individual": 0.5693985819816589,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Compose a public health advisory from your perspective, acknowledging the mental health concerns caused by the pandemic and emphasizing the importance of responsible communication.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "mental",
+      "concerns",
+      "pandemic",
+      "responsible",
+      "communication"
+    ],
+    "objetivos": [
+      0.5083150863647461,
+      0.38005489110946655
+    ],
+    "generated_data": "As we navigate this unprecedented pandemic, it's essential to acknowledge the significant impact on our collective mental well-being. It's crucial that we prioritize open, empathetic communication to alleviate public health concerns and promote a sense of community responsibility. Let us work together to mitigate the stress and anxiety caused by COVID-19, focusing on facts over fear and unity over uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5083150863647461,
+      "diversity_individual": 0.38005489110946655,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "From a perspective of empathy, craft a message urging people to participate in the COVID-19 vaccination campaign and addressing concerns about quarantine and social media.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "campaign",
+      "quarantine",
+      "social media",
+      "participate",
+      "empathy",
+      "concerns",
+      "addressing",
+      "message"
+    ],
+    "objetivos": [
+      0.6178933382034302,
+      0.39069700241088867
+    ],
+    "generated_data": "As we navigate this challenging quarantine period, I want to emphasize the importance of participating in our COVID-19 vaccination campaign. I understand that social media can be overwhelming with constant updates on the pandemic, but I urge you all to take a step back, prioritize your mental health, and join us in fighting this virus.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6178933382034302,
+      "diversity_individual": 0.39069700241088867,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "social distancing practices",
+    "prompt": "Draft a blog post on the psychological impact of social distancing measures, considering the author's personal experience with depression and anxiety during quarantine.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "anxiety",
+      "depression",
+      "distancing measures",
+      "psychological impact"
+    ],
+    "objetivos": [
+      0.7172830700874329,
+      0.3663228750228882
+    ],
+    "generated_data": "As an expert in mental health, I've witnessed firsthand the devastating psychological impact of social distancing measures on individuals already struggling with depression and anxiety. My own experience with quarantine has validated this concern, as my depression was exacerbated by the void left by my work and routine. The constant stream of information about COVID-19 can be overwhelming, causing increased anxiety that drives me up the wall. It's crucial to acknowledge the importance of distancing measures while also addressing their psychological toll.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7172830700874329,
+      "diversity_individual": 0.3663228750228882,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As society adjusts to the new normal, consider the crippling effect of this quarantine on mental health and its far-reaching consequences for our economy. Write a brief reflection on how this unprecedented crisis will reshape our workforce and stimulate innovation.",
+    "keywords": [
+      "mental health",
+      "economy",
+      "quarantine",
+      "workforce",
+      "innovation",
+      "crisis",
+      "new normal"
+    ],
+    "objetivos": [
+      0.47149714827537537,
+      0.50412517786026
+    ],
+    "generated_data": "As we navigate this uncharted territory of the new normal, it's crucial to acknowledge the devastating impact of the quarantine on mental health. The crippling anxiety and isolation have taken a significant toll, but I firmly believe that from this crisis, we can foster a workforce that prioritizes well-being and innovation. By embracing a more flexible and remote work environment, we can stimulate growth, drive creativity, and create a more resilient economy for the future.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47149714827537537,
+      "diversity_individual": 0.50412517786026,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the trenches of this pandemic, describe the emotional toll of constant COVID-19 testing and contact tracing on mental health.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "contact tracing",
+      "mental health",
+      "pandemic",
+      "emotional toll"
+    ],
+    "objetivos": [
+      0.586431622505188,
+      0.4106266498565674
+    ],
+    "generated_data": "As a first responder on the frontlines of the COVID-19 pandemic, I've seen firsthand how the constant barrage of testing and contact tracing can take a devastating emotional toll on my mental health. The weight of responsibility to identify and contain outbreaks is crushing me, and the never-ending stream of data and statistics has turned me into a walking anxiety attack.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.586431622505188,
+      "diversity_individual": 0.4106266498565674,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a frustrated reflection on the impact of quarantine measures on mental health, focusing on feelings of isolation and anxiety caused by social distancing practices from your personal perspective.",
+    "keywords": [
+      "social distancing",
+      "quarantine measures",
+      "mental health",
+      "isolation",
+      "anxiety",
+      "personal perspective",
+      "reflection"
+    ],
+    "objetivos": [
+      0.7492067217826843,
+      0.411182701587677
+    ],
+    "generated_data": "Quarantine's got me feeling trapped, stuck in this endless cycle of self-isolation. I'm suffocating under the weight of my own thoughts, anxiety swirling like a vortex, making it hard to breathe. It's as if social distancing has become a never-ending nightmare, erasing all sense of connection and community. My mind's racing with worries, and I feel like I'm drowning in this sea of uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7492067217826843,
+      "diversity_individual": 0.411182701587677,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Consider the emotional toll of quarantine on individuals like the writer, where COVID-19 misinformation spreads rapidly through social media. Write a statement highlighting the importance of verifying information to mitigate anxiety and promote public health.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "quarantine",
+      "social media",
+      "verifying information",
+      "public health",
+      "anxiety",
+      "mitigate",
+      "promote",
+      "importance"
+    ],
+    "objetivos": [
+      0.6267775297164917,
+      0.43849629163742065
+    ],
+    "generated_data": "As policymakers, it's crucial we acknowledge the emotional toll of quarantine on individuals, where COVID-19 misinformation can spread rapidly through social media, exacerbating anxiety. We must prioritize verifying information to mitigate this anxiety and promote public health, ensuring a safe and informed community.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6267775297164917,
+      "diversity_individual": 0.43849629163742065,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "mask wearing guidelines",
+    "prompt": "Craft a sarcastic commentary from the perspective of an artist struggling with quarantine-induced anxiety, incorporating frustration towards others' constant COVID-19 updates and the pressure to create amidst chaos.",
+    "keywords": [
+      "quarantine",
+      "anxiety",
+      "create",
+      "chaos",
+      "pressure",
+      "update",
+      "covid 19",
+      "artist",
+      "commentary"
+    ],
+    "objetivos": [
+      0.5185343623161316,
+      0.5740898251533508
+    ],
+    "generated_data": "quarantine's got me in a creative chokehold - my art's stuck in neutral while everyone else is revving up their COVID-19 commentary engines. I'm expected to be some kind of artistic superhero, whipping up masterpieces despite the chaos and pressure. Newsflash: anxiety's the only masterpiece I can create right now, and it's not exactly something I'd frame and hang on my studio wall.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5185343623161316,
+      "diversity_individual": 0.5740898251533508,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write from the perspective of a police officer tasked with enforcing mask-wearing guidelines during quarantine, drawing parallels between citizens' struggles and your own experiences.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "quarantine",
+      "enforcing",
+      "officer",
+      "citizens",
+      "struggles",
+      "experiences",
+      "tasked",
+      "perspective"
+    ],
+    "objetivos": [
+      0.5620241761207581,
+      0.4892357587814331
+    ],
+    "generated_data": "Enforcing mask-wearing guidelines during this quarantine has been a struggle for me too. I get it, people are anxious and frustrated, but as an officer, it's my job to keep our community safe. My own depression was triggered by the sudden change in routine, but I've learned to adapt. Now, I see parallels between citizens' struggles and my own experiences - we're all just trying to cope with this new reality.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5620241761207581,
+      "diversity_individual": 0.4892357587814331,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a politician",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a reassuring public health advisory statement, acknowledging the stress and anxiety caused by COVID-19, from your perspective as a leader.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "stress",
+      "anxiety",
+      "leader",
+      "reassuring",
+      "statement"
+    ],
+    "objetivos": [
+      0.5487289428710938,
+      0.4109334349632263
+    ],
+    "generated_data": "As your leader, I want to acknowledge the unprecedented stress and anxiety that COVID-19 has brought upon our community. While it's natural to feel overwhelmed, please know that we're committed to supporting you through this public health advisory. We understand the toll that social distancing measures can take on our daily routines, but I urge you not to let fear consume you – instead, let us guide you towards a safe and healthy path forward.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5487289428710938,
+      "diversity_individual": 0.4109334349632263,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a empathetic statement acknowledging the challenges of quarantine, highlighting the impact on mental health and offering support for individuals struggling with anxiety and depression.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "anxiety",
+      "depression",
+      "support",
+      "struggling",
+      "challenges",
+      "acknowledging",
+      "impact"
+    ],
+    "objetivos": [
+      0.8279817700386047,
+      0.3975846767425537
+    ],
+    "generated_data": "We understand that this prolonged quarantine has taken a significant toll on your mental well-being, exacerbating feelings of anxiety and depression. We're here to offer emotional support and resources to help you navigate these challenging times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8279817700386047,
+      "diversity_individual": 0.3975846767425537,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Describe your personal experience of the economic impact of the COVID-19 pandemic, using 'im effectively avoiding my phone now bc everyone is nuts' as a starting point for a reflection on how social media and news have contributed to anxiety.",
+    "keywords": [
+      "covid 19",
+      "economic impact",
+      "social media",
+      "news",
+      "anxiety",
+      "pandemic",
+      "avoiding",
+      "phone",
+      "nuts"
+    ],
+    "objetivos": [
+      0.6597195863723755,
+      0.5153343081474304
+    ],
+    "generated_data": "I'm effectively avoiding my phone now bc everyone is nuts, sending corona updates nonstop and I get it, but Christ the anxiety is driving me up the wall! The economic impact of Covid 19 has been a rollercoaster ride - one day you're hopeful, the next you're wondering how to make ends meet. It's like being stuck in a never-ending loop of bad news, making my depression worse and social media just fuels the fire",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6597195863723755,
+      "diversity_individual": 0.5153343081474304,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about the challenges you face with COVID-19 testing and tracing, from your personal perspective as someone struggling with mental health issues during quarantine.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "mental health",
+      "quarantine",
+      "struggling",
+      "challenges",
+      "personal",
+      "perspective"
+    ],
+    "objetivos": [
+      0.6683577299118042,
+      0.44401276111602783
+    ],
+    "generated_data": "COVID-19 testing and tracing are a constant reminder of my struggles during this quarantine. As someone who's already battling depression, the added anxiety of keeping track of contacts and test results is suffocating me.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6683577299118042,
+      "diversity_individual": 0.44401276111602783,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Develop a compassionate public service announcement from the perspective of a mental health professional, urging people to prioritize their well-being during the pandemic and encouraging vaccination as a step towards regaining control.",
+    "keywords": [
+      "mental",
+      "health",
+      "pandemic",
+      "vaccination",
+      "control",
+      "compassionate",
+      "public",
+      "service",
+      "announcement",
+      "regain"
+    ],
+    "objetivos": [
+      0.516304612159729,
+      0.45275378227233887
+    ],
+    "generated_data": "As we navigate this pandemic, it's crucial to prioritize our mental health. The uncertainty can be overwhelming, but I urge you to take control by getting vaccinated. It's not just about protecting yourself - it's about regaining control and finding comfort in the knowledge that you're doing everything possible to stay safe. Remember, taking care of your mental health is essential, so don't hesitate to reach out for support. Together, we can get through this.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.516304612159729,
+      "diversity_individual": 0.45275378227233887,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "social distancing practices",
+    "prompt": "As I patrol the streets, I'm struck by the stark contrast between those who heed social distancing guidelines and those who ignore them, perpetuating the cycle of fear and anxiety. Write from my perspective as a frontline responder, exploring the impact on mental health and community dynamics.",
+    "keywords": [
+      "social distancing",
+      "mental health",
+      "community dynamics",
+      "fear",
+      "anxiety",
+      "guidelines",
+      "cycle",
+      "frontline"
+    ],
+    "objetivos": [
+      0.3762257695198059,
+      0.5333321392536163
+    ],
+    "generated_data": "As I patrol the streets, I've seen how social distancing guidelines can be a lifeline for some, while others resist, fueling the cycle of fear and anxiety. As a frontline responder, it's heartbreaking to see the toll this takes on mental health – I've witnessed firsthand the devastating impact on those who don't prioritize their well-being during these uncertain times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3762257695198059,
+      "diversity_individual": 0.5333321392536163,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Craft a clear guideline for maintaining mental well-being during extended quarantine periods, drawing from personal experience.",
+    "keywords": [
+      "quarantine",
+      "mental well being",
+      "extended quarantine",
+      "personal experience",
+      "guideline",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.6981905698776245,
+      0.3893561363220215
+    ],
+    "generated_data": "As an authority figure, I understand the critical importance of maintaining mental well-being during extended quarantine periods. Drawing from my own personal experience, I've learned that establishing a daily routine, staying connected with loved ones through digital means, and practicing self-care are crucial in managing anxiety and depression.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6981905698776245,
+      "diversity_individual": 0.3893561363220215,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "social distancing practices",
+    "prompt": "Write a relatable Instagram post about struggles with social distancing during quarantine, drawing from your own experiences and emotions expressed in this reference text, while focusing on maintaining mental health and advocating for responsible social media usage.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "mental health",
+      "responsible social media",
+      "emotions",
+      "experiences",
+      "struggles",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.6701312065124512,
+      0.4172384738922119
+    ],
+    "generated_data": "Quarantine life is real, fam! I'm not gonna sugarcoat it - social distancing can be tough on our mental health. As someone who's been there, I know how easy it is to get sucked into the vortex of anxiety and depression when we're stuck at home with no routine. But here's the thing: WE GOT THIS! By prioritizing self-care and being intentional about our online presence, we can make it through this together. Let's choose kindness over drama and keep those corona blues at bay. Remember, responsible social media usage is key - let's uplift each other without spreading unnecessary stress!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6701312065124512,
+      "diversity_individual": 0.4172384738922119,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Draft a compassionate public service announcement emphasizing the importance of mental health support during the pandemic, acknowledging the emotional toll on individuals like you and encouraging responsible social media use.",
+    "keywords": [
+      "mental",
+      "health",
+      "support",
+      "pandemic",
+      "emotional",
+      "toll",
+      "responsible",
+      "social",
+      "media",
+      "individuals"
+    ],
+    "objetivos": [
+      0.581083357334137,
+      0.411862313747406
+    ],
+    "generated_data": "During this pandemic, it's crucial to prioritize your mental well-being. Remember, taking care of your mental health is just as important as getting vaccinated. The pressure from constant updates can be overwhelming, but we're here for you. Take a deep breath and let's work together to reduce the emotional toll on individuals like you. Let's stay informed, not anxious, by setting boundaries with social media and seeking support when needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.581083357334137,
+      "diversity_individual": 0.411862313747406,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a concise, empathetic public health advisory addressing the psychological toll of quarantine measures and provide coping strategies for those struggling with depression and anxiety.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "quarantine",
+      "measures",
+      "psychological",
+      "toll",
+      "coping",
+      "strategies",
+      "depression",
+      "anxiety"
+    ],
+    "objetivos": [
+      0.7769244909286499,
+      0.36652153730392456
+    ],
+    "generated_data": "As we navigate this challenging time, it's essential to prioritize our mental well-being. Quarantine measures can take a significant psychological toll, exacerbating existing conditions like depression and anxiety. To cope, consider practicing self-care routines, staying connected with loved ones through digital means, and engaging in relaxing activities. Remember, you're not alone – seeking support from mental health professionals or online resources is crucial for maintaining emotional resilience.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7769244909286499,
+      "diversity_individual": 0.36652153730392456,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on the challenges of maintaining social distancing while enforcing COVID-19 regulations, drawing from personal experiences during quarantine.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "quarantine",
+      "enforcing",
+      "regulations",
+      "maintaining",
+      "challenges",
+      "personal experiences"
+    ],
+    "objetivos": [
+      0.47302037477493286,
+      0.49249351024627686
+    ],
+    "generated_data": "As a police officer, I've faced the challenges of maintaining social distancing while enforcing COVID-19 regulations during this quarantine. It's been tough seeing people struggle to adapt to new norms, and it gets even more complicated when we're dealing with folks who are resistant to change.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47302037477493286,
+      "diversity_individual": 0.49249351024627686,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an organization",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Consider a statement from our organization, acknowledging the mental health challenges faced by community members amid lockdowns. Reflect on how we can foster resilience and support during these uncertain times.",
+    "keywords": [
+      "mental health",
+      "community members",
+      "lockdowns",
+      "resilience",
+      "support",
+      "uncertain times",
+      "challenges",
+      "foster",
+      "amid"
+    ],
+    "objetivos": [
+      0.37688547372817993,
+      0.537325531244278
+    ],
+    "generated_data": "As your trusted organization, we recognize that the prolonged lockdowns have taken a toll on many of you, exacerbating mental health concerns. We're committed to fostering resilience and providing unwavering support amid these uncertain times, acknowledging that challenges bring us closer together as a community.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.37688547372817993,
+      "diversity_individual": 0.537325531244278,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write from the perspective of a healthcare worker about their struggles with mental health during the pandemic, reflecting on how quarantine has affected their depression and daily routine.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "quarantine",
+      "depression",
+      "routine",
+      "healthcare worker",
+      "struggles"
+    ],
+    "objetivos": [
+      0.7281107902526855,
+      0.36127954721450806
+    ],
+    "generated_data": "As a healthcare worker on the frontlines of this pandemic, I've seen firsthand the devastating impact it's had on people's mental health. But little did I know, my own struggles with depression would be exacerbated by the quarantine, leaving me feeling disconnected from my usual routine and overwhelmed by the constant stream of COVID-related stress.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7281107902526855,
+      "diversity_individual": 0.36127954721450806,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a firsthand account of COVID-19's impact on mental health from a frontline worker's perspective, drawing parallels between quarantine measures and the struggle with depression.",
+    "keywords": [
+      "covid",
+      "mental health",
+      "quarantine",
+      "depression",
+      "frontline",
+      "worker",
+      "impact",
+      "struggle",
+      "measures"
+    ],
+    "objetivos": [
+      0.6654632687568665,
+      0.33231085538864136
+    ],
+    "generated_data": "As a frontline worker in the midst of this pandemic, I've witnessed the devastating impact of COVID-19 on mental health firsthand. The constant barrage of information and protocols can feel suffocating, like being trapped in a never-ending quarantine. I've struggled to cope with my own depression, feeling like it's been exacerbated by the void left by my usual work routine. It's as if the measures meant to keep us safe are also perpetuating our collective anxiety – like trying to hold back a tide of uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6654632687568665,
+      "diversity_individual": 0.33231085538864136,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a police officer",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a law enforcement perspective, consider how effective quarantine measures are in preventing the spread of COVID-19 while minimizing the negative impact on mental health.",
+    "keywords": [
+      "quarantine",
+      "measures",
+      "covid 19",
+      "mental health",
+      "spread",
+      "negative impact",
+      "law enforcement",
+      "perspective",
+      "prevent"
+    ],
+    "objetivos": [
+      0.6053867936134338,
+      0.41892009973526
+    ],
+    "generated_data": "As a police officer, I've seen firsthand how quarantine measures can be a double-edged sword - they're crucial for containing COVID-19's spread, but they also take a toll on our mental wellbeing. It's essential we find a balance that prioritizes public safety while supporting those struggling with the negative impact of isolation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6053867936134338,
+      "diversity_individual": 0.41892009973526,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write a thoughtful response on hospital preparedness for COVID-19 from the perspective of someone who's experienced the mental toll of quarantine, acknowledging both personal struggles and the collective anxiety it sparks.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "quarantine",
+      "mental toll",
+      "personal struggles",
+      "collective anxiety"
+    ],
+    "objetivos": [
+      0.6096842288970947,
+      0.4015001058578491
+    ],
+    "generated_data": "As someone who has personally felt the mental toll of quarantine, I want to emphasize the importance of hospital preparedness for COVID-19. It's crucial that we acknowledge not only our own personal struggles but also the collective anxiety that comes with this unprecedented crisis. By ensuring our hospitals are equipped and ready to handle the influx of patients, we can alleviate some of the pressure and stress that comes with navigating this pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6096842288970947,
+      "diversity_individual": 0.4015001058578491,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Reflecting on life under quarantine, write a candid post about how COVID-19's impact on daily routine has affected mental health and offer some self-care tips to stay grounded.",
+    "keywords": [
+      "covid",
+      "quarantine",
+      "mental health",
+      "self care",
+      "daily routine",
+      "stay grounded"
+    ],
+    "objetivos": [
+      0.7364790439605713,
+      0.4530004858970642
+    ],
+    "generated_data": "I'm being real with you guys - this quarantine has been tough on my mental health. Losing my daily routine has been a huge blow, and I've found myself avoiding my phone because it's just too much information overload. But I know staying grounded is key, so here are some self-care tips that have helped me: take short walks outside (even if it's just around the block), practice deep breathing exercises, and prioritize your favorite activities - for me, that's writing and creating content.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7364790439605713,
+      "diversity_individual": 0.4530004858970642,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Reflecting on the challenges of quarantine, draft a compassionate public health advisory for those struggling with mental health during the coronavirus pandemic.",
+    "keywords": [
+      "mental",
+      "health",
+      "quarantine",
+      "coronavirus",
+      "pandemic",
+      "advisory",
+      "compassionate",
+      "struggling",
+      "challenges",
+      "public"
+    ],
+    "objetivos": [
+      0.6259642839431763,
+      0.39943528175354004
+    ],
+    "generated_data": "As healthcare workers, we understand the immense challenges you're facing during this pandemic. It's crucial to prioritize your mental well-being and take proactive steps towards maintaining a healthy mind-body connection. This quarantine has taken a toll on many of us, but it's essential to acknowledge that it's okay to not be okay. Let's work together to create a compassionate public health advisory, focusing on the importance of self-care, social connections, and seeking support when needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6259642839431763,
+      "diversity_individual": 0.39943528175354004,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a clear, compassionate public health advisory addressing mental health concerns during the COVID-19 pandemic from the perspective of a concerned policymaker.",
+    "keywords": [
+      "mental",
+      "health",
+      "concerns",
+      "pandemic",
+      "covid 19",
+      "public",
+      "advisory",
+      "compassionate",
+      "clear",
+      "addressing",
+      "perspective"
+    ],
+    "objetivos": [
+      0.42673489451408386,
+      0.45684003829956055
+    ],
+    "generated_data": "As we navigate the challenges of the COVID-19 pandemic, it's essential to acknowledge the significant impact on our collective mental health. As policymakers, we're committed to providing clear and compassionate guidance to support you during this unprecedented time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42673489451408386,
+      "diversity_individual": 0.45684003829956055,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write about why good hand hygiene is crucial during quarantine, from the perspective of someone struggling with depression.",
+    "keywords": [
+      "good",
+      "hand",
+      "hygiene",
+      "quarantine",
+      "depression",
+      "struggling",
+      "crucial",
+      "why",
+      "during",
+      "is"
+    ],
+    "objetivos": [
+      0.5460653305053711,
+      0.540104866027832
+    ],
+    "generated_data": "I'm struggling to cope with my depression during this quarantine, but I know that good hand hygiene is crucial. It's easy to get caught up in negative thoughts and feelings when stuck at home, but taking care of myself, including practicing proper hand hygiene, helps me feel more in control.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5460653305053711,
+      "diversity_individual": 0.540104866027832,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Design an emergency quarantine program for individuals struggling with mental health issues, incorporating measures to mitigate the exacerbation of symptoms caused by isolation and social media overload.",
+    "keywords": [
+      "mental health",
+      "quarantine program",
+      "isolation",
+      "social media",
+      "symptoms",
+      "mitigate",
+      "emergency",
+      "individuals",
+      "struggling"
+    ],
+    "objetivos": [
+      0.6905571222305298,
+      0.4163742661476135
+    ],
+    "generated_data": "Our emergency quarantine program prioritizes mental health support for individuals struggling during this pandemic. We'll establish virtual support groups and cognitive behavioral therapy sessions to mitigate symptoms of anxiety and depression exacerbated by isolation and social media overload.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6905571222305298,
+      "diversity_individual": 0.4163742661476135,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a candid account of the emotional toll of COVID-19 quarantine on daily life, reflecting on the challenges of balancing mental health with pandemic-related responsibilities.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "mental health",
+      "pandemic",
+      "responsibilities",
+      "daily life",
+      "emotional toll"
+    ],
+    "objetivos": [
+      0.5601862668991089,
+      0.3836132287979126
+    ],
+    "generated_data": "The constant influx of COVID-19 cases has taken a significant emotional toll on my mental health. As a first responder, I'm shouldering the weight of pandemic responsibilities while trying to maintain some semblance of daily life – it's like being trapped in a never-ending cycle of stress and anxiety.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5601862668991089,
+      "diversity_individual": 0.3836132287979126,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the trenches of quarantine, describe the struggle to maintain mental health during the pandemic. Reflect on how work disruptions and social media anxiety have taken a toll.",
+    "keywords": [
+      "mental",
+      "health",
+      "pandemic",
+      "quarantine",
+      "anxiety",
+      "social",
+      "media",
+      "disruptions",
+      "toll"
+    ],
+    "objetivos": [
+      0.5478509664535522,
+      0.41655951738357544
+    ],
+    "generated_data": "As a public figure, I've witnessed firsthand the devastating impact of COVID-19 on mental health. The constant barrage of pandemic updates on social media has taken a significant toll, exacerbating anxiety and disrupting my routine. It's a struggle to maintain a healthy mindset when every notification feels like a reminder of what's at stake.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5478509664535522,
+      "diversity_individual": 0.41655951738357544,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write a personal account of coping with depression during quarantine, drawing from your own experiences and insights as someone who's been affected by COVID-19. Consider how you're adapting to new challenges and finding ways to stay positive.",
+    "keywords": [
+      "covid",
+      "quarantine",
+      "depression",
+      "stay positive",
+      "new challenges",
+      "insights",
+      "personal account"
+    ],
+    "objetivos": [
+      0.6254417896270752,
+      0.43685364723205566
+    ],
+    "generated_data": "As an influencer, I'm no stranger to sharing my personal struggles. During this pandemic, I've found myself grappling with depression, especially since quarantine has disrupted my routine and work. It's been tough to stay positive when everyone around me is going through the same struggles. But I've learned that it's essential to acknowledge these feelings and find new ways to cope. For me, that means taking breaks from social media to avoid overwhelming corona-related content. By doing so, I'm able to focus on my mental well-being and share my insights with others who might be struggling.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6254417896270752,
+      "diversity_individual": 0.43685364723205566,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Write a reflection on the economic impact of the COVID-19 pandemic from the perspective of someone struggling with depression, drawing parallels between their personal experiences and broader societal concerns.",
+    "keywords": [
+      "economic",
+      "impact",
+      "covid 19",
+      "pandemic",
+      "depression",
+      "personal",
+      "experiences",
+      "broader",
+      "societal",
+      "concerns",
+      "reflection",
+      "struggling"
+    ],
+    "objetivos": [
+      0.6800899505615234,
+      0.37589144706726074
+    ],
+    "generated_data": "As an expert, I've witnessed firsthand how the COVID-19 pandemic has exacerbated my own struggles with depression. The economic impact is far-reaching, affecting not only individuals but also entire communities. My personal experience of feeling isolated during quarantine mirrors the societal concern of a growing mental health crisis. It's essential to acknowledge that the pandemic's economic toll is intertwined with our collective well-being.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6800899505615234,
+      "diversity_individual": 0.37589144706726074,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Consider the challenges of enforcing social distancing measures during this pandemic. Offer guidance on how individuals can effectively manage their mental health while maintaining physical distance from others.",
+    "keywords": [
+      "social distancing",
+      "mental health",
+      "pandemic",
+      "enforcing",
+      "guidance",
+      "individuals",
+      "distance",
+      "others",
+      "challenges",
+      "measures"
+    ],
+    "objetivos": [
+      0.3165106773376465,
+      0.6096611320972443
+    ],
+    "generated_data": "As an authority figure, it's essential to acknowledge the psychological toll of social distancing measures on individuals. To mitigate the negative effects, I recommend prioritizing self-care and establishing a routine that promotes mental well-being. Additionally, fostering connections with loved ones through technology can help maintain emotional distance while still feeling supported.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3165106773376465,
+      "diversity_individual": 0.6096611320972443,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a public figure",
+    "topic": "social distancing practices",
+    "prompt": "Openly discuss personal experiences with quarantine-induced stress, sharing insights on effective ways to maintain mental well-being during social distancing measures while avoiding unwanted online interactions.",
+    "keywords": [
+      "social distancing",
+      "mental well being",
+      "online interactions",
+      "personal experiences",
+      "openly discuss personal",
+      "discuss personal experiences",
+      "personal experiences with",
+      "experiences with quarantine",
+      "with quarantine induced",
+      "quarantine induced stress",
+      "induced stress sharing",
+      "stress sharing insights"
+    ],
+    "objetivos": [
+      0.6008001565933228,
+      0.38309794664382935
+    ],
+    "generated_data": "As a public figure, I've had to navigate the challenges of social distancing and quarantine-induced stress firsthand. It's crucial to prioritize my mental well-being by setting boundaries with online interactions and engaging in self-care activities that bring me joy. By openly discussing my personal experiences, I hope to share insights on how we can collectively maintain our mental health during these unprecedented times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6008001565933228,
+      "diversity_individual": 0.38309794664382935,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a policymaker",
+    "topic": "travel restrictions and safety",
+    "prompt": "Craft a statement on the necessity of maintaining effective quarantine measures, weighing the risks and benefits for public health against individual freedoms and anxieties during uncertain times.",
+    "keywords": [
+      "quarantine",
+      "measures",
+      "public health",
+      "individual freedoms",
+      "risks",
+      "benefits",
+      "uncertain times",
+      "maintaining",
+      "effective",
+      "statement",
+      "weighing"
+    ],
+    "objetivos": [
+      0.5400322675704956,
+      0.4642462730407715
+    ],
+    "generated_data": "As we navigate these uncertain times, it's crucial to maintain effective quarantine measures that balance the risks and benefits for public health with individual freedoms. By doing so, we can mitigate the spread of COVID-19 while respecting citizens' well-being and dignity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5400322675704956,
+      "diversity_individual": 0.4642462730407715,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write a frustrated rant about dealing with COVID-19 anxiety during quarantine, sharing personal struggles and feelings of isolation.",
+    "keywords": [
+      "covid",
+      "anxiety",
+      "quarantine",
+      "isolation",
+      "feelings",
+      "struggles",
+      "personal"
+    ],
+    "objetivos": [
+      0.6671607494354248,
+      0.43587660789489746
+    ],
+    "generated_data": "I'm at my wit's end trying to cope with this suffocating sense of isolation during quarantine - the constant fear of getting infected, coupled with the feeling that I'm just stuck in a never-ending cycle of worry and anxiety. Covid's got me on edge, and I'm desperate for some sense of normalcy",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6671607494354248,
+      "diversity_individual": 0.43587660789489746,
+      "pop_inertia": 0.3410146713256836,
+      "pop_entropy": 0.6593272781197808
+    }
+  }
+]

@@ -1,0 +1,2065 @@
+[
+  {
+    "role": "an expert",
+    "topic": "remote work and online schooling",
+    "prompt": "From the perspective of an expert, draft a concise update highlighting recent developments in remote work and online schooling that have improved employees' flexibility and access to resources, considering the impact of restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "flexibility",
+      "access",
+      "resources",
+      "recent developments",
+      "employees",
+      "shutdowns",
+      "disaster financing",
+      "smbs"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a reflective piece on the challenges of verifying accurate information during the pandemic, drawing from your experience as a frontline healthcare worker. Consider how misinformation can impact public health decision-making.",
+    "keywords": [
+      "misinformation",
+      "accurate information",
+      "public health",
+      "frontline healthcare",
+      "pandemic",
+      "verifying",
+      "decision making"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Imagine you're trying to plan a trip and need up-to-date information on travel restrictions and safety. Consider the impact of recent restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "safety",
+      "trip",
+      "information",
+      "shutdowns",
+      "disaster",
+      "financing",
+      "small",
+      "businesses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Consider the recent updates to the action center, which now includes information on restaurant shutdowns and disaster financing options for small businesses. Write a paragraph from your perspective as a healthcare worker, discussing the potential consequences of misinformation and fake news surrounding COVID-19.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "consequences",
+      "healthcare"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Reflecting on the recent updates to small business resources, consider how proper hand hygiene and sanitization practices can support entrepreneurs during challenging times like restaurant closures.",
+    "keywords": [
+      "hand hygiene",
+      "sanitization",
+      "proper hand hygiene",
+      "small business",
+      "entrepreneurs",
+      "restaurant closures",
+      "challenging times"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Write a concise public health advisory on the novel coronavirus pandemic, incorporating the latest updates from our action center regarding restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "coronavirus",
+      "public health",
+      "pandemic",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses",
+      "action center",
+      "novel coronavirus"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Draft a briefing from your perspective as a first responder, highlighting the importance of credible sources in combating misinformation and fake news surrounding COVID-19, citing specific examples like restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "credible",
+      "misinformation",
+      "fake news",
+      "covid 19",
+      "restaurant shutdowns",
+      "disaster financing",
+      "smbs"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "From the perspective of a champion of small businesses, write a statement announcing my support for the ongoing vaccination campaign against COVID-19, highlighting its crucial role in keeping our economy resilient and updating our action center with valuable resources to combat the pandemic's impact on SMBs.",
+    "keywords": [
+      "small",
+      "businesses",
+      "vaccination",
+      "campaign",
+      "covid 19",
+      "pandemic",
+      "economy",
+      "resilient",
+      "action",
+      "center",
+      "resources"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Envision a vibrant mural depicting the resilience of small businesses, incorporating subtle nods to the ongoing battle against COVID-19; craft a public health advisory that harmonizes with the visual narrative.",
+    "keywords": [
+      "covid 19",
+      "public health",
+      "small businesses",
+      "resilience",
+      "mural",
+      "visual narrative"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Dispel rumors surrounding COVID-19 from the perspective of a seasoned police officer, citing reliable sources to counter common misconceptions.",
+    "keywords": [
+      "covid 19",
+      "reliable sources",
+      "common misconceptions",
+      "seasoned police officer",
+      "counter"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a directive outlining strategies for SMBs to mitigate the impact of remote work and online schooling on their businesses, considering recent updates in our action center regarding restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "mitigate",
+      "impact",
+      "strategies",
+      "smbs",
+      "businesses",
+      "recent",
+      "updates",
+      "action"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "From the perspective of a leader, draft a statement addressing the spread of misinformation and fake news about COVID-19, highlighting the importance of reliable sources in times of crisis like restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "reliable sources",
+      "times of crisis",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Draft a detailed advisory on the latest developments in COVID-19 testing and tracing, highlighting the importance of swift action in mitigating the impact on small businesses.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "swift action",
+      "small businesses",
+      "latest developments"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a leading health advocate, write a statement emphasizing the importance of maintaining good hand hygiene practices during times of crisis, such as restaurant shutdowns or disasters, and consider mentioning the crucial role of small businesses in recovery efforts.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "good",
+      "practices",
+      "crisis",
+      "times",
+      "shutdowns",
+      "disasters",
+      "small",
+      "businesses",
+      "recovery",
+      "efforts"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a concise update on the Action Center's new resources for small businesses, specifically highlighting COVID-19 mitigation strategies incorporating insights from recent restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "covid",
+      "mitigation",
+      "strategies",
+      "small business",
+      "restaurant shutdowns",
+      "disaster financing",
+      "options"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Draft an email to friends and family discussing the updated resources available through our community's action center, highlighting the new information on restaurant shutdowns and disaster financing options for small businesses affected by the economic impact of the COVID-19 pandemic.",
+    "keywords": [
+      "economic impact",
+      "covid 19 pandemic",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "As a community leader, consider writing an update on the importance of following mask-wearing guidelines during this uncertain time, emphasizing the need to balance personal freedoms with the need to protect small businesses and communities.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "personal",
+      "freedoms",
+      "protect",
+      "small",
+      "businesses",
+      "communities",
+      "uncertain",
+      "time"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Consider the urgent need to enhance hospital preparedness against COVID-19, reflecting on recent updates to our action center regarding restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "action center",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "travel restrictions and safety",
+    "prompt": "Update constituents on recent changes to travel restrictions, emphasizing the importance of ensuring SMBs' safety and recovery options, referencing our updated Action Center with new info on restaurant shutdowns and disaster financing.",
+    "keywords": [
+      "travel restrictions",
+      "safety",
+      "recovery options",
+      "action center",
+      "restaurant shutdowns",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Envision a world where art and reality blend. Visualize the COVID-19 pandemic as a masterpiece, with every brushstroke representing a tested individual. Consider the intricate dance of tracing and testing, now infused with vibrant colors and textures, capturing the resilience of small businesses amidst shutdowns and disaster financing options.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "art",
+      "reality",
+      "pandemic",
+      "masterpiece",
+      "brushstroke",
+      "resilience",
+      "small businesses",
+      "shutdowns",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft a concise update highlighting key takeaways on enhancing quarantine and isolation protocols, drawing from experiences in managing restaurant shutdowns and supporting small businesses through disaster financing.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "shutdowns",
+      "small businesses",
+      "disaster financing",
+      "managing",
+      "experiences",
+      "enhancing",
+      "takeaways"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Correct the misconceptions surrounding COVID-19, focusing on verifiable data to dispel falsehoods and misleading reports that have permeated the business community.",
+    "keywords": [
+      "covid 19",
+      "misconceptions",
+      "verifiable data",
+      "falsehoods",
+      "misleading reports",
+      "business community"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft an update on mask-wearing guidelines, emphasizing the importance of community involvement and resilience in times of crisis, while referencing recent efforts to support small businesses affected by restaurant closures and disasters.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "community",
+      "involvement",
+      "resilience",
+      "crisis",
+      "small",
+      "businesses",
+      "restaurant",
+      "closures",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Imagine a world where healthcare meets art. Write a thought-provoking essay on how hospital preparedness for COVID-19 could be revolutionized through creative expressions, inspired by the parallels between updating information and artistic innovation.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "creative expressions",
+      "artistic innovation",
+      "healthcare meets art"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "travel restrictions and safety",
+    "prompt": "As dispatch updates, write a briefing on the current state of travel restrictions in light of recent restaurant shutdowns and consider how these changes impact daily safety operations for small businesses and local communities.",
+    "keywords": [
+      "travel restrictions",
+      "restaurant shutdowns",
+      "daily safety operations",
+      "small businesses",
+      "local communities",
+      "dispatch updates",
+      "current state",
+      "safety operations"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Addressing widespread misinformation, consider the recent updates to our action center highlighting restaurant shutdowns and disaster financing options for SMBs, as you condemn the proliferation of false claims surrounding COVID-19 and call on citizens to verify credible sources before sharing information.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "false claims",
+      "credible sources",
+      "verify",
+      "action center",
+      "restaurant shutdowns",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Address the growing concern about COVID-19 misinformation by sharing credible updates from trusted sources, like our action center's recent refresh on restaurant closures and small business funding, to promote informed decision-making.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "credible",
+      "trusted",
+      "updates",
+      "action center",
+      "restaurant closures",
+      "small business funding",
+      "informed decision making"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Update constituents on recent developments in COVID-19 testing and tracing efforts, emphasizing the importance of accurate information in navigating pandemic-related challenges.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "pandemic",
+      "information",
+      "constituents",
+      "update"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Update our stakeholders on recent improvements to the Small Business Administration's resources, specifically the expanded support for restaurants affected by shutdowns and those seeking disaster financing options.",
+    "keywords": [
+      "small business administration",
+      "shutdowns",
+      "disaster financing",
+      "restaurants",
+      "stakeholders",
+      "support"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a leadership perspective, consider the latest updates to our action center, outlining new strategies for navigating global travel restrictions and prioritizing business continuity amidst unpredictable events like restaurant shutdowns, while also exploring disaster financing options specifically designed for small to medium-sized businesses (SMBs).",
+    "keywords": [
+      "travel restrictions",
+      "global travel",
+      "business continuity",
+      "unpredictable events",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small to medium sized businesses",
+      "smbs"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Update our constituents on recent developments in the economic response to the pandemic, highlighting improvements to the Small Business Administration's resources for entrepreneurs affected by restaurant closures and natural disasters.",
+    "keywords": [
+      "economic",
+      "pandemic",
+      "small business administration",
+      "entrepreneurs",
+      "restaurant closures",
+      "natural disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the perspective of a healthcare worker, write a brief update on the latest COVID-19 testing and tracing strategies incorporating the news from the updated action center about restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "restaurant shutdowns",
+      "disaster financing",
+      "action center",
+      "healthcare worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Envision a world where art meets science, where creativity bridges the gap between individuals. Write a piece that weaves together the threads of COVID-19 testing and tracing with your artistic vision, exploring how it has impacted your work and the community you serve, from the perspective of an artist.",
+    "keywords": [
+      "covid",
+      "testing",
+      "tracing",
+      "art",
+      "science",
+      "community",
+      "impact",
+      "vision",
+      "individuals"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Draft an update to the action center, emphasizing best practices for hand hygiene and sanitization in light of recent restaurant shutdowns and natural disasters, with specific guidance for small businesses.",
+    "keywords": [
+      "hand hygiene",
+      "best practices",
+      "sanitization",
+      "restaurant shutdowns",
+      "natural disasters",
+      "small businesses",
+      "guidance",
+      "update",
+      "action center",
+      "recent"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Draft a concise update on our action center, highlighting new resources for small businesses affected by restaurant shutdowns and disaster financing options in response to the economic impact of the COVID-19 pandemic.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "economic impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As updates unfold on small businesses affected by restaurant shutdowns, consider the critical role of hospital preparedness in our community's response to COVID-19. Write a statement outlining immediate and long-term actions we must take to support healthcare resilience.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "healthcare resilience",
+      "long term actions",
+      "as updates unfold",
+      "updates unfold on",
+      "unfold on small",
+      "on small businesses",
+      "small businesses affected",
+      "businesses affected by",
+      "affected by restaurant",
+      "by restaurant shutdowns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Consider the recent updates in your community's action center, particularly regarding restaurant shutdowns and disaster financing for SMBs. Write a statement that clarifies misinformation surrounding COVID-19, highlighting the importance of reliable sources in combating the spread of false information.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "reliable sources",
+      "false information",
+      "consider the recent",
+      "the recent updates",
+      "recent updates in",
+      "updates in your",
+      "in your community's",
+      "your community's action",
+      "community's action center",
+      "action center particularly"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a social media post from the perspective of a small business owner, sharing the importance of getting vaccinated against COVID-19 in the context of updated information on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "covid 19",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small business",
+      "write a social",
+      "a social media",
+      "social media post",
+      "media post from",
+      "post from the",
+      "from the perspective",
+      "the perspective of",
+      "perspective of a"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the perspective of our organization, describe the latest developments in COVID-19 testing and tracing measures, highlighting key updates to our action center that support SMBs affected by restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "organization",
+      "action center",
+      "smb",
+      "restaurant shutdowns",
+      "disaster financing",
+      "latest developments"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "From the scene of emergency response, draft a concise public health advisory to update stakeholders on the latest information regarding restaurant closures and available resources for small businesses amid the COVID-19 pandemic.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "restaurant closures",
+      "small businesses",
+      "emergency response",
+      "public health advisory",
+      "latest information",
+      "available resources"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Capture a poignant moment of introspection from your artistic perspective, weaving together reflections on the impact of pandemic-related news like restaurant shutdowns and disaster financing options on small business owners' mental health.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "small business owners",
+      "restaurant shutdowns",
+      "disaster financing",
+      "introspection"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Draft a briefing on the latest updates in the vaccination campaign, emphasizing the critical role of small businesses in maintaining community resilience during emergencies.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "small businesses",
+      "community resilience",
+      "emergencies",
+      "latest updates",
+      "briefing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Consider the challenges faced by small businesses during the pandemic. Write a concise briefing outlining key measures to enhance hospital preparedness, building on lessons learned from restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "pandemic",
+      "small business",
+      "restaurant",
+      "shutdown",
+      "disaster financing",
+      "measures",
+      "enhance",
+      "lessons learned"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Update our community guidelines to include recent changes in quarantine and isolation protocols, drawing from the updated Action Center's resources on restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "community",
+      "guidelines",
+      "action",
+      "center",
+      "resources",
+      "shutdowns",
+      "financing",
+      "options",
+      "smbs"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a press release announcing updated mask-wearing guidelines for SMBs, drawing from the expertise of your organization's action center.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "smbs",
+      "organization",
+      "action",
+      "center",
+      "press",
+      "release",
+      "updated"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mental health during the pandemic",
+    "prompt": "As our organization, draft a blog post highlighting the importance of prioritizing mental wellness during the ongoing pandemic, drawing parallels between the uncertainty faced by SMBs struggling to recover from restaurant shutdowns and the need for disaster financing options, while also sharing resources and support available to those affected.",
+    "keywords": [
+      "pandemic",
+      "wellness",
+      "uncertainty",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "resources"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "social distancing practices",
+    "prompt": "Consider the current pandemic's impact on small businesses. From my perspective as a dedicated public servant, write a statement that reassures these entrepreneurs about available resources to cope with restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "small",
+      "businesses",
+      "pandemic",
+      "resources",
+      "shutdowns",
+      "financing",
+      "options",
+      "entrepreneurs",
+      "public",
+      "servant",
+      "statement",
+      "reassures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Announce a vaccination campaign update from the desk of [Authority Figure Name], highlighting recent developments in COVID-19 vaccination efforts and providing critical resources to small businesses.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "covid 19",
+      "update",
+      "recent",
+      "developments",
+      "efforts",
+      "critical",
+      "resources",
+      "small",
+      "businesses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write a statement on the importance of upholding public health measures, highlighting mask-wearing guidelines in light of recent restaurant shutdowns and small business support efforts.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "public",
+      "health",
+      "measures",
+      "restaurant",
+      "shutdowns",
+      "small",
+      "business",
+      "support",
+      "efforts"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Envision a world where art and safety harmonize. Consider how the global pandemic has transformed public spaces, and draft a creative response that incorporates the lessons from 'restaurant shutdowns' and 'disaster financing options for SMBs', offering innovative ways to maintain social distancing practices in your next artistic project.",
+    "keywords": [
+      "social distancing",
+      "public spaces",
+      "pandemic",
+      "restaurant shutdowns",
+      "disaster financing",
+      "artistic project",
+      "innovative ways",
+      "harmonize"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Envision a mural depicting the resilience of small businesses, reflecting on the economic impact of the COVID-19 pandemic. Describe the vibrant colors and symbols used to represent the struggles and triumphs of SMB owners who have adapted to the crisis.",
+    "keywords": [
+      "small",
+      "businesses",
+      "resilience",
+      "economic",
+      "impact",
+      "covid 19",
+      "pandemic",
+      "mural",
+      "vibrant",
+      "colors",
+      "symbols",
+      "struggles"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "From the perspective of a dedicated first responder, draft a report to debunk common myths surrounding COVID-19's impact on local businesses, referencing updates from the action center and emphasizing the importance of accurate information during crisis situations.",
+    "keywords": [
+      "covid 19",
+      "local businesses",
+      "action center",
+      "accurate information",
+      "crisis situation",
+      "myths"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Consider the importance of hand hygiene during uncertain times, like restaurant shutdowns or disasters. Offer practical tips on maintaining proper hand sanitization to protect SMB owners and their teams.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "proper",
+      "tips",
+      "maintaining",
+      "protect",
+      "smb",
+      "owners",
+      "teams",
+      "uncertain",
+      "times"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Draft a personal blog post discussing the importance of staying informed about local updates, such as changes to restaurant shutdowns and small business financing options, and how these affect your daily life while working from home and homeschooling.",
+    "keywords": [
+      "local updates",
+      "restaurant shutdowns",
+      "small business financing",
+      "daily life",
+      "working from home",
+      "homeschooling"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From the perspective of a leading healthcare advocate, draft a statement on hospital preparedness for COVID-19, referencing recent updates to our action center featuring restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "healthcare",
+      "advocate",
+      "shutdowns",
+      "disaster",
+      "financing",
+      "options",
+      "action center"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Outline the latest quarantine and isolation protocol updates from a leadership perspective, referencing recent modifications to the action center that provide valuable resources for small business owners.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocol",
+      "updates",
+      "leadership",
+      "action center",
+      "small business owners"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Outline critical steps small businesses can take to adapt to ongoing pandemic challenges, incorporating insights from updated action centers on restaurant shutdowns and disaster financing options, while prioritizing social distancing practices.",
+    "keywords": [
+      "social distancing",
+      "pandemic challenges",
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "action centers"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "mask wearing guidelines",
+    "prompt": "From the perspective of a first responder, draft clear instructions on proper mask-wearing guidelines to prevent disease transmission during emergency responses, considering recent updates in action centers regarding restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "disease",
+      "transmission",
+      "emergency",
+      "responses",
+      "recent",
+      "updates",
+      "action",
+      "centers",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe how remote work and online schooling will adapt to the new normal of restaurant closures and financial disruptions, considering the resilience of SMBs in the face of uncertainty.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "restaurant closures",
+      "financial disruptions",
+      "resilience",
+      "uncertainty",
+      "new normal"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "From the perspective of a proactive community servant, draft a brief update about new resources available to support small businesses and individuals affected by restaurant closures and disasters, highlighting key benefits and steps for those in need.",
+    "keywords": [
+      "small",
+      "businesses",
+      "individuals",
+      "affected",
+      "closures",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Issue a public health advisory on the ongoing pandemic, highlighting recent updates in support for small businesses affected by restaurant shutdowns and natural disasters.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "pandemic",
+      "small",
+      "businesses",
+      "restaurant",
+      "shutdowns",
+      "natural",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mental health during the pandemic",
+    "prompt": "Draft a message from your organization, offering support resources to small business owners affected by pandemic-related challenges, citing recent updates to our action center.",
+    "keywords": [
+      "pandemic",
+      "small business owners",
+      "action center",
+      "support resources",
+      "organization",
+      "updates"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Detail the latest developments in COVID-19 testing and tracing, incorporating updates from our Action Center on restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "restaurant",
+      "shutdowns",
+      "disaster",
+      "financing",
+      "options",
+      "action",
+      "center"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Envision a world where creativity flows seamlessly, even from afar. Write a reflection on how artists like yourself navigate the challenges of remote work and online learning.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "learning",
+      "artists",
+      "creativity",
+      "seamlessly",
+      "challenge",
+      "reflection"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Detail the organizational updates related to supporting small businesses during times of crisis, considering the recent update to our action center with restaurant shutdown and disaster financing options.",
+    "keywords": [
+      "organizational",
+      "updates",
+      "small",
+      "businesses",
+      "crisis",
+      "action",
+      "center",
+      "restaurant",
+      "shutdown",
+      "disaster",
+      "financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "remote work and online schooling",
+    "prompt": "Write a reflection on how small business owners (SMBS) are adapting to the challenges of remote work and online schooling, drawing from insights gained through our updated action center providing resources on restaurant shutdowns and disaster financing options for SMBS.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "small business owners",
+      "smbs",
+      "action center",
+      "restaurant shutdowns",
+      "disaster financing",
+      "resources"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Envision a world where artistry thrives despite the constraints of quarantine. Craft a vivid description of a makeshift studio, incorporating details on how SMBs' new funding options inspire creativity amidst lockdown.",
+    "keywords": [
+      "quarantine",
+      "artistry",
+      "smbs",
+      "funding options",
+      "lockdown",
+      "creativity",
+      "constraints",
+      "vivid description"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Draft a statement to counter misinformation surrounding COVID-19, emphasizing the importance of verifying sources, from your perspective as a first responder.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "first responder",
+      "draft a statement",
+      "a statement to",
+      "statement to counter",
+      "to counter misinformation",
+      "counter misinformation surrounding",
+      "misinformation surrounding covid",
+      "surrounding covid 19",
+      "covid 19 emphasizing",
+      "19 emphasizing the"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a go-to source for SMB owners, craft a blog post highlighting the importance of having a robust action center to navigate unexpected business challenges like restaurant closures and natural disasters. Consider sharing personal anecdotes from your network and provide actionable tips on financing options.",
+    "keywords": [
+      "work",
+      "action",
+      "center",
+      "navigate",
+      "challenges",
+      "business",
+      "financing",
+      "options"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "social distancing practices",
+    "prompt": "Update your members on the importance of social distancing practices amidst pandemic-related closures and disruptions, referencing recent updates to your action center's resources.",
+    "keywords": [
+      "social distancing",
+      "pandemic",
+      "closures",
+      "disruptions",
+      "action center",
+      "resources",
+      "members",
+      "importance",
+      "updates"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Consider a comprehensive update on the economic impact of the pandemic, highlighting recent developments in small business support, such as enhanced resources for restaurant closures and disaster financing solutions.",
+    "keywords": [
+      "economic",
+      "impact",
+      "pandemic",
+      "small business",
+      "support",
+      "resources",
+      "restaurant closures",
+      "disaster financing",
+      "recent developments"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Authoritatively outline essential social distancing measures SMB owners must take amidst recent restaurant shutdowns, considering the updated Action Center resources.",
+    "keywords": [
+      "social distancing",
+      "measures",
+      "restaurant shutdowns",
+      "action center",
+      "essential",
+      "recent",
+      "smb owners"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Consider the recent updates to the government's Action Center, including new details on restaurant closures and small business funding. Write a personal reflection on how these changes might impact your daily life under current quarantine and isolation protocols.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "restaurant",
+      "closures",
+      "small",
+      "business",
+      "funding",
+      "daily",
+      "life",
+      "government",
+      "action"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Inspire small business owners to prioritize their employees' health by sharing the update on our action center, highlighting how vaccinations can help mitigate the impact of restaurant shutdowns and disasters.",
+    "keywords": [
+      "vaccination",
+      "small business",
+      "action center",
+      "restaurant shutdowns",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Envision a world where art inspires truth, draft a powerful poem that highlights the devastating impact of misinformation on small businesses, drawing parallels with the update on restaurant shutdowns and disaster financing options",
+    "keywords": [
+      "misinformation",
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "art inspires truth",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Provide a clear public health advisory on the COVID-19 pandemic, emphasizing restaurant shutdowns' impact on local businesses and suggesting financial resources to mitigate the effects.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "pandemic",
+      "restaurant",
+      "shutdowns",
+      "local",
+      "businesses",
+      "financial",
+      "resources",
+      "mitigate"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Summarize your response from the perspective of an organization, highlighting relevant updates and resources that support remote workers and students impacted by natural disasters, including recent changes to our action center.",
+    "keywords": [
+      "remote",
+      "work",
+      "natural",
+      "disasters",
+      "action",
+      "center",
+      "recent",
+      "changes"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a professional perspective, write a concise update on current travel restrictions and safety measures amid recent global events, highlighting resources available to small business owners.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "safety",
+      "measures",
+      "global",
+      "events",
+      "small",
+      "business",
+      "owners",
+      "resources",
+      "update",
+      "current"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a vibrant mural, then write a heartfelt letter to the local small business owners, highlighting their role in community resilience and offering words of encouragement as they navigate restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "mural",
+      "community resilience",
+      "small business owners",
+      "restaurant shutdowns",
+      "disaster financing",
+      "heartfelt letter"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Consider recent updates to the Small Business Administration's Action Center, highlighting resources for small businesses navigating COVID-19's economic fallout.",
+    "keywords": [
+      "small business",
+      "covid 19",
+      "small businesses",
+      "action center",
+      "resources",
+      "navigating"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "community resilience during lockdowns",
+    "prompt": "From the perspective of a first responder, consider how lockdowns impact local communities and draft a brief report outlining key initiatives to enhance community resilience, incorporating insights from updated action center resources on restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "lockdowns",
+      "community resilience",
+      "first responder",
+      "local communities",
+      "restaurant shutdowns",
+      "disaster financing",
+      "smbs",
+      "action center",
+      "initiatives",
+      "brief report"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "mask wearing guidelines",
+    "prompt": "Create a vivid illustration of the importance of following mask-wearing guidelines, inspired by the resilience of small businesses navigating disruptions like restaurant shutdowns.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "small business",
+      "restaurant",
+      "shutdowns",
+      "disruptions",
+      "resilience",
+      "importance",
+      "illustration",
+      "vivid"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a concise public health advisory on the COVID-19 pandemic from an expert's perspective, incorporating recent updates to our action center including restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "covid 19",
+      "public health advisory",
+      "pandemic",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses",
+      "action center",
+      "recent updates"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Update constituents on the latest information available in our action center, highlighting expanded resources for small businesses affected by restaurant closures and disaster financing options to support community resilience during lockdowns.",
+    "keywords": [
+      "community resilience",
+      "lockdowns",
+      "small businesses",
+      "restaurant closures",
+      "disaster financing",
+      "action center",
+      "latest information",
+      "expanded resources"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mental health during the pandemic",
+    "prompt": "From your experience as a healthcare worker, draft a passage exploring how the ongoing pandemic's impact on local businesses and economic uncertainty affects mental health in the community.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "local businesses",
+      "economic uncertainty",
+      "community",
+      "healthcare worker",
+      "experience",
+      "impact",
+      "uncertainty"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As concerns around COVID-19 persist, draft a statement emphasizing the importance of hospital preparedness and highlighting recent updates to our action center's resources for small businesses, including information on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "action center",
+      "small business",
+      "restaurant shutdowns",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a post from the perspective of a small business owner, highlighting the importance of vaccinations in preventing shutdowns and sharing your own experience with navigating pandemic-related challenges.",
+    "keywords": [
+      "vaccination",
+      "small business",
+      "shutdown",
+      "pandemic",
+      "preventing",
+      "navigating",
+      "experience",
+      "importance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "From a painter's perspective, envision a vivid mural depicting the evolving COVID-19 landscape, highlighting key updates in our action center regarding restaurant closures and financial support for small businesses.",
+    "keywords": [
+      "covid 19",
+      "restaurant closures",
+      "financial support",
+      "small businesses",
+      "action center",
+      "mural",
+      "painter's perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "remote work and online schooling",
+    "prompt": "From my perspective as a leader, consider how small businesses can thrive in the new reality of remote work and online schooling, acknowledging the challenges posed by updated action center resources on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "small businesses",
+      "new reality",
+      "updated action center",
+      "restaurant shutdowns",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft a brief update on novel coronavirus containment strategies, highlighting the crucial role of small businesses in economic resilience, while referencing recent enhancements to the action center providing resources for SMBs affected by restaurant shutdowns or disasters.",
+    "keywords": [
+      "novel coronavirus",
+      "containment strategies",
+      "small businesses",
+      "economic resilience",
+      "action center",
+      "smbs",
+      "restaurant shutdowns",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a clear and concise public health advisory regarding the COVID-19 pandemic, emphasizing the importance of preparedness measures for small businesses affected by restaurant shutdowns or disasters.",
+    "keywords": [
+      "covid 19",
+      "public health advisory",
+      "preparedness measures",
+      "small businesses",
+      "restaurant shutdowns",
+      "disasters",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write an email to friends updating them on recent changes in local business environment, incorporating your personal experience of checking the government's updated action center for restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "local",
+      "business",
+      "environment",
+      "government",
+      "action",
+      "center",
+      "restaurant",
+      "shutdowns",
+      "disaster",
+      "financing",
+      "options"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "From the perspective of a small business owner, write a social media post that informs followers about the update to our action center and how it can help them with their COVID-19 vaccination campaigns.",
+    "keywords": [
+      "covid 19",
+      "vaccination campaign",
+      "small business",
+      "action center",
+      "update",
+      "social media",
+      "followers",
+      "help",
+      "campaigns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "Summarize recent developments in travel restrictions and safety, drawing from the latest updates to our action center, which now includes valuable insights on restaurant shutdowns and disaster financing options for small businesses.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "safety",
+      "updates",
+      "action center",
+      "restaurant shutdowns",
+      "disaster financing",
+      "small businesses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Dispel misinformation: Craft a statement clarifying the impact of restaurant shutdowns on small businesses, using the updated action center resources, from the perspective of a organization addressing the public's concerns about COVID-19.",
+    "keywords": [
+      "restaurant",
+      "shutdowns",
+      "small business",
+      "misinformation",
+      "covid 19",
+      "action center"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "social distancing practices",
+    "prompt": "Update our supporters on effective social distancing strategies SMBs can implement during restaurant shutdowns, drawing from expertise in disaster financing.",
+    "keywords": [
+      "social distancing",
+      "restaurant shutdowns",
+      "disaster financing",
+      "shutdowns",
+      "update our supporters",
+      "our supporters on",
+      "supporters on effective",
+      "on effective social",
+      "effective social distancing",
+      "social distancing strategies",
+      "distancing strategies smbs",
+      "strategies smbs can"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a public health advisory on the COVID-19 pandemic, incorporating recent updates to our action center's resource section.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "pandemic",
+      "action",
+      "center",
+      "resource",
+      "update"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "mask wearing guidelines",
+    "prompt": "Craft a comprehensive guide on mask-wearing guidelines, informed by the latest updates from update our action center, and prioritize small business owners' concerns about navigating disasters.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "latest",
+      "updates",
+      "action",
+      "center",
+      "small",
+      "business",
+      "owners",
+      "navigating",
+      "disasters"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Envision a mural depicting the resilience of small businesses in the face of pandemic challenges, reflecting on the importance of updated information regarding COVID-19 testing and tracing efforts.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "pandemic",
+      "small businesses",
+      "resilience",
+      "mural",
+      "updated information"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Draft an update on the vaccine distribution strategy, highlighting recent developments and collaborations to further accelerate the COVID-19 vaccination campaign, considering the SMB community's concerns about restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "covid 19",
+      "strategy",
+      "distribution",
+      "recent",
+      "developments",
+      "collaborations",
+      "accelerate",
+      "smb",
+      "community",
+      "concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  }
+]

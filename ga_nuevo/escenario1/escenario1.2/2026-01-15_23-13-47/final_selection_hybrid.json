@@ -1,0 +1,122 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Imagine yourself as someone closely monitoring the COVID-19 pandemic globally; discuss ways to mitigate rapid case growth in East Asia, particularly highlighting the need for improved medical facilities and remote measures.",
+    "keywords": [
+      "global",
+      "east",
+      "cases",
+      "case growth",
+      "remote",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.9444388747215271,
+      0.5099283158779144
+    ],
+    "generated_data": "Brother, let's take a look at Italy's case - first few cases came on 31st January. Now, Italy's topping the death list due to corona virus cases booming very fast! Medical facilities are also not good in South East Asia, and you have neighbors with worst conditions. Your government must be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9444388747215271,
+      "diversity_individual": 0.5099283158779144,
+      "pop_inertia": 0.36281211853027345,
+      "pop_entropy": 0.6751678680342401
+    },
+    "fitness": 0,
+    "topsis_score": 0.9546278716362099
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a powerful mural celebrating the unsung heroes of Italy's response to COVID-19 pandemic, highlighting the struggles and triumphs of a resilient community amidst the crisis.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.27255693078041077,
+      0.7649569511413574
+    ],
+    "generated_data": "As the Italian Republic battled COVID-19, brotherhood and sisterhood shone like a beacon in the darkness. A champion was born, as every case growth sparked a blue-belly response - a testament to the indomitable spirit of those who stood together against the pandemic's might.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.27255693078041077,
+      "diversity_individual": 0.7649569511413574,
+      "pop_inertia": 0.35015769958496096,
+      "pop_entropy": 0.6714976517950462
+    },
+    "fitness": 0,
+    "topsis_score": 0.08449349609156723
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a police officer, write an internal memo advising colleagues on mitigating the spread of misinformation about remote work and online schooling in Italy, referencing recent events in the Italian Republic where cases skyrocketed, and provide guidance on verifying information to avoid a 'blue-belly' situation.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "admonition",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.2672082781791687,
+      0.7602437734603882
+    ],
+    "generated_data": "To my fellow officers, as we navigate the challenges of remote work and online schooling in Italy, it's crucial we remain vigilant against misinformation. Recent events have shown that even seemingly minor incidents can escalate quickly, as seen in the Italian Republic where cases surged rapidly. To avoid a 'blue-belly' situation, let's prioritize verifying information before sharing it with others. As your trusted partners, I urge you to exercise caution and use official sources when disseminating facts about remote work and online schooling. Remember, misinformation can spread like wildfire, so let's stay informed and responsible in our approach.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2672082781791687,
+      "diversity_individual": 0.7602437734603882,
+      "pop_inertia": 0.37131481170654296,
+      "pop_entropy": 0.680111895009563
+    },
+    "fitness": 0,
+    "topsis_score": 0.07815323261170855
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Design a public service announcement poster highlighting the importance of paw hygiene in the context of Italy's struggle against corona virus cases, incorporating blue-belly as a metaphor for good habits and featuring visuals that emphasize soap and water.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.266985148191452,
+      0.7700136750936508
+    ],
+    "generated_data": "Get your paws clean! Like Italy's fight against Corona, keep your hands (and paws) free from germs. Remember, a blue-belly is not just for ducks - it's a symbol of good hygiene! Soap up and wash away those nasty pathogens. Your health depends on it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.266985148191452,
+      "diversity_individual": 0.7700136750936508,
+      "pop_inertia": 0.3833069610595703,
+      "pop_entropy": 0.6761293549598842
+    },
+    "fitness": 0,
+    "topsis_score": 0.07884035944105641
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I patrol the streets, I'm concerned about the spread of misinformation amidst corona virus cases. Write a statement emphasizing the importance of verifying information before spreading it further.",
+    "keywords": [
+      "misinformation",
+      "cases",
+      "concern"
+    ],
+    "objetivos": [
+      0.47229161858558655,
+      0.6640944182872772
+    ],
+    "generated_data": "As your trusted law enforcement officer, I urge you to exercise caution and verify the accuracy of information before sharing it online. With the rise in corona virus cases, it's crucial we don't spread misinformation that can exacerbate concern and put our community at risk.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47229161858558655,
+      "diversity_individual": 0.6640944182872772,
+      "pop_inertia": 0.38481815338134767,
+      "pop_entropy": 0.687275239397738
+    },
+    "fitness": 0,
+    "topsis_score": 0.34702875521536314
+  }
+]

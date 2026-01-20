@@ -1,0 +1,2709 @@
+[
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Envision a world where creativity flows seamlessly, even from afar. Write a reflection on how artists like yourself navigate the challenges of remote work and online learning.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "learning",
+      "artists",
+      "creativity",
+      "seamlessly",
+      "challenge",
+      "reflection"
+    ],
+    "objetivos": [
+      -0.0025978460907936096,
+      0.9043167605996132
+    ],
+    "generated_data": "As an artist, I've learned to harness my creativity in the midst of remote work and online learning. With seamless access to resources and inspiration, I can now focus on perfecting my craft, even from afar.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.0025978460907936096,
+      "diversity_individual": 0.9043167605996132,
+      "pop_inertia": 0.3496318054199219,
+      "pop_entropy": 0.643535168732208
+    }
+  },
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As the leader of the effort to support small businesses during the pandemic, write a clear and concise piece addressing common misconceptions about disaster financing options and restaurant shutdowns, focusing on online resources available through our action center.",
+    "keywords": [
+      "online",
+      "disaster financing",
+      "financing",
+      "common misconceptions",
+      "time",
+      "action center",
+      "personal",
+      "shutdowns",
+      "leadership",
+      "uncertain",
+      "business",
+      "initiatives"
+    ],
+    "objetivos": [
+      0.7779499292373657,
+      0.623775988817215
+    ],
+    "generated_data": "As the leader of this initiative, I want to clarify that disaster financing options are not limited by time constraints. Our action center has been updated with valuable information on restaurant shutdowns and financing opportunities for SMBs. Don't let common misconceptions hold you back - explore our online resources to navigate these uncertain times and ensure your business remains strong.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7779499292373657,
+      "diversity_individual": 0.623775988817215,
+      "pop_inertia": 0.4080051040649414,
+      "pop_entropy": 0.6524879231114527
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a seasoned police officer and influencer, clarify the most common misconceptions about small businesses' access to resources and financing options amidst restaurant shutdowns, ensuring your response is accurate and dispels misinformation.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "small",
+      "financing",
+      "resources",
+      "common misconceptions",
+      "shutdowns",
+      "business",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.6442257165908813,
+      0.6736652255058289
+    ],
+    "generated_data": "As a seasoned police officer and influencer, I'm here to clear up some common misconceptions about small businesses' access to resources and financing options during restaurant shutdowns. Let's get the dispatch updates straight - there are more options available than you might think, so don't let misinformation shut down your business too!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6442257165908813,
+      "diversity_individual": 0.6736652255058289,
+      "pop_inertia": 0.4220995330810547,
+      "pop_entropy": 0.6628530092232178
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "sociable outdistance praxis",
+    "prompt": "As the seasoned police officer in charge of our city's Action Center, craft a clear and concise statement addressing shutdowns affecting small businesses (smbs) and dispelling any misinformation surrounding these closures.",
+    "keywords": [
+      "shutdowns",
+      "misinformation",
+      "seasoned police officer",
+      "action center",
+      "businesses",
+      "business",
+      "smbs"
+    ],
+    "objetivos": [
+      0.9158616065979004,
+      0.5975801944732666
+    ],
+    "generated_data": "As the leader of our city's Action Center, I'm committed to providing accurate information about restaurant shutdowns and disaster financing options for SMBs. Our updated action center now offers a wealth of resources to help small businesses navigate these challenging times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9158616065979004,
+      "diversity_individual": 0.5975801944732666,
+      "pop_inertia": 0.44062347412109376,
+      "pop_entropy": 0.6614856032749586
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "travel restrictions and safety",
+    "prompt": "As an artist, create a poetic reflection on navigating the constraints of lockdown and finding inspiration in unexpected places, while incorporating the challenges faced by SMBs and restaurant shutdowns, and the importance of staying updated with local news to stay creative during uncertain times.",
+    "keywords": [
+      "lockdown",
+      "restaurant shutdowns",
+      "homeschooling",
+      "constraints",
+      "daily life",
+      "local updates",
+      "smbs",
+      "creativity"
+    ],
+    "objetivos": [
+      0.11419928818941116,
+      0.8561044931411743
+    ],
+    "generated_data": "In lockdown's confine, I find my muse in shadows cast, where creativity blooms like a secret garden, free from constraints. Like small businesses, our artistry adapts, finding inspiration in unexpected places, as we navigate the shutdowns and updates that shape our daily life.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11419928818941116,
+      "diversity_individual": 0.8561044931411743,
+      "pop_inertia": 0.44062347412109376,
+      "pop_entropy": 0.6614856032749586
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Craft a social media post clarifying the impact of misinformation on small businesses during the pandemic, highlighting the importance of verifying credible sources and utilizing our Action Center for accurate information about closures and financing options.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.6701111793518066,
+      0.6498941481113434
+    ],
+    "generated_data": "Don't fall victim to COVID-19 misinformation! As an organization, we're committed to supporting small businesses affected by shutdowns and restrictions. Our updated Action Center now features reliable info on disaster financing options and restaurant closures. Verify credible sources and get accurate answers at our Action Center - your trusted resource for navigating the pandemic!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6701111793518066,
+      "diversity_individual": 0.6498941481113434,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a business influencer, explain how entrepreneurs can effectively navigate the challenges of disaster recovery by leveraging their updated action center for SMBs and exploring new options for disaster financing to get back on track at work in no time.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.891780436038971,
+      0.6205686032772064
+    ],
+    "generated_data": "As an entrepreneur, navigating the challenges of disaster recovery can be overwhelming. But with our updated Action Center for SMBs, you now have access to more information about restaurant shutdowns and disaster financing options to help you get back on track quickly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.891780436038971,
+      "diversity_individual": 0.6205686032772064,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance praxis",
+    "prompt": "As we navigate the challenges of sociable outdistance praxis, write a reflection on how seasoned police officers can use their expertise to protect small business owners from impending shutdowns and disasters, highlighting the importance of disaster financing options and hand-in-hand guidance in mitigating these risks.",
+    "keywords": [
+      "seasoned police officer",
+      "hand",
+      "disaster financing",
+      "protect",
+      "owners",
+      "shutdowns",
+      "navigate",
+      "mitigate",
+      "maintaining",
+      "smb"
+    ],
+    "objetivos": [
+      0.4420353174209595,
+      0.7219463288784027
+    ],
+    "generated_data": "As I reflect on our journey, I realize that seasoned police officers are more than just law enforcement experts - they're guardians who can use their keen instincts to protect small business owners from impending shutdowns and disasters. By offering hand-in-hand guidance on navigating disaster financing options, these officers can help SMB owners maintain a strong foundation and mitigate the risks of unexpected events.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4420353174209595,
+      "diversity_individual": 0.7219463288784027,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the owner of an SMB navigating restaurant shutdowns during a crisis, provide tips on how to properly maintain hand hygiene and sanitization, highlighting the importance of protecting employees and customers in restaurants.",
+    "keywords": [
+      "restaurants",
+      "disaster financing",
+      "protect",
+      "owners",
+      "proper",
+      "tips",
+      "sanitization",
+      "hand",
+      "maintaining",
+      "smb"
+    ],
+    "objetivos": [
+      0.44463253021240234,
+      0.703731894493103
+    ],
+    "generated_data": "As you navigate the challenges of a shutdown, remember to prioritize proper hand hygiene and sanitization practices in your restaurant. This not only protects employees and customers but also helps maintain a clean environment for reopening.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.44463253021240234,
+      "diversity_individual": 0.703731894493103,
+      "pop_inertia": 0.4164036560058594,
+      "pop_entropy": 0.651173759993571
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write tips on maintaining proper hand sanitization during a lockdown to prevent the spread of illness in restaurants, highlighting the importance for SMB owners and their employees to protect their business and health.",
+    "keywords": [
+      "lockdown",
+      "restaurants",
+      "disaster financing",
+      "protect",
+      "work",
+      "tips",
+      "owners",
+      "proper",
+      "sanitization",
+      "maintaining",
+      "business",
+      "smb"
+    ],
+    "objetivos": [
+      0.06394582241773605,
+      0.8745962083339691
+    ],
+    "generated_data": "To maintain proper hand sanitization during a lockdown, remember to frequently wash your hands with soap and water for at least 20 seconds. Additionally, use hand sanitizer that contains at least 60% alcohol and apply it properly by rubbing it thoroughly onto all surfaces of your hands until they are dry.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06394582241773605,
+      "diversity_individual": 0.8745962083339691,
+      "pop_inertia": 0.42521621704101564,
+      "pop_entropy": 0.6510138549941913
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a trusted influencer on remote work and online schooling, summarize the recent updates to our action center highlighting how homeschooling families can access reliable sources for science-based learning and community resources while working from home in their own community's action center.",
+    "keywords": [
+      "science",
+      "community's action center",
+      "homeschooling",
+      "in your community's",
+      "working from home",
+      "the recent updates",
+      "reliable sources"
+    ],
+    "objetivos": [
+      0.20932833850383759,
+      0.8148546367883682
+    ],
+    "generated_data": "The recent updates to our action center have been a game-changer for homeschooling families! Now, you can easily find reliable sources for science-based learning and community resources right in your community's action center. Whether you're working from home or not, this is a must-know resource for any family looking to stay connected and supported.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.20932833850383759,
+      "diversity_individual": 0.8148546367883682,
+      "pop_inertia": 0.4257150650024414,
+      "pop_entropy": 0.6520631423066099
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a thought-provoking art piece that reflects on the importance of reliable information sources in today's digital age, where options for learning from misinformation are plentiful. Focus on the consequences of believing fake news in your artistic representation.",
+    "keywords": [
+      "options",
+      "reflection",
+      "learning",
+      "work",
+      "business",
+      "creativity"
+    ],
+    "objetivos": [
+      -0.030762774869799614,
+      0.9491335414350033
+    ],
+    "generated_data": "A kaleidoscope of distorted truth unfolds, its fragments piercing the veil of reality. In this realm, misinformation weaves a tapestry of confusion, where the lines between fact and fiction blur like watercolors on wet paper.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.030762774869799614,
+      "diversity_individual": 0.9491335414350033,
+      "pop_inertia": 0.4306697082519531,
+      "pop_entropy": 0.6603760698268156
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Generate an update on social media about the importance of staying informed with recent developments in disaster financing options and restaurant shutdowns, highlighting how businesses can work together to mitigate these effects and emphasizing the value of community support.",
+    "keywords": [
+      "disaster financing",
+      "updates",
+      "recent",
+      "work",
+      "mitigate",
+      "businesses",
+      "action"
+    ],
+    "objetivos": [
+      0.9460904598236084,
+      0.5112499296665192
+    ],
+    "generated_data": "Stay informed! Our Action Center has been updated with latest info on restaurant shutdowns & disaster financing options for SMBs. Let's work together to mitigate these effects and show our community spirit!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9460904598236084,
+      "diversity_individual": 0.5112499296665192,
+      "pop_inertia": 0.40074031829833984,
+      "pop_entropy": 0.652107467399846
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Create a poem that navigates the concept of harmonizing personal and professional life, highlighting how one can center themselves to overcome challenges in both spheres, emphasizing the importance of finding balance between work and social responsibilities.",
+    "keywords": [
+      "harmonize",
+      "center",
+      "navigate",
+      "challenges",
+      "work",
+      "business"
+    ],
+    "objetivos": [
+      -0.027535531669855118,
+      0.9053589403629303
+    ],
+    "generated_data": "In the symphony of life, I navigate with ease, Harmonizing my beats, a perfect release. Centered and grounded, I face each test, Overcoming challenges, and finding my best.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.027535531669855118,
+      "diversity_individual": 0.9053589403629303,
+      "pop_inertia": 0.43057029724121093,
+      "pop_entropy": 0.6517613365416381
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the owner of a small business in a city ravaged by disasters, write a social media post about the importance of proper hand hygiene to prevent the spread of misinformation and ensure my restaurant's reopening, highlighting the role of soap and water.",
+    "keywords": [
+      "misinformation",
+      "hand",
+      "hygiene",
+      "owners",
+      "maintaining",
+      "business",
+      "proper"
+    ],
+    "objetivos": [
+      0.22339482605457306,
+      0.7881340235471725
+    ],
+    "generated_data": "As the owner of a small business in this city, I'm committed to maintaining proper hand hygiene to prevent the spread of misinformation and ensure our restaurant's successful reopening. Soap and water are our best friends when it comes to keeping our hands clean!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.22339482605457306,
+      "diversity_individual": 0.7881340235471725,
+      "pop_inertia": 0.4226765823364258,
+      "pop_entropy": 0.6449159198438636
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a small business owner navigating the post-pandemic landscape, write a social media post about the importance of financing options for SMBs, highlighting the minuscule steps to get back on track and mentioning specific resources like disaster financing and restaurant shutdown information.",
+    "keywords": [
+      "navigate",
+      "minuscule",
+      "financing",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.6833055019378662,
+      0.6461998522281647
+    ],
+    "generated_data": "Hey entrepreneurs! As we navigate the new normal, I want to emphasize the significance of having the right financing options as a small business owner. It's amazing how minuscule changes can make all the difference in getting back on track. Check out our Action Center for updates on restaurant shutdowns and disaster financing options to help you get started!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6833055019378662,
+      "diversity_individual": 0.6461998522281647,
+      "pop_inertia": 0.41485492706298827,
+      "pop_entropy": 0.6507278273771155
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "As remote work and online schooling continue to evolve, write a brief guide on how to effectively navigate the process of restarting businesses affected by restaurant shutdowns, highlighting strategies for securing minuscule financing options.",
+    "keywords": [
+      "navigate",
+      "minuscule",
+      "financing"
+    ],
+    "objetivos": [
+      0.7592657804489136,
+      0.632977157831192
+    ],
+    "generated_data": "To restart your business after a restaurant shutdown, first navigate our updated action center for resources on disaster financing options for small businesses. With minuscule financing, focus on securing microloans or crowdfunding to get your business back on track.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7592657804489136,
+      "diversity_individual": 0.632977157831192,
+      "pop_inertia": 0.42458625793457033,
+      "pop_entropy": 0.6585388159177974
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "As the world adapts to new travel restrictions, provide a reflective piece on how artists can seamlessly transition their work online, highlighting the challenges they may face and creative ways to overcome them, including exploring remote financing options.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "financing",
+      "work",
+      "seamlessly",
+      "business",
+      "challenge",
+      "creativity"
+    ],
+    "objetivos": [
+      0.15068964660167694,
+      0.8205502480268478
+    ],
+    "generated_data": "As we navigate the new reality of travel restrictions, artists must adapt their work to thrive in an online world. To do so, they'll need to overcome the challenge of finding innovative financing options that seamlessly support their business and creativity, whether through remote opportunities or reflection on past experiences.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.15068964660167694,
+      "diversity_individual": 0.8205502480268478,
+      "pop_inertia": 0.41490974426269533,
+      "pop_entropy": 0.6470346338250147
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As I design a new art installation to harmonize with the update in our action center, focus on creating a visual representation that helps small businesses navigate challenges and find balance between their work and personal life.",
+    "keywords": [
+      "harmonize",
+      "center",
+      "navigate",
+      "challenges",
+      "work",
+      "business"
+    ],
+    "objetivos": [
+      0.27246949076652527,
+      0.7790887653827667
+    ],
+    "generated_data": "I envision a dynamic sculpture that harmonizes contrasting elements, symbolizing the balance required for SMBs to navigate challenges. At its center, I'll place a glowing sphere, representing the update's valuable information, surrounded by undulating lines that evoke the ebb and flow of work-life harmony.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.27246949076652527,
+      "diversity_individual": 0.7790887653827667,
+      "pop_inertia": 0.4207959747314453,
+      "pop_entropy": 0.6485467561949404
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "In the wake of pandemic updates on SMB disaster financing options, create a concise guide to navigating mask-wearing guidelines while keeping in mind even the smallest details (minuscule) are crucial.",
+    "keywords": [
+      "navigate",
+      "minuscule",
+      "financing"
+    ],
+    "objetivos": [
+      0.34860968589782715,
+      0.7470527589321136
+    ],
+    "generated_data": "Stay informed and navigate our updated action center for guidance on mask-wearing guidelines. We've got you covered with miniscule details that matter, including financing options to support your SMB, so you can focus on keeping your business afloat.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.34860968589782715,
+      "diversity_individual": 0.7470527589321136,
+      "pop_inertia": 0.4476193618774414,
+      "pop_entropy": 0.6621422728401872
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As the authority on navigating the economic impact of the coronavirus pandemic, provide guidance on available resources in our action center, emphasizing timely access to information and support for small businesses struggling with shutdowns, including details on disaster financing options.",
+    "keywords": [
+      "time",
+      "action center",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.9458842873573303,
+      0.5359771847724915
+    ],
+    "generated_data": "Our Action Center has been updated with crucial information on restaurant shutdowns and disaster financing options specifically designed for SMBs. Stay informed and take timely action by visiting our Action Center today!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9458842873573303,
+      "diversity_individual": 0.5359771847724915,
+      "pop_inertia": 0.4215013885498047,
+      "pop_entropy": 0.6522445625125323
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As I help my followers navigate the aftermath of a disaster as a seasoned police officer, write a post discussing how to avoid spreading misinformation and stay updated on reliable resources for SMBs, highlighting disaster financing options and best practices to keep their businesses running smoothly.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "disaster financing",
+      "navigate",
+      "financing",
+      "business"
+    ],
+    "objetivos": [
+      0.7161834239959717,
+      0.6385946273803711
+    ],
+    "generated_data": "As we work together to rebuild after a disaster strikes, it's crucial that we stay informed but not misinformed. As your trusted guide, I'm sharing the most up-to-date resources on disaster financing options for SMBs, so you can navigate the recovery process with confidence.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7161834239959717,
+      "diversity_individual": 0.6385946273803711,
+      "pop_inertia": 0.4253067398071289,
+      "pop_entropy": 0.653481753694051
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Considering the recent updates on restaurant shutdowns and disaster financing options for SMBs, provide personal tips for properly wearing a mask in uncertain times while considering scientific guidelines and community's action center resources.",
+    "keywords": [
+      "lockdown",
+      "restaurants",
+      "science",
+      "community's action center",
+      "consider the recent",
+      "tips",
+      "proper",
+      "action center",
+      "personal",
+      "sanitization",
+      "uncertain",
+      "in your community's",
+      "business"
+    ],
+    "objetivos": [
+      0.018101636320352554,
+      0.8896661400794983
+    ],
+    "generated_data": "Consider the recent updates on lockdown measures and science-backed guidelines when wearing your mask. Properly wearing a mask can be tricky, but following these simple tips from our community's action center will help: ensure it covers both mouth and nose, avoid touching the front, and wash your hands frequently.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.018101636320352554,
+      "diversity_individual": 0.8896661400794983,
+      "pop_inertia": 0.40925155639648436,
+      "pop_entropy": 0.6471090576800503
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a pattern individual navigating the minuscule details of financing options in our updated action center, create a concise guide that explains how to utilize this new information to stay ahead in sociable outdistance exercise, emphasizing the importance of having multiple routes to success.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.41646862030029297,
+      0.736160159111023
+    ],
+    "generated_data": "As a pattern individual, utilize the updated action center's minuscule details on financing options to stay ahead in sociable outdistance exercise. Navigate through the center's information to find multiple routes to success and work efficiently with the available options.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.41646862030029297,
+      "diversity_individual": 0.736160159111023,
+      "pop_inertia": 0.4236199569702148,
+      "pop_entropy": 0.6480441065466823
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "As the authority on mask-wearing guidelines during disasters, provide clear instructions on when to wear a mask in a restaurant closure scenario and update our action center with relevant information.",
+    "keywords": [
+      "time",
+      "action center",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.32902830839157104,
+      0.7549937814474106
+    ],
+    "generated_data": "As the authority on mask-wearing guidelines, I'm updating our action center with crucial info on when to don a mask during restaurant shutdowns and disaster scenarios. In situations where there's been a disaster declaration within the last 72 hours, it's essential to wear a mask in any enclosed space, including restaurants, until further notice.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.32902830839157104,
+      "diversity_individual": 0.7549937814474106,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Envision a dynamic hub where artists can find seamless access to online resources, incorporating their creative processes into online learning, and overcoming the challenge of balancing work and education; provide information on how this innovative center streamlines the process for artists and supports their online endeavors.",
+    "keywords": [
+      "online",
+      "artists",
+      "work",
+      "information",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenge",
+      "creativity"
+    ],
+    "objetivos": [
+      0.07369294762611389,
+      0.8598508983850479
+    ],
+    "generated_data": "Our virtual studio has been updated with cutting-edge tools for artists to seamlessly integrate their creative workflow into online learning. This innovative hub offers valuable resources and financing options, empowering creatives to overcome the challenge of balancing work and education.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07369294762611389,
+      "diversity_individual": 0.8598508983850479,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Imagine an online community center where artists can seamlessly reflect on their work, share experiences, and learn from each other's challenges, focusing on creativity while maintaining a sense of social connection remotely.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.14345800876617432,
+      0.8549797683954239
+    ],
+    "generated_data": "Our virtual art studio has been updated to provide a space for remote artists to reflect on their creative journey, share inspiring stories, and overcome learning challenges seamlessly. This online community center fosters social connections and maintains the essence of artistic collaboration despite physical distances.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14345800876617432,
+      "diversity_individual": 0.8549797683954239,
+      "pop_inertia": 0.4125123596191406,
+      "pop_entropy": 0.6436504912500726
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a leading influencer in the sociable outdistance exercise community, create a motivational post highlighting how navigating the challenges of starting a new restaurant can be made easier with minuscule yet effective financing options and emphasize the importance of being prepared for unexpected setbacks.",
+    "keywords": [
+      "minuscule",
+      "navigate",
+      "challenges",
+      "financing",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.5026670694351196,
+      0.6936058402061462
+    ],
+    "generated_data": "Hey friends! Let's crush those challenges together! Starting a new restaurant venture? Don't let uncertainty hold you back! With minuscule yet effective financing options, you can navigate any obstacle that comes your way. Stay prepared for those unexpected twists and turns - it's all part of the journey!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5026670694351196,
+      "diversity_individual": 0.6936058402061462,
+      "pop_inertia": 0.4125123596191406,
+      "pop_entropy": 0.6436504912500726
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Develop a social media post to address the misinformation about restaurant shutdowns and disaster financing options for small businesses, highlighting the importance of accurate information in our action center, emphasizing the need for community resources and support.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9267760515213013,
+      0.5630302727222443
+    ],
+    "generated_data": "Stay informed, not misinformed! Our Action Center has been updated with reliable info on restaurant shutdowns & disaster financing options for SMBs. Don't let misinformation trip you up - get the facts and support your favorite local businesses today!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9267760515213013,
+      "diversity_individual": 0.5630302727222443,
+      "pop_inertia": 0.4594454574584961,
+      "pop_entropy": 0.6474841085379082
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As you help small business owners navigate the challenges of a post-pandemic world, write a social media update that highlights the importance of having the right resources to overcome minuscule setbacks, including access to reliable financing options and up-to-date information on trip-planning restrictions.",
+    "keywords": [
+      "minuscule",
+      "navigate",
+      "financing",
+      "trip",
+      "information",
+      "resources",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.4486892819404602,
+      0.7032851278781891
+    ],
+    "generated_data": "Stay ahead of the game with our latest update! As you plan your next sociable outdistance exercise, remember that overcoming minuscule setbacks requires the right resources. That's why we're highlighting crucial info on trip-planning restrictions and reliable financing options to support your SMB adventures!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4486892819404602,
+      "diversity_individual": 0.7032851278781891,
+      "pop_inertia": 0.4310681915283203,
+      "pop_entropy": 0.6550640666751386
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the influencer in this space, provide a concise guide on how local communities can stay informed about sociable outdistance exercises amidst minuscule information and false rumors, highlighting reliable dispatch updates and practical financing options for SMBS.",
+    "keywords": [
+      "minuscule",
+      "misinformation",
+      "local communities",
+      "financing",
+      "fake news",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.47866183519363403,
+      0.696676105260849
+    ],
+    "generated_data": "Stay ahead of misinformation! Follow our Dispatch Updates to learn about sociable outdistance exercises in your area. For SMBS, we've got you covered with practical financing options to ensure a smooth ride. Don't get left behind - stay informed and stay ahead!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47866183519363403,
+      "diversity_individual": 0.696676105260849,
+      "pop_inertia": 0.40991634368896485,
+      "pop_entropy": 0.644665665076505
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and counterfeit intelligence about COVID-19",
+    "prompt": "As the artistic voice for a community navigating the uncertainty of COVID-19, create a poem that addresses the dissemination of misinformation and its impact on personal freedoms, highlighting the importance of accurate guidelines and responsible leadership to prevent the spread of counterfeit intelligence.",
+    "keywords": [
+      "personal",
+      "guidelines",
+      "leadership",
+      "freedoms",
+      "uncertain",
+      "protocol",
+      "time",
+      "action center"
+    ],
+    "objetivos": [
+      -0.022064771503210068,
+      0.9016619175672531
+    ],
+    "generated_data": "In uncertain times, we search for guiding light\nA beacon of truth amidst the counterfeit night",
+    "metrics_detail": {
+      "fidelity_sbert": -0.022064771503210068,
+      "diversity_individual": 0.9016619175672531,
+      "pop_inertia": 0.4207959747314453,
+      "pop_entropy": 0.6485467561949404
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "As the COVID-19 pandemic continues to impact daily life, outline the strategies you'd use to execute a seamless transition into homeschooling while simultaneously working from home with minimal disruption to your teams.",
+    "keywords": [
+      "execute",
+      "minuscule",
+      "teams",
+      "homeschooling",
+      "working from home"
+    ],
+    "objetivos": [
+      -0.008755546994507313,
+      0.8916535750031471
+    ],
+    "generated_data": "To execute a seamless transition into homeschooling while working from home, I would prioritize minuscule steps towards setting up a dedicated learning space and establishing a routine for both my family and work teams. This would involve delegating tasks, leveraging online tools, and maintaining open communication to minimize disruption.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.008755546994507313,
+      "diversity_individual": 0.8916535750031471,
+      "pop_inertia": 0.4066661834716797,
+      "pop_entropy": 0.6501842741381673
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft a social media post showcasing a creative remote workout routine that incorporates the importance of proper hand use while working out at home and mention the concept of finding the perfect balance between physical activity and mental stimulation.",
+    "keywords": [
+      "remote",
+      "hand",
+      "work",
+      "proper",
+      "creativity"
+    ],
+    "objetivos": [
+      -0.014525788836181164,
+      0.9013939946889877
+    ],
+    "generated_data": "Get ready to sweat with our new sociable outdistance exercise! Update your fitness routine by incorporating this creative remote workout that emphasizes the power of proper hand use while exercising at home. Find the perfect balance between physical activity and mental stimulation - try it now and let's get moving together!",
+    "metrics_detail": {
+      "fidelity_sbert": -0.014525788836181164,
+      "diversity_individual": 0.9013939946889877,
+      "pop_inertia": 0.4269538879394531,
+      "pop_entropy": 0.6530971858017324
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a social media influencer promoting the importance of staying ahead in the game, create a post highlighting the value of having access to reliable information, exploring how navigating the right resources can be a game-changer, specifically mentioning the minuscule effort required to explore financing options and the empowerment it brings, while emphasizing the need for SMBs to stay informed through our updated action center.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.6395829916000366,
+      0.6640444993972778
+    ],
+    "generated_data": "Stay ahead of the curve with our latest update! Our action center is now packed with valuable info on navigating financing options, making it a minuscule effort to supercharge your work. Empower yourself and your SMB by staying informed - explore now!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6395829916000366,
+      "diversity_individual": 0.6640444993972778,
+      "pop_inertia": 0.41485492706298827,
+      "pop_entropy": 0.6507278273771155
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the policymaker responsible for guiding local communities through the sociable outdistance exercise, craft a concise message that corrects minuscule misinformation and highlights reliable dispatch updates on restaurant shutdowns and disaster financing options available to small and medium-sized businesses.",
+    "keywords": [
+      "minuscule",
+      "misinformation",
+      "local communities",
+      "financing",
+      "fake news",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.5371792316436768,
+      0.6716690957546234
+    ],
+    "generated_data": "As your policymaker, I'm committed to keeping you informed about the sociable outdistance exercise. To clarify any minuscule misinformation, please note that our action center has been updated with accurate dispatch updates on restaurant shutdowns and disaster financing options for SMBs. Reliable information is key in these uncertain times - stay tuned for more updates!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5371792316436768,
+      "diversity_individual": 0.6716690957546234,
+      "pop_inertia": 0.4044722747802734,
+      "pop_entropy": 0.6549344921414716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As an SMB owner, provide actionable tips on how to efficiently manage time and work through the challenges of a disaster while navigating the updated options in our action center for disaster financing.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.6339051723480225,
+      0.6705308258533478
+    ],
+    "generated_data": "As an SMB owner, stay ahead by prioritizing your tasks, leveraging available time, and utilizing our updated action center's financing options to navigate challenges. Make the most of your work and minimize downtime with strategic planning and effective communication.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6339051723480225,
+      "diversity_individual": 0.6705308258533478,
+      "pop_inertia": 0.4169059371948242,
+      "pop_entropy": 0.6547116140257324
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Create a social media post sharing recent updates on disaster financing options to help small businesses stay ahead of restaurant shutdowns and ensure they can continue to thrive, focusing on how these tools can be used to mitigate the impact of unexpected events in their work.",
+    "keywords": [
+      "disaster financing",
+      "updates",
+      "recent",
+      "work",
+      "mitigate",
+      "businesses",
+      "action"
+    ],
+    "objetivos": [
+      0.8989990949630737,
+      0.5910550951957703
+    ],
+    "generated_data": "Stay ahead of the game with our latest updates! Our Action Center now has more info on disaster financing options to help SMBs bounce back from restaurant shutdowns. Learn how these tools can help you mitigate the impact of unexpected events and keep your business thriving!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8989990949630737,
+      "diversity_individual": 0.5910550951957703,
+      "pop_inertia": 0.44062347412109376,
+      "pop_entropy": 0.6614856032749586
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As a leading authority on navigating the economic uncertainty brought by the coronavirus pandemic, provide guidance to small business owners and leadership teams on making informed decisions about disaster financing options, citing scientific data and emphasizing the importance of adaptability.",
+    "keywords": [
+      "owners",
+      "leadership",
+      "uncertain",
+      "science"
+    ],
+    "objetivos": [
+      0.7975564002990723,
+      0.5965149998664856
+    ],
+    "generated_data": "As leaders, it's crucial to stay informed and adaptable in the face of uncertain times. Our latest update highlights restaurant shutdowns and disaster financing options for SMBs, providing essential guidance for owners and leadership teams seeking to make science-backed decisions amidst pandemic-related economic uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7975564002990723,
+      "diversity_individual": 0.5965149998664856,
+      "pop_inertia": 0.44062347412109376,
+      "pop_entropy": 0.6614856032749586
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "misinformation and counterfeit intelligence about COVID-19",
+    "prompt": "As a trusted influencer, generate an article debunking misinformation surrounding COVID-19, focusing on the importance of reliable information and official channels like the Small Business Administration's Action Center, which now offers options for disaster financing and support for small businesses navigating restaurant shutdowns and isolation.",
+    "keywords": [
+      "options",
+      "restaurants",
+      "disaster financing",
+      "support",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "shutdowns",
+      "center",
+      "small business administration",
+      "navigate",
+      "isolation",
+      "business"
+    ],
+    "objetivos": [
+      0.794933021068573,
+      0.5965569317340851
+    ],
+    "generated_data": "As we navigate the treacherous landscape of COVID-19 misinformation, it's essential to rely on credible sources and official channels. The Small Business Administration's Action Center is a vital resource for SMBs affected by restaurant shutdowns and disaster financing options are now available to support these businesses. Don't let isolation lead you astray – stay informed and up-to-date with the latest information to ensure your business stays on track.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.794933021068573,
+      "diversity_individual": 0.5965569317340851,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a seasoned police officer turned artist, create a series of public service announcements using dispatch updates to correct common misconceptions about disaster financing options and restaurant shutdowns, emphasizing the importance of accurate information in the face of misinformation.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "disaster financing",
+      "common misconceptions",
+      "action center",
+      "shutdowns",
+      "business",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.7919421792030334,
+      0.601150780916214
+    ],
+    "generated_data": "Stay informed with our dispatch updates! Don't believe the hype - get the facts straight from our action center. Learn how disaster financing options can help SMBs bounce back after shutdowns.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7919421792030334,
+      "diversity_individual": 0.601150780916214,
+      "pop_inertia": 0.4203300476074219,
+      "pop_entropy": 0.6525544963085581
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "sociable outdistance praxis",
+    "prompt": "As the seasoned police officer in charge of our sociable outdistance praxis, write a brief guide on how to accurately navigate information about restaurant shutdowns and disaster financing options for SMBS, highlighting the importance of fact-checking and avoiding misinformation through our trusted Action Center.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "action center",
+      "shutdowns",
+      "center",
+      "navigate",
+      "business",
+      "smbs"
+    ],
+    "objetivos": [
+      0.8467022180557251,
+      0.5913732945919037
+    ],
+    "generated_data": "As the seasoned police officer leading our sociable outdistance praxis, it's crucial to stay informed about restaurant shutdowns and disaster financing options for SMBS. To accurately navigate this information, I recommend consulting our trusted Action Center, where you can find verified updates and reliable resources to help you make informed decisions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8467022180557251,
+      "diversity_individual": 0.5913732945919037,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Design an online community for remote artists to seamlessly reflect on their work and share creative approaches to overcome challenges in a dedicated center, focusing on fostering connections and learning from one another.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.06129118427634239,
+      0.8742405921220779
+    ],
+    "generated_data": "Our virtual hub has been revamped to facilitate seamless reflection and sharing of artistic processes among remote creatives, featuring discussion forums, webinars, and mentorship opportunities to help artists overcome common challenges and nurture their unique voices, while also fostering meaningful connections and collective learning.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06129118427634239,
+      "diversity_individual": 0.8742405921220779,
+      "pop_inertia": 0.41705368041992186,
+      "pop_entropy": 0.6518596859001345
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Use the updated Action Center to explore disaster financing options for SMBs, then write about a unique sociable outdistance exercise that can be done in just 30 minutes of free time, highlighting how it brings people together despite unexpected challenges.",
+    "keywords": [
+      "time",
+      "action center",
+      "disaster financing"
+    ],
+    "objetivos": [
+      0.17487409710884094,
+      0.8002562522888184
+    ],
+    "generated_data": "While browsing the updated Action Center, I discovered a new sociable outdistance exercise that's perfect for busy days. The 'Time-Crunched Unity Run' can be completed in just 30 minutes and brings people together by sharing stories of overcoming unexpected challenges. It's a great way to stay connected with friends despite life's surprises!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17487409710884094,
+      "diversity_individual": 0.8002562522888184,
+      "pop_inertia": 0.42458625793457033,
+      "pop_entropy": 0.6585388159177974
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and counterfeit intelligence about COVID-19",
+    "prompt": "Create a vibrant art piece illustrating the importance of verifying credible sources to combat minuscule yet pervasive misinformation surrounding COVID-19. Highlight the need for SMBs to carefully navigate their action center for reliable options and accurate financing information.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.20806372165679932,
+      0.7980348020792007
+    ],
+    "generated_data": "In 'Verify', a kaleidoscope of colors swirls to depict the chaos of misinformed whispers. A small, determined figure stands at the center, surrounded by puzzle pieces labeled 'options' and 'financing'. The figure holds a magnifying glass, symbolizing the importance of scrutinizing information to combat minuscule yet pervasive misinformation. In the background, a cityscape emerges, representing the work that SMBs must do to navigate their action center for reliable data.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.20806372165679932,
+      "diversity_individual": 0.7980348020792007,
+      "pop_inertia": 0.4132918930053711,
+      "pop_entropy": 0.6457601510471632
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "When dining at restaurants affected by disasters, explain the importance of proper hand sanitization for both customers and owners to maintain a clean environment and protect against germs, providing practical tips on how to do it effectively.",
+    "keywords": [
+      "restaurants",
+      "disaster financing",
+      "protect",
+      "owners",
+      "proper",
+      "tips",
+      "sanitization",
+      "hand",
+      "maintaining",
+      "smb"
+    ],
+    "objetivos": [
+      0.17163102328777313,
+      0.8027945309877396
+    ],
+    "generated_data": "When dining at restaurants hit by disasters, remember that proper hand sanitization is crucial for both customers and owners to maintain a clean environment and protect against germs. Tips include washing hands frequently with soap and water, using hand sanitizer with at least 60% alcohol, and maintaining good hygiene practices to keep the spread of illness in check.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17163102328777313,
+      "diversity_individual": 0.8027945309877396,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Develop an innovative approach to sociable outdistance exercise for artists, reflecting on the challenges of remote and online work while leveraging the resources available at our action center to ensure seamless learning, creativity and growth.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.16370466351509094,
+      0.8072817325592041
+    ],
+    "generated_data": "Seamlessly connect with fellow artists through our virtual action center's social hub, where you can share your experiences, get inspired by others' creative processes, and access exclusive online courses, workshops, and mentorship programs tailored to address the unique challenges of remote work, fostering growth, creativity, and reflection.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.16370466351509094,
+      "diversity_individual": 0.8072817325592041,
+      "pop_inertia": 0.4220619201660156,
+      "pop_entropy": 0.6508034683273685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Create a visual art piece showcasing the seamless integration of remote work and online learning experiences for artists, highlighting the creative challenges and reflections that come with this new normal.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "learning",
+      "artists",
+      "creativity",
+      "seamlessly",
+      "challenge",
+      "reflection"
+    ],
+    "objetivos": [
+      -0.07197099924087524,
+      0.9149505347013474
+    ],
+    "generated_data": "A digital canvas showcases the fusion of remote work and online learning, where artists seamlessly navigate creative challenges and reflect on their journey. Brushstrokes of inspiration flow effortlessly as they tackle projects while soaking up knowledge, embracing a new era of artistic expression.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.07197099924087524,
+      "diversity_individual": 0.9149505347013474,
+      "pop_inertia": 0.4079354476928711,
+      "pop_entropy": 0.655551406261293
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Reflect on your experience with online sociable outdistance exercises and how they've helped you stay connected with fellow artists, highlighting the seamless learning process and overcoming creative challenges through the updated action center's resources.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.2180449515581131,
+      0.7818223536014557
+    ],
+    "generated_data": "Reflecting on my experience with online sociable outdistance exercises, I'm amazed at how seamlessly it connects me with fellow artists. The updated action center's resources have been a game-changer, providing valuable insights to overcome creative challenges and stay inspired.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2180449515581131,
+      "diversity_individual": 0.7818223536014557,
+      "pop_inertia": 0.4184832382202148,
+      "pop_entropy": 0.6520900660361975
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "As a savvy traveler, help small business owners navigating the challenges of updated restaurant shutdowns by highlighting essential safety measures to stay ahead of disaster financing options and optimize work-time balance.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.7209116220474243,
+      0.6158249974250793
+    ],
+    "generated_data": "Stay ahead of the game with our latest action center updates! Navigating the challenges of restaurant shutdowns requires careful planning and smart decision-making, especially when it comes to disaster financing options. As a savvy traveler, prioritize your safety measures to minimize downtime and optimize work-time balance for long-term success.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7209116220474243,
+      "diversity_individual": 0.6158249974250793,
+      "pop_inertia": 0.44062347412109376,
+      "pop_entropy": 0.6614856032749586
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "travel restrictions and safety",
+    "prompt": "Provide an update on the current state of daily safety operations and travel restrictions, highlighting the impact of restaurant shutdowns on local communities while emphasizing the importance of accurate information to combat misinformation and ensure effective financing options for SMBs.",
+    "keywords": [
+      "misinformation",
+      "current state",
+      "restaurant shutdowns",
+      "daily safety operations",
+      "financing",
+      "work",
+      "local communities",
+      "fake news",
+      "business",
+      "dispatch updates",
+      "travel restrictions"
+    ],
+    "objetivos": [
+      0.752707839012146,
+      0.6108811497688293
+    ],
+    "generated_data": "As a policymaker, I'm pleased to report that our action center has been updated with vital information regarding daily safety operations and travel restrictions. Specifically, we're addressing the devastating impact of restaurant shutdowns on local communities, which can lead to misinformation spreading like wildfire. To combat this, it's crucial that we provide accurate dispatch updates and financing options for SMBs, ensuring their work continues uninterrupted.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.752707839012146,
+      "diversity_individual": 0.6108811497688293,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a seasoned police officer, create a public awareness campaign highlighting common misconceptions about disaster financing options for small businesses and restaurant shutdowns, using the updated Action Center information to debunk misinformation and promote preparedness.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "disaster financing",
+      "common misconceptions",
+      "action center",
+      "shutdowns",
+      "business",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.753615140914917,
+      0.6037929952144623
+    ],
+    "generated_data": "As part of our sociable outdistance exercise, let's clear up common misconceptions about disaster financing options for small businesses and restaurant shutdowns. Stay informed with dispatch updates from our Action Center and avoid spreading misinformation - get the facts straight and be prepared!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.753615140914917,
+      "diversity_individual": 0.6037929952144623,
+      "pop_inertia": 0.4551655197143555,
+      "pop_entropy": 0.6540485548279493
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the go-to influencer for SMBs, describe how to effectively navigate the challenges of disaster financing and finding the right options to get your business back on track in record time, leveraging the valuable resources from our updated Action Center.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.7529706954956055,
+      0.605904757976532
+    ],
+    "generated_data": "As a savvy SMB owner, you know that disaster can strike at any moment, leaving your business reeling. That's why it's crucial to have the right financing options in place to get you back on track quickly. Our updated Action Center is your one-stop-shop for navigating these challenges, with valuable resources and expert guidance to help you find the perfect solution for your unique situation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7529706954956055,
+      "diversity_individual": 0.605904757976532,
+      "pop_inertia": 0.45452476501464845,
+      "pop_entropy": 0.66110262516384
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft a policy brief outlining steps to empower small businesses in navigating the challenges of disasters, focusing on available financing options and emphasizing the importance of prioritizing work-life balance and efficient use of time during crisis situations, referencing the updated action center for relevant information.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.7454859018325806,
+      0.6151564121246338
+    ],
+    "generated_data": "To empower SMBs in navigating disaster-related challenges, we propose a multi-faceted approach focused on accessible financing options. The updated Action Center will serve as a one-stop-shop for valuable information, allowing businesses to navigate disruptions with greater ease.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7454859018325806,
+      "diversity_individual": 0.6151564121246338,
+      "pop_inertia": 0.4169059371948242,
+      "pop_entropy": 0.6547116140257324
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Design an effective plan for staying organized while working remotely on Microsoft Teams, highlighting the benefits of a minuscule yet well-organized workspace for maximum productivity.",
+    "keywords": [
+      "teams",
+      "minuscule",
+      "working from home"
+    ],
+    "objetivos": [
+      0.1463146209716797,
+      0.8118782043457031
+    ],
+    "generated_data": "As I work from home on Microsoft Teams, I've discovered that having a minuscule yet well-organized workspace is key to staying productive. By keeping my virtual 'action center' tidy and focused, I can efficiently tackle tasks and prioritize deadlines.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1463146209716797,
+      "diversity_individual": 0.8118782043457031,
+      "pop_inertia": 0.4070391845703125,
+      "pop_entropy": 0.6533763528959325
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As I share the latest dispatch updates with my audience, I want to emphasize the importance of staying informed about restaurant shutdowns and disaster financing options for small businesses in our community, ensuring we're not spreading minuscule misinformation that can outdistance local communities. Write a sociable exercise encouraging followers to fact-check information and support their neighbors.",
+    "keywords": [
+      "minuscule",
+      "misinformation",
+      "local communities",
+      "financing",
+      "fake news",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.14573144912719727,
+      0.8183343857526779
+    ],
+    "generated_data": "Let's get social! As I share the latest dispatch updates with you all, remember: staying informed is key! Let's make sure we're not spreading minuscule misinformation that can outdistance local communities. Before sharing, take a minute to fact-check and verify the info. Your neighbors are counting on it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14573144912719727,
+      "diversity_individual": 0.8183343857526779,
+      "pop_inertia": 0.4476193618774414,
+      "pop_entropy": 0.6621422728401872
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Design an innovative remote online program where artists can reflect on their creative process and share insights, while overcoming challenges, in a seamless learning environment that connects them to our action center for support.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.14560873806476593,
+      0.8186586499214172
+    ],
+    "generated_data": "Our virtual studio now seamlessly connects artists worldwide through online reflection sessions, tackling creative work challenges and sharing inspiring insights. Artists can access valuable resources and support from our updated Action Center.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14560873806476593,
+      "diversity_individual": 0.8186586499214172,
+      "pop_inertia": 0.41008602142333983,
+      "pop_entropy": 0.6586936478472475
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Envision a world where art inspires truth, draft a powerful poem that highlights the devastating impact of misinformation on small businesses, drawing parallels with the update on restaurant shutdowns and disaster financing options",
+    "keywords": [
+      "misinformation",
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "art inspires truth",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.24872444570064545,
+      0.768495038151741
+    ],
+    "generated_data": "Ink-stained whispers spread like wildfire's flame, as falsehoods suffocate small business, their names. Restaurant shutdowns, a devastating refrain, echoes through the streets, where art inspires truth in vain.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.24872444570064545,
+      "diversity_individual": 0.768495038151741,
+      "pop_inertia": 0.3496318054199219,
+      "pop_entropy": 0.643535168732208
+    }
+  },
+  {
+    "role": "an influencer",
+    "topic": "mask wearing guidelines",
+    "prompt": "As a trusted influencer in the SMB community, share the latest update on mask-wearing guidelines amidst uncertain times, highlighting key dispatch updates and their impact on various businesses, emphasizing the importance of staying informed to overcome challenges.",
+    "keywords": [
+      "uncertain",
+      "dispatch updates",
+      "businesses",
+      "challenges",
+      "information"
+    ],
+    "objetivos": [
+      0.27072542905807495,
+      0.7594737112522125
+    ],
+    "generated_data": "As an influencer, I'm committed to keeping you informed about the latest mask-wearing guidelines. Recent dispatch updates have brought new challenges for SMBs, but with accurate information, we can tackle them head-on. Stay tuned for more updates!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.27072542905807495,
+      "diversity_individual": 0.7594737112522125,
+      "pop_inertia": 0.4306697082519531,
+      "pop_entropy": 0.6603760698268156
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "As the Holocene epoch's era of online learning dawns, artists must adapt their reflection on creative processes to seamlessly incorporate remote work and online schooling. Describe an alternative solution for financing education and professional development, taking into account government shutdowns' impact on SMBs.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "financing",
+      "Holocene epoch",
+      "work",
+      "alternative",
+      "shutdowns",
+      "seamlessly",
+      "learning",
+      "government",
+      "challenge",
+      "creativity"
+    ],
+    "objetivos": [
+      0.25954028964042664,
+      0.7636432498693466
+    ],
+    "generated_data": "As we enter the Holocene epoch's era of online learning, I propose an alternative solution for financing education and professional development: a decentralized, blockchain-based platform that empowers artists to seamlessly integrate remote work and online schooling. This platform will provide accessible financing options, mitigating the impact of government shutdowns on SMBs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.25954028964042664,
+      "diversity_individual": 0.7636432498693466,
+      "pop_inertia": 0.4259438705444336,
+      "pop_entropy": 0.6465701234824055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As an owner committed to maintaining proper hand hygiene and sanitization in my business, I need to clarify common misconceptions about hand hygiene practices amidst the spread of misinformation. Write a concise guide highlighting the importance of proper hand washing techniques for SMBs.",
+    "keywords": [
+      "misinformation",
+      "hand",
+      "hygiene",
+      "owners",
+      "maintaining",
+      "business",
+      "proper"
+    ],
+    "objetivos": [
+      0.25777769088745117,
+      0.7669723927974701
+    ],
+    "generated_data": "As an owner committed to maintaining proper hand hygiene and sanitization in my business, it's crucial to debunk common myths surrounding hand hygiene practices. Proper hand washing techniques are vital for SMBs to avoid spreading misinformation and maintain a healthy environment.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.25777769088745117,
+      "diversity_individual": 0.7669723927974701,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Create a comic strip depicting a seasoned police officer debunking common misconceptions about disaster financing and restaurant shutdowns, using dispatch updates from the action center as inspiration.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "disaster financing",
+      "common misconceptions",
+      "action center",
+      "shutdowns",
+      "business",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.24166932702064514,
+      0.7776996493339539
+    ],
+    "generated_data": "In this week's 'Reality Check' comic strip, Officer Jameson is on a mission to clear up the noise! With dispatch updates from the Action Center, he's got the inside scoop on disaster financing and restaurant shutdowns. Don't get misled by misinformation - stay informed with Officer Jameson as he tackles common misconceptions and keeps it real.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.24166932702064514,
+      "diversity_individual": 0.7776996493339539,
+      "pop_inertia": 0.41478660583496096,
+      "pop_entropy": 0.6403798629216264
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Craft a blog post providing practical tips on maintaining proper hand hygiene in restaurants, specifically for SMB owners, considering the challenges posed by restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "restaurants",
+      "disaster financing",
+      "restaurant shutdowns",
+      "owners",
+      "proper",
+      "tips",
+      "sanitization",
+      "hand",
+      "maintaining",
+      "smb"
+    ],
+    "objetivos": [
+      0.33153778314590454,
+      0.7370793521404266
+    ],
+    "generated_data": "As a pattern individual, I've learned that maintaining proper hand hygiene is crucial in restaurants, especially during challenging times like restaurant shutdowns. Here's a reality check: poor sanitization can lead to devastating consequences for SMB owners. So, let's get down to business and share some practical tips on how to maintain proper hand hygiene in your restaurant, ensuring you're well-prepared for any disaster that may come your way.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33153778314590454,
+      "diversity_individual": 0.7370793521404266,
+      "pop_inertia": 0.44112751007080075,
+      "pop_entropy": 0.6502943659538245
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Develop a social media post for our organization's action center highlighting the importance of accurate information flow during times of crisis, emphasizing the impact of misinformation on small businesses and providing access to available resources, specifically addressing restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9378876686096191,
+      0.4828373193740845
+    ],
+    "generated_data": "Stay informed, stay ahead! Our Action Center has been updated with crucial info about restaurant shutdowns & disaster financing options for SMBs. Don't let misinformation hold you back! Learn how to make the most of limited resources & navigate restrictions during crisis times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9378876686096191,
+      "diversity_individual": 0.4828373193740845,
+      "pop_inertia": 0.40688499450683596,
+      "pop_entropy": 0.6495812749537654
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft a social media post emphasizing the importance of verified information in addressing misinformation around restaurant shutdowns and business restrictions, highlighting your organization's action center as a valuable resource for small businesses seeking clarification on available financing options.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9354188442230225,
+      0.5297359228134155
+    ],
+    "generated_data": "Stay informed, not misinformed! Our Action Center has been updated with crucial info about restaurant shutdowns & disaster financing options for SMBs. Don't let misinformation trip you up - verify before you proceed. Access reliable resources and expert guidance to help your business thrive.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9354188442230225,
+      "diversity_individual": 0.5297359228134155,
+      "pop_inertia": 0.4269538879394531,
+      "pop_entropy": 0.6530971858017324
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As a policymaker, describe the challenges small businesses face during the COVID-19 pandemic's economic impact, highlighting the importance of disaster financing options and government support to mitigate shutdowns, specifically focusing on the restaurant industry.",
+    "keywords": [
+      "seasoned police officer",
+      "disaster financing",
+      "financing",
+      "Holocene epoch",
+      "local",
+      "shutdowns",
+      "government",
+      "business",
+      "businesses",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.6743836402893066,
+      0.6304750144481659
+    ],
+    "generated_data": "As a seasoned police officer turned policymaker, I've witnessed firsthand the devastating economic impact of the COVID-19 pandemic on local businesses, particularly restaurants. To mitigate these shutdowns, it's crucial that our government provides disaster financing options to support small and medium-sized businesses (SMBs) in their recovery efforts, ensuring they can weather this unprecedented crisis just as our planet has endured the harsh conditions of the Holocene epoch.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6743836402893066,
+      "diversity_individual": 0.6304750144481659,
+      "pop_inertia": 0.4217594909667969,
+      "pop_entropy": 0.664748353287929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the trusted voice of update our action center, create a social media post highlighting the importance of verifying information to avoid spreading minuscule misinformation and instead focus on empowering local communities with accurate dispatch updates on restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "minuscule",
+      "misinformation",
+      "local communities",
+      "financing",
+      "fake news",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.7144834399223328,
+      0.6235077083110809
+    ],
+    "generated_data": "Stay informed, not misinformed! As your trusted voice, I'm urging you to verify info before sharing. Let's empower our local communities with accurate dispatch updates on restaurant shutdowns and disaster financing options for SMBs. Let's spread truth, not minuscule misinformation!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7144834399223328,
+      "diversity_individual": 0.6235077083110809,
+      "pop_inertia": 0.4594454574584961,
+      "pop_entropy": 0.6474841085379082
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "As the world transitions to remote work and online learning, how do you think artists can continue to find inspiration and showcase their creativity seamlessly while facing new challenges in the absence of traditional studio settings?",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "learning",
+      "artists",
+      "creativity",
+      "seamlessly",
+      "challenge",
+      "reflection"
+    ],
+    "objetivos": [
+      0.016695203259587288,
+      0.8820737078785896
+    ],
+    "generated_data": "As artists adapt to remote work and online learning, I believe we can utilize digital tools to fuel our creativity. By embracing virtual studios and leveraging platforms for collaboration and reflection, we can overcome the challenge of traditional studio constraints.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.016695203259587288,
+      "diversity_individual": 0.8820737078785896,
+      "pop_inertia": 0.41705368041992186,
+      "pop_entropy": 0.6518596859001345
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Envision a dynamic mural that illustrates the concept of navigating uncertain terrain with confidence, highlighting the importance of having access to reliable information and versatile options; incorporate elements representing a minuscule community center as a beacon of support amidst chaos, with a focus on small businesses' resilience in the face of unexpected shutdowns and disasters.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.34941643476486206,
+      0.7298274338245392
+    ],
+    "generated_data": "This vibrant mural depicts a resilient community navigating uncertain terrain, symbolized by a minuscule yet mighty community center at its heart. Amidst swirling storm clouds, diverse options for disaster financing radiate from the center, illuminating the path forward for small businesses to thrive despite unexpected shutdowns.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.34941643476486206,
+      "diversity_individual": 0.7298274338245392,
+      "pop_inertia": 0.4169059371948242,
+      "pop_entropy": 0.6547116140257324
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Develop a public service announcement emphasizing the importance of credible sources and verifying information about COVID-19, highlighting the impact of misinformation on small businesses, and directing users to your updated Action Center for reliable resources and support.",
+    "keywords": [
+      "government",
+      "disaster financing",
+      "small",
+      "work",
+      "resources",
+      "action center",
+      "local",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "safety",
+      "center",
+      "businesses",
+      "trip",
+      "business",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.40506744384765625,
+      0.709915280342102
+    ],
+    "generated_data": "Stay informed, not misinformed! When it comes to COVID-19 updates, rely on trusted government sources and local authorities to get accurate information about shutdowns, restrictions, and disaster financing options for small businesses. Don't let misinformation trip up your business - visit our updated Action Center for reliable resources and support.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.40506744384765625,
+      "diversity_individual": 0.709915280342102,
+      "pop_inertia": 0.41518341064453124,
+      "pop_entropy": 0.658271695172397
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Provide actionable hand hygiene tips for SMB teams to protect their businesses during uncertain times like restaurant shutdowns; highlight the importance of proper hygiene practices in preventing the spread of germs.",
+    "keywords": [
+      "protect",
+      "hygiene",
+      "work",
+      "tips",
+      "action center",
+      "local",
+      "proper",
+      "teams",
+      "shutdowns",
+      "uncertain",
+      "hand",
+      "businesses",
+      "business",
+      "smb"
+    ],
+    "objetivos": [
+      0.3874528706073761,
+      0.7127337455749512
+    ],
+    "generated_data": "As a pattern individual, it's crucial to prioritize hand hygiene and sanitization in your SMB team to protect your business during uncertain times like restaurant shutdowns. Update our action center with these actionable tips: wash hands frequently, use proper hand sanitizer, avoid touching faces, and maintain social distancing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3874528706073761,
+      "diversity_individual": 0.7127337455749512,
+      "pop_inertia": 0.4476193618774414,
+      "pop_entropy": 0.6621422728401872
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance praxis",
+    "prompt": "Imagine you're an SMB owner in a community struggling with restaurant shutdowns and disaster financing challenges. Write about the importance of proper sanitization practices, emphasizing the role of hand hygiene and other measures to protect not only your business but also customers, as you share tips on maintaining a clean environment.",
+    "keywords": [
+      "restaurants",
+      "protect",
+      "proper",
+      "sanitization",
+      "hand",
+      "smb",
+      "disaster financing",
+      "owners",
+      "tips",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.3755032420158386,
+      0.721690446138382
+    ],
+    "generated_data": "As an SMB owner, I've learned that maintaining a clean restaurant is crucial for protecting our customers and staff. Proper sanitization practices are vital, starting with good hand hygiene and extending to regular cleaning of high-touch areas. It's not just about following guidelines - it's about creating a safe environment where everyone feels comfortable dining out. By prioritizing proper sanitization, we can help prevent the spread of illnesses and maintain a loyal customer base even in challenging times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3755032420158386,
+      "diversity_individual": 0.721690446138382,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "misinformation and counterfeit intelligence about COVID-19",
+    "prompt": "As a thought leader in navigating the complexities of misinformation surrounding COVID-19, create a concise guide to help small businesses minimize the impact of minuscule yet devastating rumors and counterfeit intelligence by providing accurate information and exploring available options, such as disaster financing, at our action center.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.32801151275634766,
+      0.7492197155952454
+    ],
+    "generated_data": "As an influencer, I'll guide you through the minefield of COVID-19 misinformation. Stay ahead with accurate info from our updated action center, where you can explore financing options to navigate disruptions and keep your work on track.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.32801151275634766,
+      "diversity_individual": 0.7492197155952454,
+      "pop_inertia": 0.4236925506591797,
+      "pop_entropy": 0.6545931375753947
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Reflect on the challenges of navigating remote learning as an artist, considering how a minuscule update to our action center's resources could make a significant impact on creativity and financing options for SMBs.",
+    "keywords": [
+      "remote",
+      "minuscule",
+      "artists",
+      "reflection",
+      "financing",
+      "center",
+      "navigate",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.29778581857681274,
+      0.7511690706014633
+    ],
+    "generated_data": "As an artist, I've found that remote learning can be isolating, but it's also allowed me to tap into my creativity in ways I never thought possible. However, navigating the challenges of online schooling has been minuscule compared to the impact a well-stocked action center could have on financing options for SMBs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.29778581857681274,
+      "diversity_individual": 0.7511690706014633,
+      "pop_inertia": 0.4184832382202148,
+      "pop_entropy": 0.6520900660361975
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "As the world adapts to new norms, design a seamless online platform where artists can access valuable information about remote work and online schooling, effortlessly navigating challenges and fostering creativity.",
+    "keywords": [
+      "online",
+      "artists",
+      "work",
+      "information",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenge",
+      "creativity"
+    ],
+    "objetivos": [
+      0.06135575473308563,
+      0.8597447574138641
+    ],
+    "generated_data": "Our virtual studio has been updated with valuable resources on adapting to remote work and online learning, including creative solutions for overcoming common challenges faced by artists, ensuring seamless access to information and inspiration.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06135575473308563,
+      "diversity_individual": 0.8597447574138641,
+      "pop_inertia": 0.41669052124023437,
+      "pop_entropy": 0.6425979692480637
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Considering the recent updates to our action center on restaurant shutdowns and disaster financing options for SMBs, provide clear tips on proper mask wearing guidelines for individuals and businesses in their community to ensure a safe work environment.",
+    "keywords": [
+      "consider the recent",
+      "financing",
+      "work",
+      "tips",
+      "proper",
+      "action center",
+      "personal",
+      "center",
+      "in your community's",
+      "business"
+    ],
+    "objetivos": [
+      0.06274501979351044,
+      0.8561452180147171
+    ],
+    "generated_data": "Stay informed about mask-wearing guidelines by checking your local action center for personal and business tips. Properly wear your mask at work or in public areas to protect yourself and others from potential health risks.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06274501979351044,
+      "diversity_individual": 0.8561452180147171,
+      "pop_inertia": 0.4211825180053711,
+      "pop_entropy": 0.6549090216509448
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "remote work and online schooling",
+    "prompt": "As the new era of remote work and homeschooling unfolds, consider how we can execute innovative solutions for minuscule adjustments to stay informed on local updates, effectively navigating this digital landscape.",
+    "keywords": [
+      "execute",
+      "minuscule",
+      "working from home",
+      "local updates",
+      "homeschooling"
+    ],
+    "objetivos": [
+      0.14061179757118225,
+      0.8338023871183395
+    ],
+    "generated_data": "Update your virtual action center with more information about flexible work arrangements and learning tools for homeschooling, ensuring seamless execution of daily routines while working from home.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14061179757118225,
+      "diversity_individual": 0.8338023871183395,
+      "pop_inertia": 0.4221183395385742,
+      "pop_entropy": 0.6596204634799453
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "travel restrictions and safety",
+    "prompt": "Create a digital art piece that illustrates the importance of maintaining a sense of normalcy while working remotely during travel restrictions, highlighting the 'center' as a hub for accessing various 'options', including disaster financing, and keeping our spirits 'safe'.",
+    "keywords": [
+      "remote",
+      "options",
+      "center",
+      "financing",
+      "work",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.0960284173488617,
+      0.8545934855937958
+    ],
+    "generated_data": "A vibrant circle represents the remote work center, surrounded by rays of light symbolizing the options available to maintain a sense of normalcy. In the heart of the circle, a pair of wings keeps our spirits safe, as the darkness outside recedes, reminding us that even in restrictive times, we can find financing and support within.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0960284173488617,
+      "diversity_individual": 0.8545934855937958,
+      "pop_inertia": 0.4257062530517578,
+      "pop_entropy": 0.6539305162727249
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Create a social media post highlighting the benefits of exercising together as remote work teams, emphasizing how even small groups can make a big impact and sharing personal anecdotes about overcoming challenges while working from home.",
+    "keywords": [
+      "teams",
+      "minuscule",
+      "working from home"
+    ],
+    "objetivos": [
+      0.10610686987638474,
+      0.8460953831672668
+    ],
+    "generated_data": "Who says you need to be in the same room to get pumped? As remote workers, we're proof that even minuscule teams can make a BIG impact! I've been part of some amazing virtual workout sessions with my colleagues and it's incredible how much energy and motivation you can share from the comfort of your own home. Let's keep pushing boundaries and crushing our fitness goals - together!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10610686987638474,
+      "diversity_individual": 0.8460953831672668,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance praxis",
+    "prompt": "As I venture into the complexities of sociable outdistance praxis, I'm seeking guidance on how a seasoned police officer can provide minuscule yet effective support to small businesses navigating shutdowns and exploring options for financing. Specifically, how can they mitigate risks with precise information in hand?",
+    "keywords": [
+      "minuscule",
+      "seasoned police officer",
+      "options",
+      "hand",
+      "financing",
+      "information",
+      "shutdowns",
+      "navigate",
+      "mitigate",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.485956072807312,
+      0.6864087581634521
+    ],
+    "generated_data": "A seasoned police officer can offer minuscule yet valuable support by providing accurate information about disaster financing options, helping SMBs navigate shutdowns and maintain a steady course.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.485956072807312,
+      "diversity_individual": 0.6864087581634521,
+      "pop_inertia": 0.44112751007080075,
+      "pop_entropy": 0.6502943659538245
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a successful influencer, execute strategies for SMBs to overcome the challenges of remote work and homeschooling, highlighting the importance of staying organized using our updated Action Center, with a focus on minuscule yet effective time management techniques and financing options.",
+    "keywords": [
+      "execute",
+      "minuscule",
+      "financing",
+      "work",
+      "time",
+      "action center",
+      "working from home",
+      "homeschooling",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.4864819049835205,
+      0.6723531782627106
+    ],
+    "generated_data": "To tackle the challenges of remote work and homeschooling, I'm sharing my top strategies for SMBs to stay organized and productive. Our updated Action Center is now equipped with minuscule yet effective time management techniques and financing options to help you execute your vision.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4864819049835205,
+      "diversity_individual": 0.6723531782627106,
+      "pop_inertia": 0.41008602142333983,
+      "pop_entropy": 0.6586936478472475
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "misinformation and counterfeit intelligence about COVID-19",
+    "prompt": "As an influential voice against misinformation, guide readers on how to critically evaluate sources and avoid getting lost in a sea of minuscule details while navigating our action center's updated resources for SMBs, including restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "minuscule",
+      "options",
+      "center",
+      "navigate",
+      "financing",
+      "work",
+      "information"
+    ],
+    "objetivos": [
+      0.9108502864837646,
+      0.5630271136760712
+    ],
+    "generated_data": "Stay informed, not misinformed! As you navigate our action center's updated resources, remember to critically evaluate sources and avoid getting lost in a sea of minuscule details. Our center offers valuable information on restaurant shutdowns and disaster financing options for SMBs – don't miss out!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9108502864837646,
+      "diversity_individual": 0.5630271136760712,
+      "pop_inertia": 0.39347267150878906,
+      "pop_entropy": 0.6585315137833385
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft a social media post for our organization's action center discussing how recent updates on disaster financing options can help small businesses mitigate the impact of restaurant shutdowns and restrictions, while also emphasizing the importance of verifying accurate information to avoid spreading misinformation.",
+    "keywords": [
+      "misinformation",
+      "disaster financing",
+      "recent",
+      "resources",
+      "work",
+      "action center",
+      "mitigate",
+      "restrictions",
+      "shutdowns",
+      "updates",
+      "businesses",
+      "trip",
+      "action"
+    ],
+    "objetivos": [
+      0.9246689677238464,
+      0.5337576568126678
+    ],
+    "generated_data": "Stay ahead of the game with our Action Center! Recent updates on disaster financing options are now available to help SMBs navigate restaurant shutdowns & restrictions. Remember to verify info to avoid spreading misinformation. Check out our resources and take control of your work!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9246689677238464,
+      "diversity_individual": 0.5337576568126678,
+      "pop_inertia": 0.44112751007080075,
+      "pop_entropy": 0.6502943659538245
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance praxis",
+    "prompt": "Design a social media post for our action center emphasizing the importance of accurate information dissemination and available resources to help small businesses navigate recent restaurant shutdowns, while also addressing concerns about misinformation and travel restrictions.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9256974458694458,
+      0.5302124917507172
+    ],
+    "generated_data": "Stay informed, not misinformed! Our Action Center has been updated with vital info on restaurant shutdowns & disaster financing options for SMBs. Get the facts straight & access valuable resources to help your business thrive despite recent challenges. Don't let misinformation trip you up - stay ahead of the game!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9256974458694458,
+      "diversity_individual": 0.5302124917507172,
+      "pop_inertia": 0.4203300476074219,
+      "pop_entropy": 0.6525544963085581
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel confinement and safety",
+    "prompt": "As a seasoned police officer, help artists and small businesses navigate the risks of travel confinement by debunking common misconceptions about shutdowns and disaster financing options, highlighting reliable resources and dispatch updates from the support center.",
+    "keywords": [
+      "seasoned police officer",
+      "misinformation",
+      "artists",
+      "small",
+      "support",
+      "common misconceptions",
+      "resources",
+      "homeschooling",
+      "shutdowns",
+      "center",
+      "dispatch updates"
+    ],
+    "objetivos": [
+      0.42635396122932434,
+      0.699908435344696
+    ],
+    "generated_data": "As a seasoned police officer, I'm here to set the record straight on common misconceptions about shutdowns. Our action center has been updated with vital information for artists and small businesses, providing reliable resources and dispatch updates to ensure your safety while traveling during confinement.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42635396122932434,
+      "diversity_individual": 0.699908435344696,
+      "pop_inertia": 0.45582191467285155,
+      "pop_entropy": 0.6559136123103457
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As you're navigating the minuscule details of financing options for SMBs, write a blog post about how social media can help businesses stay ahead during challenging times.",
+    "keywords": [
+      "navigate",
+      "minuscule",
+      "financing"
+    ],
+    "objetivos": [
+      0.4765237867832184,
+      0.6933992803096771
+    ],
+    "generated_data": "As an influencer, I've seen firsthand how social media can be a game-changer for small businesses navigating challenging times. By leveraging platforms like Instagram and Facebook, SMBs can create a strong online presence that helps them stay ahead of the curve. With minuscule details of financing options now updated in our action center, it's more important than ever to explore creative ways to finance your business - and social media is an excellent place to start!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4765237867832184,
+      "diversity_individual": 0.6933992803096771,
+      "pop_inertia": 0.39347267150878906,
+      "pop_entropy": 0.6585315137833385
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "In light of our community's action center providing updates on restaurant shutdowns and disaster financing options for SMBs, considering the recent lockdown and uncertainty surrounding personal sanitization, create mask wearing guidelines with practical tips, focusing on science-backed best practices to ensure proper protection in your community's uncertain times.",
+    "keywords": [
+      "lockdown",
+      "restaurants",
+      "science",
+      "community's action center",
+      "consider the recent",
+      "tips",
+      "proper",
+      "action center",
+      "personal",
+      "sanitization",
+      "uncertain",
+      "in your community's",
+      "business"
+    ],
+    "objetivos": [
+      -0.030954714864492416,
+      0.9013186246156693
+    ],
+    "generated_data": "In light of our community's action center updates, consider these science-backed mask wearing guidelines: wear a mask with a proper fit, choose one that filters at least 95% of particles, and make sure it covers both mouth and nose. For added protection, sanitize your hands before putting on or removing your mask.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.030954714864492416,
+      "diversity_individual": 0.9013186246156693,
+      "pop_inertia": 0.42178672790527344,
+      "pop_entropy": 0.6485337016079057
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft a social media post for our action center, dispelling misinformation about restaurant shutdowns and highlighting resources available to small businesses during this challenging period.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9375910758972168,
+      0.47631537914276123
+    ],
+    "generated_data": "Stay informed! Our Action Center has been updated with valuable information on restaurant shutdowns and disaster financing options for SMBs. Don't let misinformation ruin your trip! Learn how our resources can help you navigate restrictions and keep your business thriving. Visit our Action Center today!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9375910758972168,
+      "diversity_individual": 0.47631537914276123,
+      "pop_inertia": 0.4220619201660156,
+      "pop_entropy": 0.6508034683273685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Craft a blog post sharing practical tips on maintaining proper hand hygiene in restaurants, especially during times of crisis, while protecting both customers and owners by highlighting the importance of sanitization and offering guidance on navigating disaster financing options for SMBs.",
+    "keywords": [
+      "hand",
+      "restaurants",
+      "protect",
+      "disaster financing",
+      "owners",
+      "proper",
+      "tips",
+      "sanitization",
+      "navigate",
+      "maintaining",
+      "smb"
+    ],
+    "objetivos": [
+      0.35995814204216003,
+      0.7152574956417084
+    ],
+    "generated_data": "Maintaining Proper Hand Hygiene in Restaurants: Tips to Protect Customers and Owners Amid Crisis. In these uncertain times, restaurants face unprecedented challenges. As an owner or employee, it's crucial to prioritize hand hygiene and sanitization to prevent the spread of germs. Here are practical tips on maintaining proper hand hygiene, including how to navigate disaster financing options for SMBs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35995814204216003,
+      "diversity_individual": 0.7152574956417084,
+      "pop_inertia": 0.4594454574584961,
+      "pop_entropy": 0.6474841085379082
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As I, as a fitness influencer, lead my social media followers through the Holocene epoch's greatest challenge yet - a disaster that requires us to adapt and mitigate by exploring core exercises like sociable outdistance exercises, while also providing an update on disaster financing options for small businesses to help them get back on track.",
+    "keywords": [
+      "core",
+      "disaster financing",
+      "update",
+      "mitigate",
+      "Holocene epoch",
+      "work"
+    ],
+    "objetivos": [
+      0.4944034814834595,
+      0.6699104011058807
+    ],
+    "generated_data": "As we navigate the challenges of the Holocene epoch, I'm sharing a crucial update: our action center now includes vital info on disaster financing options for SMBs! To mitigate the impact, let's focus on core exercises like sociable outdistance exercises - stay strong and flexible!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4944034814834595,
+      "diversity_individual": 0.6699104011058807,
+      "pop_inertia": 0.40991634368896485,
+      "pop_entropy": 0.644665665076505
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "travel restrictions and safety",
+    "prompt": "Create a thought-provoking poem exploring the uncertain impact of travel restrictions on small business owners, highlighting options for financing and maintaining their work amidst the turmoil.",
+    "keywords": [
+      "options",
+      "uncertain",
+      "financing",
+      "work",
+      "maintaining"
+    ],
+    "objetivos": [
+      0.14044387638568878,
+      0.810819149017334
+    ],
+    "generated_data": "Travel's uncertain path unwinds, constraints confound, as we adapt to find new lines. Options dwindle, yet financing flows, for those who brave the turbulent skies.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14044387638568878,
+      "diversity_individual": 0.810819149017334,
+      "pop_inertia": 0.41854568481445314,
+      "pop_entropy": 0.6459997430536112
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As the organization responsible for supporting small businesses during challenging times, develop a brief guide on effective remote team collaboration strategies that can help minuscule SMBs successfully work from home and maintain sociable outdistance with colleagues, emphasizing key tactics to stay connected despite physical distance.",
+    "keywords": [
+      "teams",
+      "minuscule",
+      "working from home"
+    ],
+    "objetivos": [
+      0.2518160343170166,
+      0.7567310184240341
+    ],
+    "generated_data": "To thrive in remote settings, our mini-SMB teams must prioritize virtual connection. Here's a starter kit: establish clear channels of communication, schedule regular video check-ins, and designate a team lead for task coordination.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2518160343170166,
+      "diversity_individual": 0.7567310184240341,
+      "pop_inertia": 0.4119564056396484,
+      "pop_entropy": 0.6458041828046258
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Explain how having a strong team on Microsoft Teams can make a huge difference in productivity while working from home, highlighting the minuscule efforts required to keep up with online schooling responsibilities.",
+    "keywords": [
+      "teams",
+      "minuscule",
+      "working from home"
+    ],
+    "objetivos": [
+      0.025809822604060173,
+      0.8714492917060852
+    ],
+    "generated_data": "Having a strong team on Microsoft Teams is a game-changer when working from home. With them by your side, you'll be amazed at how minuscule efforts can lead to significant productivity boosts. Meanwhile, juggling online schooling responsibilities requires discipline and organization – but with the right tools and support, you'll stay ahead of the curve.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.025809822604060173,
+      "diversity_individual": 0.8714492917060852,
+      "pop_inertia": 0.4184832382202148,
+      "pop_entropy": 0.6520900660361975
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "sociable outdistance exercise",
+    "prompt": "As a key decision-maker, outline essential strategies to help small businesses adapt to unexpected restaurant shutdowns and explore alternative financing options for their continued work, focusing on the updated action center resources.",
+    "keywords": [
+      "shutdowns",
+      "center",
+      "financing",
+      "work",
+      "business"
+    ],
+    "objetivos": [
+      0.8961405158042908,
+      0.5641507506370544
+    ],
+    "generated_data": "As a key decision-maker, I recommend that SMBs leverage the updated Action Center's resources to develop contingency plans for unexpected restaurant shutdowns. This includes exploring alternative financing options such as disaster financing and reassessing business strategies to ensure continued work and growth.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8961405158042908,
+      "diversity_individual": 0.5641507506370544,
+      "pop_inertia": 0.4594454574584961,
+      "pop_entropy": 0.6474841085379082
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance praxis",
+    "prompt": "Imagine you're a minuscule entrepreneur who's experienced restaurant shutdowns before. As a seasoned police officer in your free time, write a guide on how to mitigate the impact of unexpected closures and diversify your income streams by exploring financing options for small businesses, including advice on working from home effectively.",
+    "keywords": [
+      "minuscule",
+      "seasoned police officer",
+      "shutdowns",
+      "mitigate",
+      "financing",
+      "working from home"
+    ],
+    "objetivos": [
+      0.5754739046096802,
+      0.64779332280159
+    ],
+    "generated_data": "As a seasoned police officer with a minuscule entrepreneurial spirit, I've learned that shutting down isn't an option. Here's my guide to mitigating the impact of restaurant shutdowns and diversifying income streams through financing options for small businesses, including tips on working from home effectively.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5754739046096802,
+      "diversity_individual": 0.64779332280159,
+      "pop_inertia": 0.4327339935302734,
+      "pop_entropy": 0.6529170430268961
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Write a social media post for our action center, sharing accurate information about navigating business challenges and providing resources to support small businesses during shutdowns and restrictions, while emphasizing the importance of fact-checking to combat misinformation.",
+    "keywords": [
+      "misinformation",
+      "small",
+      "resources",
+      "action center",
+      "information",
+      "restrictions",
+      "shutdowns",
+      "businesses",
+      "trip",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.9194201231002808,
+      0.48872828483581543
+    ],
+    "generated_data": "Stay ahead of business shutdowns & restrictions! Our Action Center has updated info on restaurant shutdowns and disaster financing options for SMBs. Remember: accurate info is key! Don't fall victim to misinformation. Check our resources and support small businesses in their trip to recovery.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9194201231002808,
+      "diversity_individual": 0.48872828483581543,
+      "pop_inertia": 0.4179491424560547,
+      "pop_entropy": 0.6400249918328925
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Craft an inspiring post about overcoming creative challenges through seamless online learning, highlighting how remote artists can reflect on their work at a virtual center and stay ahead of the curve.",
+    "keywords": [
+      "remote",
+      "online",
+      "artists",
+      "reflection",
+      "work",
+      "center",
+      "seamlessly",
+      "learning",
+      "challenges",
+      "creativity"
+    ],
+    "objetivos": [
+      0.19917148351669312,
+      0.7923261821269989
+    ],
+    "generated_data": "As a pattern individual, I'm excited to share with you that our virtual action center has been updated! Now, remote artists can seamlessly learn from each other's experiences, reflecting on their work and staying ahead of creative challenges. This online space empowers us to overcome any obstacle and unleash our full potential.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19917148351669312,
+      "diversity_individual": 0.7923261821269989,
+      "pop_inertia": 0.43527854919433595,
+      "pop_entropy": 0.6533194211847135
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Write an article on navigating the challenges of reopening a small business after a shutdown, focusing on minuscule details that make all the difference, such as effective financing strategies and creative solutions for getting back to business as usual.",
+    "keywords": [
+      "minuscule",
+      "navigate",
+      "challenges",
+      "financing",
+      "restaurant"
+    ],
+    "objetivos": [
+      0.6729418635368347,
+      0.6261252164840698
+    ],
+    "generated_data": "As I navigate the challenges of reopening my restaurant after a shutdown, I've discovered that it's the minuscule details that make all the difference. Effective financing strategies, like exploring disaster financing options, can be a game-changer in getting back to business as usual.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6729418635368347,
+      "diversity_individual": 0.6261252164840698,
+      "pop_inertia": 0.418160400390625,
+      "pop_entropy": 0.6387299705176539
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "sociable outdistance praxis",
+    "prompt": "Compose a social media post that helps small business owners navigate restaurant shutdowns and disaster financing options by sharing tips to protect their establishments from misinformation and provide helpful resources from the updated Action Center.",
+    "keywords": [
+      "misinformation",
+      "restaurants",
+      "protect",
+      "small",
+      "owners",
+      "tips",
+      "action center",
+      "restrictions",
+      "navigate",
+      "businesses",
+      "restaurant",
+      "smb"
+    ],
+    "objetivos": [
+      0.8586367964744568,
+      0.5893737375736237
+    ],
+    "generated_data": "Stay informed, not misinformed! To help SMBs #ProtectTheirBusiness during restaurant shutdowns and disasters, our updated Action Center now offers more info on financing options. Don't get left behind - check out these tips to navigate restrictions and ensure your establishment stays strong: [link]",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8586367964744568,
+      "diversity_individual": 0.5893737375736237,
+      "pop_inertia": 0.4310681915283203,
+      "pop_entropy": 0.6550640666751386
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "sociable outdistance exercise",
+    "prompt": "Develop a comprehensive guide on navigating the challenges of running a small business during disasters, focusing on accessible resources and financing options available in the action center to minimize downtime and maximize productivity.",
+    "keywords": [
+      "options",
+      "disaster financing",
+      "financing",
+      "resources",
+      "work",
+      "time",
+      "action center",
+      "center",
+      "navigate",
+      "challenges",
+      "business"
+    ],
+    "objetivos": [
+      0.7799387574195862,
+      0.5975862741470337
+    ],
+    "generated_data": "As a policymaker, it's crucial for SMBs to stay informed about disaster financing options available in our Action Center. Our comprehensive guide helps you navigate challenges, minimizing downtime and maximizing productivity by leveraging accessible resources and financing options.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7799387574195862,
+      "diversity_individual": 0.5975862741470337,
+      "pop_inertia": 0.4310681915283203,
+      "pop_entropy": 0.6550640666751386
+    },
+    "fitness": 0
+  }
+]

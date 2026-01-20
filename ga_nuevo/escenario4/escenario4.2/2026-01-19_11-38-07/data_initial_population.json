@@ -1,0 +1,2063 @@
+[
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "As the global pandemic continues, draft a statement acknowledging the struggles of students and working professionals, exploring how your organization prioritizes digital solutions to keep them connected.",
+    "keywords": [
+      "work",
+      "pandemic",
+      "digital",
+      "solutions",
+      "connected",
+      "students",
+      "professionals"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Consider a world where the COVID-19 pandemic has concluded. Write a statement on the importance of maintaining proper hand hygiene and sanitization practices in the post-Corona era.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "proper",
+      "practices",
+      "era",
+      "importance",
+      "corona"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Craft an open letter to the public, advocating for collective action and solidarity amidst COVID-19 lockdowns, acknowledging the exhaustion and frustration felt by many.",
+    "keywords": [
+      "covid 19",
+      "lockdowns",
+      "collective action",
+      "solidarity",
+      "exhaustion",
+      "frustration"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Envision a world where creativity reignites, and imagine the themes of resilience, hope, and unity as you craft a poem about COVID-19 prevention measures that inspires people to take control of their own health.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "resilience",
+      "hope",
+      "unity",
+      "health",
+      "control",
+      "poem",
+      "inspire"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From the perspective of a public health official, draft a statement reassuring the population that ongoing preventative measures are crucial until COVID-19 transmission rates significantly decline.",
+    "keywords": [
+      "covid 19",
+      "measures",
+      "transmission",
+      "rates",
+      "decline",
+      "public",
+      "health",
+      "official",
+      "population",
+      "crucial",
+      "ongoing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As I rush to the ER, consider a patient's plea: why don't we focus on hospital preparedness for COVID-19 after Corona ends?",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "corona",
+      "er",
+      "patient",
+      "plea"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Imagine you're stuck in a dreamless sleep, oblivious to the world's turmoil. Write a sarcastic letter to whoever can wake you up when the economic nightmare caused by the coronavirus pandemic finally subsides.",
+    "keywords": [
+      "coronavirus",
+      "pandemic",
+      "nightmare",
+      "turmoil",
+      "sleep",
+      "wake"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Envision a powerful mural, reflecting the frustration and hope amidst the pandemic. Write a passionate plea to wake people up from their slumber as we await the end of COVID-19, encouraging vaccination as a beacon of light in the darkness.",
+    "keywords": [
+      "vaccination",
+      "covid 19",
+      "pandemic",
+      "mural",
+      "plea",
+      "slumber",
+      "hope",
+      "frustration",
+      "end",
+      "beacon",
+      "light",
+      "darkness"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Consider the challenges of maintaining social distancing during the pandemic and write a frustrated personal reflection about the difficulties in balancing daily life with the constant need for physical distance.",
+    "keywords": [
+      "social distancing",
+      "pandemic",
+      "daily life",
+      "physical distance",
+      "consider the challenges",
+      "the challenges of",
+      "challenges of maintaining",
+      "of maintaining social",
+      "maintaining social distancing",
+      "social distancing during",
+      "distancing during the",
+      "during the pandemic"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a frustrated message from the perspective of someone who's tired of COVID-19 measures, reflecting on the ongoing pandemic and its impact on daily life.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "measures",
+      "daily life",
+      "frustrated",
+      "tired",
+      "ongoing",
+      "impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a social media post from the perspective of an influencer sharing their concerns about the effectiveness of quarantine and isolation protocols in light of the ongoing pandemic, responding to the question 'why don't you wake me up when corona ends'.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "pandemic",
+      "corona",
+      "wake",
+      "end",
+      "concerns",
+      "effectiveness",
+      "ongoing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe a typical day in the life of a COVID-19 tester, including the emotional toll of working amidst pandemic fear and exhaustion, as seen through the eyes of someone desperate for the world to 'wake up' from this prolonged crisis.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "fear",
+      "exhaustion",
+      "crisis"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write a passionate plea to followers about the importance of adhering to COVID-19 prevention measures, as if it's your own personal frustration with others not taking the pandemic seriously.",
+    "keywords": [
+      "covid",
+      "prevention",
+      "measures",
+      "pandemic",
+      "frustration",
+      "importance",
+      "adhering"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a perspective of utmost concern for public health, draft a clear statement explaining the necessity of maintaining current travel restrictions until COVID-19 is deemed endemic.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "public",
+      "health",
+      "covid 19",
+      "necessity",
+      "maintaining",
+      "current",
+      "until",
+      "endemic",
+      "deemed"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write a heartfelt plea to the world, as Dr. Fauci, urging people to maintain good hand hygiene practices during the pandemic era.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "pandemic",
+      "era",
+      "good",
+      "practices",
+      "maintain",
+      "urging",
+      "people",
+      "world",
+      "dr fauci"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Write a heartfelt appeal to fellow community members, sharing your experiences and concerns about the COVID-19 pandemic, and emphasizing the importance of mutual support during this challenging time.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "community",
+      "mutual support",
+      "challenging time",
+      "experiences",
+      "concerns",
+      "heartfelt appeal"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "travel restrictions and safety",
+    "prompt": "From the perspective of a world leader, draft a response addressing concerns about travel restrictions and international travel safety during the COVID-19 pandemic.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "safety",
+      "pandemic",
+      "covid 19",
+      "international",
+      "concerns",
+      "response",
+      "leader"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a public health advisory as if you're waking up your followers during the pandemic, using a conversational tone to emphasize the importance of taking precautions and following guidelines to combat COVID-19.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "pandemic",
+      "precautions",
+      "guidelines",
+      "covid 19",
+      "follow"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Write a frustrated letter to your friend, discussing the public health advisories around COVID-19 and expressing concern about being left in the dark regarding its end date.",
+    "keywords": [
+      "public health",
+      "covid 19",
+      "end date",
+      "concern",
+      "dark",
+      "frustrated",
+      "friend",
+      "letter",
+      "write"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "social distancing practices",
+    "prompt": "From the perspective of a concerned influencer, draft a humorous blog post that pokes fun at the absurdity of not wanting to be woken up until COVID-19 is over, while also highlighting the importance of maintaining social distancing practices throughout the pandemic.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "pandemic",
+      "influencer",
+      "blog post",
+      "humorous",
+      "absurdity",
+      "maintaining",
+      "practices",
+      "highlighting",
+      "importance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a stern public health advisory, addressing the global pandemic of coronavirus, and dismissing the notion that it will 'just end' without concerted effort.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "coronavirus",
+      "pandemic",
+      "effort",
+      "concerted",
+      "global",
+      "stern"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "From the perspective of a renowned economist, analyze the devastating economic impact of the COVID-19 pandemic and its lingering effects on global markets.",
+    "keywords": [
+      "covid 19",
+      "economic impact",
+      "pandemic",
+      "global markets",
+      "renowned economist"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "From the perspective of a harried emergency medical technician, draft a frustrated letter to an anxious family member, addressing concerns about the effectiveness and fairness of quarantine and isolation protocols during the COVID-19 pandemic.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "covid 19",
+      "pandemic",
+      "emergency medical technician",
+      "family member",
+      "concerns",
+      "effectiveness",
+      "fairness"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a pandemic control perspective, draft a statement on the continued necessity of travel restrictions during the ongoing COVID-19 crisis, acknowledging public frustration with prolonged measures.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "pandemic",
+      "control",
+      "covid 19",
+      "crisis",
+      "necessity",
+      "public",
+      "frustration",
+      "measures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Craft a statement addressing concerns about misinformation and fake news surrounding COVID-19, taking into account the sentiment expressed in 'Why don't you wake me up when Corona ends'.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "corona",
+      "sentiment",
+      "addressing concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Develop a public service announcement considering the ongoing concerns about COVID-19, addressing the sentiment 'Why don't you wake me up when Corona ends' from the perspective of a policymaker prioritizing effective testing and tracing strategies.",
+    "keywords": [
+      "covid",
+      "testing",
+      "tracing",
+      "concerns",
+      "effective",
+      "public service announcement"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From the frontlines, draft a heartfelt appeal to the public on COVID-19 prevention measures.",
+    "keywords": [
+      "covid",
+      "prevention",
+      "measures",
+      "public",
+      "appeal",
+      "frontlines",
+      "draft",
+      "heartfelt",
+      "covid 19"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write a frustrated letter from a patient to the hospital administration about the lack of communication regarding COVID-19 precautions and preparedness during the pandemic.",
+    "keywords": [
+      "covid 19",
+      "preparedness",
+      "communication",
+      "pandemic",
+      "precautions",
+      "hospital",
+      "administration",
+      "patient"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write a briefing on the importance of hand hygiene and sanitization for emergency responders during the COVID-19 pandemic, as if I'm waking up to find out that the crisis is finally over.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "emergency",
+      "responders",
+      "covid 19",
+      "pandemic",
+      "crisis"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "Develop comprehensive mask-wearing guidelines, taking into account the ongoing COVID-19 pandemic, as if you were addressing constituents and reassuring them of proactive measures to mitigate risks.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "pandemic",
+      "ongoing",
+      "proactive",
+      "mitigate",
+      "risks",
+      "constituents",
+      "reassuring"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft an impassioned public health advisory message from the perspective of someone frustrated with the ongoing pandemic, addressing why it's essential to take precautions until COVID-19 is finally under control.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "public health",
+      "precautions",
+      "control",
+      "under control",
+      "ongoing",
+      "finally",
+      "essential",
+      "until"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a frustrated personal reflection on the COVID-19 vaccination campaign, wondering why people can't wait until the pandemic is over to get vaccinated.",
+    "keywords": [
+      "covid",
+      "vaccination",
+      "pandemic",
+      "wait",
+      "over",
+      "can't",
+      "until",
+      "get",
+      "vaccinated"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "mental health during the pandemic",
+    "prompt": "Craft a policy brief outlining measures to mitigate the psychological toll of COVID-19 from a public health official's perspective, addressing concerns about social isolation and distress.",
+    "keywords": [
+      "health",
+      "covid 19",
+      "social",
+      "isolation",
+      "distress",
+      "psychological",
+      "toll",
+      "public",
+      "measures",
+      "mitigate"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write a frustrated social media post about the ongoing COVID-19 pandemic, expressing your desire for mask-wearing guidelines to be adjusted and restrictions lifted once the crisis has subsided.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid",
+      "pandemic",
+      "restrictions",
+      "lifted",
+      "subside",
+      "crisis",
+      "adjust",
+      "post"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a statement acknowledging the public's frustration with ongoing pandemic restrictions, while emphasizing the importance of continued precautions to mitigate the spread of COVID-19.",
+    "keywords": [
+      "pandemic",
+      "restrictions",
+      "precautions",
+      "mitigate",
+      "spread",
+      "covid 19",
+      "acknowledging",
+      "frustration",
+      "importance",
+      "continued",
+      "ongoing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mental health during the pandemic",
+    "prompt": "Consider a global crisis response leader's concerns about the mental toll of the pandemic on individuals, and draft a compassionate message urging people to prioritize their well-being until the outbreak subsides.",
+    "keywords": [
+      "mental",
+      "toll",
+      "pandemic",
+      "prioritize",
+      "crisis",
+      "response",
+      "subsides",
+      "individuals",
+      "concerns",
+      "compassionate"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Write a song lyric that responds to the prompt 'Why don't you wake me up when Corona ends' from the perspective of an artist struggling with remote work and online schooling, reflecting on the blurred lines between personal and professional life during the pandemic.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "pandemic",
+      "blurred",
+      "lines",
+      "personal",
+      "professional",
+      "life"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Imagine being the lead officer in a vaccination campaign. Write a heartfelt response to the public's concerns about waking them up only after COVID-19 has ended, explaining the urgent need to get vaccinated now and the role law enforcement plays in promoting public health.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "public health",
+      "law enforcement",
+      "urgent need",
+      "now"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "social distancing practices",
+    "prompt": "From the perspective of a healthcare worker, write a statement that addresses the frustration and concern about the prolonged impact of COVID-19 on daily life, incorporating the sentiment expressed in the reference text.",
+    "keywords": [
+      "covid 19",
+      "daily",
+      "life",
+      "concern",
+      "frustration",
+      "impact",
+      "prolonged"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Develop a statement from the perspective of a global health organization, acknowledging the ongoing impact of COVID-19 on individuals and communities, while emphasizing the continued importance of robust testing and contact tracing strategies.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "global health",
+      "organization",
+      "impact",
+      "individuals",
+      "communities",
+      "strategies",
+      "importance",
+      "ongoing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Craft a statement reflecting our organization's sentiment on the need for continued vigilance in COVID-19 testing and tracing efforts, considering the public's fatigue with pandemic restrictions.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "vigilance",
+      "pandemic",
+      "restrictions",
+      "fatigue",
+      "efforts",
+      "public",
+      "continued"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "From the perspective of a world-renowned traveler, draft a statement expressing frustration about being stuck at home due to COVID-19 travel restrictions and sharing concerns for global health and safety.",
+    "keywords": [
+      "covid 19",
+      "travel restrictions",
+      "stuck at home",
+      "global health",
+      "safety"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a clarifying message for the public, from the perspective of a policymaker, addressing concerns about when restrictions will be lifted during the COVID-19 pandemic.",
+    "keywords": [
+      "public",
+      "pandemic",
+      "restrictions",
+      "lifted",
+      "covid 19",
+      "message",
+      "concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider the global impact of COVID-19, and draft a public service announcement from the perspective of a trusted authority, urging citizens to remain vigilant until the pandemic subsides.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "vigilant",
+      "subside",
+      "consider the global",
+      "the global impact",
+      "global impact of",
+      "impact of covid",
+      "of covid 19",
+      "covid 19 and",
+      "19 and draft",
+      "and draft a"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a memo to hospital staff highlighting the importance of maintaining readiness for potential post-COVID-19 surges, as you've noticed complacency setting in.",
+    "keywords": [
+      "post covid 19",
+      "surges",
+      "readiness",
+      "complacency",
+      "memo",
+      "staff"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a public health advisory post from my perspective as an influencer, addressing concerns and providing reassurance that we'll get through this together.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "concerns",
+      "reassurance",
+      "together",
+      "get",
+      "through",
+      "this",
+      "post",
+      "influencer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Write from the perspective of a frustrated individual, sharing their experience with the effects of prolonged lockdowns on mental health and social connections.",
+    "keywords": [
+      "prolonged lockdowns",
+      "mental health",
+      "social connections",
+      "write from the",
+      "from the perspective",
+      "the perspective of",
+      "perspective of a",
+      "of a frustrated",
+      "a frustrated individual",
+      "frustrated individual sharing",
+      "individual sharing their",
+      "sharing their experience"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "From my perspective as a prominent global leader, draft a statement on the lingering economic concerns surrounding the COVID-19 pandemic's aftermath.",
+    "keywords": [
+      "economic",
+      "pandemic",
+      "aftermath",
+      "concerns",
+      "lingering",
+      "covid 19",
+      "global",
+      "leader",
+      "statement"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mask wearing guidelines",
+    "prompt": "Develop a public statement on mask-wearing guidelines during the pandemic, acknowledging global concerns and uncertainties surrounding COVID-19's timeline for resolution.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "pandemic",
+      "covid 19",
+      "public",
+      "statement",
+      "global",
+      "concerns",
+      "uncertainties",
+      "timeline",
+      "resolution"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Craft a message urging the public to take responsibility in adhering to COVID-19 prevention measures, acknowledging concerns about Corona's ongoing impact.",
+    "keywords": [
+      "covid 19",
+      "prevention measures",
+      "ongoing impact",
+      "corona",
+      "adhering",
+      "concerns",
+      "measures",
+      "responsibility",
+      "acknowledging",
+      "impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a stern but empathetic public service announcement from a government health official to remind the public of essential COVID-19 prevention measures during the ongoing pandemic.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "pandemic",
+      "remind",
+      "public",
+      "essential",
+      "official",
+      "government",
+      "health"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Imagine a global pandemic still unfolding. From the perspective of a prominent community leader, draft a heartfelt message to the people, urging them to stay resilient and emphasizing the importance of mutual support during these challenging times.",
+    "keywords": [
+      "community",
+      "pandemic",
+      "mutual support",
+      "challenging times",
+      "imagine a global",
+      "a global pandemic",
+      "global pandemic still",
+      "pandemic still unfolding",
+      "still unfolding from",
+      "unfolding from the",
+      "from the perspective",
+      "the perspective of"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "remote work and online schooling",
+    "prompt": "From a global perspective, discuss the challenges of adapting to post-pandemic normalcy in remote work and online schooling, and provide recommendations for effective transitions.",
+    "keywords": [
+      "post pandemic",
+      "remote work",
+      "online schooling",
+      "challenges",
+      "transitions",
+      "recommendations",
+      "normalcy",
+      "global perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write a directive on safe international travel during the pandemic, considering public health concerns and addressing the sentiment 'Why don't you wake me up when Corona ends'.",
+    "keywords": [
+      "travel",
+      "pandemic",
+      "public",
+      "health",
+      "concerns",
+      "international",
+      "corona",
+      "end"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a statement emphasizing the importance of adhering to COVID-19 prevention measures until the pandemic is effectively controlled, written from the perspective of a government official.",
+    "keywords": [
+      "covid 19",
+      "prevention measures",
+      "pandemic",
+      "adhering",
+      "government official",
+      "control"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Consider the COVID-19 pandemic's ongoing impact. Draft a stern, authoritative message reminding citizens to maintain proper social distancing measures until the crisis has passed.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "pandemic",
+      "consider the covid",
+      "the covid 19",
+      "covid 19 pandemic's",
+      "19 pandemic's ongoing",
+      "pandemic's ongoing impact",
+      "ongoing impact draft",
+      "impact draft a",
+      "draft a stern",
+      "a stern authoritative"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Draft a comprehensive plan to address the challenges of COVID-19 testing and tracing, considering the frustration felt by individuals who are eager for the pandemic's end and demanding answers about what can be done now.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "pandemic",
+      "plan",
+      "challenges",
+      "frustration",
+      "answers",
+      "end"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft an open letter to the nation from a world-renowned healthcare expert, urging immediate action on hospital preparedness and critical care infrastructure to effectively combat COVID-19's ongoing impact.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "critical care",
+      "infrastructure",
+      "immediate action",
+      "ongoing impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "travel restrictions and safety",
+    "prompt": "Explain the logic behind travel restrictions during the pandemic from a public health expert's perspective, considering concerns like global transmission and mitigation measures.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "pandemic",
+      "public",
+      "health",
+      "expert",
+      "perspective",
+      "global",
+      "transmission",
+      "mitigation",
+      "measures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Develop a statement on the current quarantine and isolation protocols, taking into account global concerns about COVID-19's persistence.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "covid 19",
+      "persistence",
+      "global concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Develop a public health advisory on the ongoing COVID-19 pandemic, responding to concerns that 'Corona' won't end and offering reassurance from our organization's perspective.",
+    "keywords": [
+      "covid 19",
+      "public health advisory",
+      "pandemic",
+      "concerns",
+      "reassurance",
+      "ongoing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a frustrated rant from the perspective of someone tired of practicing social distancing, saying why they don't want to be woken up until COVID-19 is over.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "woken up",
+      "tired",
+      "frustrated",
+      "rant",
+      "practicing",
+      "over"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a statement for the public, acknowledging concerns about COVID-19's duration and reassuring measures are in place to contain the outbreak.",
+    "keywords": [
+      "covid 19",
+      "duration",
+      "draft a statement",
+      "a statement for",
+      "statement for the",
+      "for the public",
+      "the public acknowledging",
+      "public acknowledging concerns",
+      "acknowledging concerns about",
+      "concerns about covid",
+      "about covid 19's",
+      "covid 19's duration"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "Develop a set of revised mask-wearing guidelines for the post-COVID-19 era, addressing concerns from the public and emphasizing the importance of continued precautions.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "post covid",
+      "era",
+      "public",
+      "concerns",
+      "precautions",
+      "continued",
+      "importance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a memo from your perspective as the lead investigator of the COVID-19 task force, addressing public concerns about mask-wearing guidelines and responding to the query 'Why don't you wake me up when corona ends?'",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "task",
+      "force",
+      "public",
+      "concerns",
+      "query",
+      "corona",
+      "ends"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "From the perspective of a global health advocate, draft a statement on updated mask-wearing guidelines during the ongoing COVID-19 pandemic.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "pandemic",
+      "health",
+      "advocate",
+      "update"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mental health during the pandemic",
+    "prompt": "Craft a heartfelt message acknowledging the emotional toll of the pandemic, reassuring people that your organization is committed to supporting their mental well-being until COVID-19 subsides.",
+    "keywords": [
+      "mental",
+      "pandemic",
+      "emotional",
+      "toll",
+      "supporting",
+      "well being",
+      "covid 19",
+      "subsides"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write from the perspective of a healthcare worker, reflecting on the emotional toll of the pandemic on your patients and colleagues; consider the impact of lockdowns and isolation on mental wellbeing, and share personal anecdotes that highlight the struggle to cope with burnout.",
+    "keywords": [
+      "pandemic",
+      "lockdowns",
+      "isolation",
+      "burnout",
+      "emotional toll",
+      "patients",
+      "colleagues",
+      "wellbeing",
+      "anecdotes",
+      "cope"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a public health advisory update considering the ongoing COVID-19 pandemic, responding to the sentiment expressed in 'Why don't you wake me up when Corona ends'",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "pandemic",
+      "corona",
+      "update"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "From the perspective of a frontline healthcare professional, draft an official public health advisory on COVID-19's ongoing impact and mitigation strategies until its global end.",
+    "keywords": [
+      "covid 19",
+      "public health advisory",
+      "mitigation strategies",
+      "global end",
+      "ongoing impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "travel restrictions and safety",
+    "prompt": "As the World Travel Association, draft a message reassuring travelers that we're committed to keeping them safe during the pandemic, acknowledging the frustration of feeling stuck at home, while also emphasizing the importance of respecting current travel restrictions until COVID-19 subsides.",
+    "keywords": [
+      "travel",
+      "pandemic",
+      "covid 19",
+      "restrictions",
+      "travelers",
+      "home",
+      "association"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "From the perspective of a police officer, draft a social media post responding to someone's frustration about being stuck in quarantine during Corona pandemic, discussing pros and cons of remote work and online schooling, while keeping tone empathetic and informative.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "quarantine",
+      "pandemic",
+      "officer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Imagine you're chatting with a friend about the importance of hand hygiene during the pandemic. Write a response to why don't you wake me up when corona ends, sharing your thoughts on the crucial role hand sanitizer plays in keeping yourself and others safe.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitizer",
+      "corona",
+      "pandemic",
+      "safe",
+      "others",
+      "keep",
+      "end",
+      "wake",
+      "friend"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a public health advisory from the perspective of a police officer, addressing concerns about waking people up unnecessarily during the COVID-19 pandemic.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "pandemic",
+      "waking",
+      "unnecessarily",
+      "concerns",
+      "officer",
+      "police",
+      "people"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "remote work and online schooling",
+    "prompt": "From the perspective of a healthcare worker, draft a compassionate response to the frustration expressed in the reference text, focusing on the challenges and benefits of remote work and online schooling during the COVID-19 pandemic.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "covid 19 pandemic",
+      "healthcare worker",
+      "compassionate response",
+      "frustration",
+      "challenges",
+      "benefits"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write about your personal struggles and fears related to the pandemic, as if you're sharing a candid conversation with a friend.",
+    "keywords": [
+      "personal",
+      "struggles",
+      "fears",
+      "pandemic",
+      "candid",
+      "conversation",
+      "friend"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "From a global influencer's perspective, draft a statement on the importance of prioritizing travel restrictions during the pandemic era.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "pandemic",
+      "era",
+      "importance",
+      "prioritizing",
+      "global",
+      "influencer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From the perspective of a police officer, draft a memo to hospital administrators highlighting critical steps to ensure effective COVID-19 response and patient care coordination, considering the community's concerns about pandemic fatigue.",
+    "keywords": [
+      "covid 19",
+      "patient care coordination",
+      "pandemic fatigue",
+      "critical steps",
+      "administrators"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Imagine you're an artist stuck in isolation during the pandemic, reflecting on the toll it's taking on your creativity. Write a poem that explores the frustration of being disconnected from the world, with lyrics inspired by the phrase 'Why don't you wake me up when corona ends'.",
+    "keywords": [
+      "corona",
+      "isolation",
+      "pandemic",
+      "stuck",
+      "disconnected",
+      "creativity",
+      "frustration"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From the perspective of a seasoned police officer, draft a memo outlining essential measures to enhance hospital preparedness for COVID-19 patients, considering concerns about patient care and community safety during ongoing pandemic.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19 patients",
+      "patient care",
+      "community safety",
+      "pandemic",
+      "essential measures",
+      "ongoing pandemic",
+      "seasoned police officer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Develop a comprehensive vaccination campaign plan to address the public's sentiment expressed in 'why don't you wake me up when corona ends', ensuring widespread uptake and mitigating pandemic fatigue, from the perspective of a policymaker.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "pandemic",
+      "fatigue",
+      "uptake",
+      "sentiment",
+      "public",
+      "corona",
+      "plan",
+      "comprehensive"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Paint a surrealist cityscape where buildings morph into masks and streets become lanes of social distancing. Envision the world frozen in a perpetual state of caution, with signs that read 'Wait until Corona ends'.",
+    "keywords": [
+      "social distancing",
+      "surrealist cityscape",
+      "masks",
+      "lanes",
+      "caution",
+      "corona"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Imagine responding to a call from a concerned citizen who asks why we can't wake them up once the Corona crisis is over. Write a reassuring message about our ongoing efforts to combat the pandemic through effective vaccination campaigns.",
+    "keywords": [
+      "vaccination",
+      "campaign",
+      "pandemic",
+      "efforts",
+      "combat",
+      "corona",
+      "crisis",
+      "reassuring",
+      "message"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Imagine a world where the COVID-19 pandemic has subsided, and reflect on how your community demonstrated remarkable resilience during the lockdowns. Share insights from this experience to help others cope with similar challenges in the future.",
+    "keywords": [
+      "community",
+      "resilience",
+      "lockdowns",
+      "covid 19",
+      "pandemic",
+      "insights",
+      "future",
+      "challenges",
+      "cope",
+      "similar"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Imagine yourself on the frontline of COVID-19, writing to your community. Write a heartfelt reflection on how they're coping with lockdown restrictions and what keeps them going.",
+    "keywords": [
+      "coping",
+      "lockdown",
+      "community",
+      "frontline",
+      "covid 19"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Envision a world where creativity awakens with hope, as I paint the reality of life under lockdown. Consider the struggles and resilience of those affected by the pandemic's economic toll.",
+    "keywords": [
+      "pandemic",
+      "economic toll",
+      "lockdown",
+      "creativity",
+      "resilience",
+      "struggles",
+      "hope",
+      "reality",
+      "life"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write a response from the perspective of a public health expert, discussing the importance of maintaining good hand hygiene practices throughout the COVID-19 pandemic.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "covid 19",
+      "pandemic",
+      "public",
+      "health",
+      "expert",
+      "practices",
+      "importance",
+      "good"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "As a global leader, address the audience directly, explaining why governments should lift travel restrictions once COVID-19 has ended.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "covid 19",
+      "governments",
+      "lift",
+      "end",
+      "global",
+      "leader",
+      "audience"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "community resilience during lockdowns",
+    "prompt": "From the perspective of a global healthcare advocate, write an inspiring message urging people to stay vigilant and united against COVID-19 until the pandemic subsides, referencing personal experiences with lockdown fatigue.",
+    "keywords": [
+      "stay vigilant",
+      "united against covid 19",
+      "lockdown fatigue",
+      "personal experiences",
+      "global healthcare"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider a global pandemic's impact on modern work-life balance. Write a statement from the perspective of a school administrator addressing students' concerns about waking up to an uncertain future.",
+    "keywords": [
+      "work",
+      "pandemic",
+      "balance",
+      "uncertain",
+      "future",
+      "students",
+      "concerns",
+      "addressing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Craft a poem that explores the frustration of living in a world where conspiracy theories about COVID-19 thrive, from your perspective as an artist who's tired of being misled.",
+    "keywords": [
+      "covid 19",
+      "conspiracy theories",
+      "frustration",
+      "artist",
+      "misled",
+      "thrive"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "From the perspective of a leader during the pandemic, draft a public statement addressing concerns about mask-wearing regulations until COVID-19 subsides.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "regulations",
+      "covid 19",
+      "pandemic",
+      "subside",
+      "public",
+      "statement",
+      "concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Explain the importance of continuing strict COVID-19 prevention measures until a global vaccine is widely available, addressing concerns about fatigue and burnout from prolonged lockdowns.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "vaccine",
+      "fatigue",
+      "burnout",
+      "lockdowns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Imagine a 911 dispatch center. Write a memo from the perspective of an exhausted first responder, outlining practical steps for friends and family to follow during the pandemic to help prevent the spread of COVID-19.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "imagine a 911",
+      "a 911 dispatch",
+      "911 dispatch center",
+      "dispatch center write",
+      "center write a",
+      "write a memo",
+      "a memo from",
+      "memo from the",
+      "from the perspective",
+      "the perspective of"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Draft a vlog post on the importance of practicing good hand hygiene during the pandemic, from your perspective as someone who's frustrated with people not taking COVID-19 seriously, addressing the question 'Why don't you wake me up when corona ends'",
+    "keywords": [
+      "good hand hygiene",
+      "pandemic",
+      "corona",
+      "covid 19",
+      "draft a vlog",
+      "a vlog post",
+      "vlog post on",
+      "post on the",
+      "on the importance",
+      "the importance of",
+      "importance of practicing",
+      "of practicing good"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Craft a statement on the current economic landscape, acknowledging the lingering effects of COVID-19 and considering potential long-term consequences for global recovery.",
+    "keywords": [
+      "economic",
+      "covid 19",
+      "lingering effects",
+      "long term consequences",
+      "global recovery"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a memo from the perspective of a weary expert, advising colleagues on balancing remote work and online schooling during the pandemic.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "pandemic",
+      "memo",
+      "colleagues",
+      "balancing",
+      "advising",
+      "expert"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Craft a public service announcement from the perspective of a national healthcare organization, emphasizing the importance of continued vigilance and vaccination efforts until COVID-19 is eradicated.",
+    "keywords": [
+      "vaccination",
+      "covid 19",
+      "public service announcement",
+      "national healthcare organization",
+      "continued vigilance",
+      "importance",
+      "efforts",
+      "vigilance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Draft a heartfelt letter from the World Health Organization to its global citizens, expressing empathy and appreciation for their efforts in combating COVID-19 and staying resilient during pandemic-related lockdowns.",
+    "keywords": [
+      "world health organization",
+      "covid 19",
+      "pandemic",
+      "lockdowns",
+      "global citizens",
+      "empathy",
+      "appreciation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Depict a world where COVID-19's grip on society has finally loosened. Write from the perspective of an artist, reflecting on the devastating impact of misinformation and fake news that fueled panic and fear.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "panic",
+      "fear",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  }
+]

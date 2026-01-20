@@ -1,0 +1,2416 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As concerns over the rapid spread of corona virus in Italy grow, outline a public health advisory emphasizing the importance of proper hand hygiene and sanitization to prevent further transmission.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "corona",
+      "virus",
+      "italy",
+      "medical",
+      "facilities",
+      "south",
+      "east",
+      "asia"
+    ],
+    "objetivos": [
+      0.42971140146255493,
+      0.6738636493682861
+    ],
+    "generated_data": "In light of Italy's surge in corona virus cases, it's crucial we prioritize proper hand hygiene and sanitization to contain the spread. Wash your hands frequently with soap and water for at least 20 seconds, especially after using the bathroom, before eating, and after blowing your nose or coughing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42971140146255493,
+      "diversity_individual": 0.6738636493682861,
+      "pop_inertia": 0.37895545959472654,
+      "pop_entropy": 0.6928812338819232
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine you're advising friends traveling to Italy amid the COVID-19 crisis, where cases are rising rapidly. Warn them about the danger of the virus spreading and highlight the importance of testing and tracing in controlling its spread.",
+    "keywords": [
+      "italy",
+      "travel",
+      "region",
+      "risk",
+      "corona virus",
+      "south east asia",
+      "warning",
+      "spread"
+    ],
+    "objetivos": [
+      0.8360015153884888,
+      0.497780442237854
+    ],
+    "generated_data": "Traveling to Italy? Be warned! The corona virus cases are booming there, with Italy topping the death list. Medical facilities might not be as good as you're used to in South East Asia, where conditions are already dire. As a friend, I'm urging you to exercise extreme caution and prioritize testing and tracing to minimize your risk. The spread is happening fast!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8360015153884888,
+      "diversity_individual": 0.497780442237854,
+      "pop_inertia": 0.34359039306640626,
+      "pop_entropy": 0.681742677098642
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mitigating hygienics and sanitation",
+    "prompt": "Describe how to effectively practice good hygiene in daily life, specifically highlighting the importance of washing hands frequently and thoroughly, considering the rapid spread of Corona virus cases in Asia, particularly in South East Asia where medical facilities are struggling.",
+    "keywords": [
+      "asia",
+      "hand",
+      "hygiene",
+      "corona",
+      "east",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.36648327112197876,
+      0.6877485811710358
+    ],
+    "generated_data": "To stay safe from Corona virus, hand hygiene is crucial! Wash your hands frequently with soap and water for at least 20 seconds, especially after using the bathroom, before eating, and after blowing your nose, coughing or sneezing. This simple habit can significantly reduce the spread of the virus in Asia, where medical facilities are already overwhelmed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.36648327112197876,
+      "diversity_individual": 0.6877485811710358,
+      "pop_inertia": 0.34896347045898435,
+      "pop_entropy": 0.6810496427582242
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public health advisory on coronavirus emphasizing the importance of good hygiene practices, especially hand sanitization, in preventing the spread of the virus in South Asia where medical facilities are limited.",
+    "keywords": [
+      "south",
+      "facilities",
+      "asia",
+      "hand",
+      "first",
+      "hygiene",
+      "corona",
+      "sanitization"
+    ],
+    "objetivos": [
+      0.5170806646347046,
+      0.6241979002952576
+    ],
+    "generated_data": "As we're seeing a surge in Corona cases in South Asia, it's crucial to prioritize good hygiene practices, starting with proper hand sanitization. With limited medical facilities in the region, every precaution counts. Make sure to wash your hands frequently and thoroughly, especially after using public transport or touching surfaces. Stay vigilant and take care!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5170806646347046,
+      "diversity_individual": 0.6241979002952576,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As I prepare to travel abroad, I'm concerned about the rapid spread of Covid-19. Can you provide a warning on visiting countries with poor medical facilities and high infection rates?",
+    "keywords": [
+      "travel",
+      "warning",
+      "corona virus",
+      "covid 19",
+      "visit"
+    ],
+    "objetivos": [
+      0.6108606457710266,
+      0.5863036811351776
+    ],
+    "generated_data": "When traveling abroad, be warned: countries with poor medical facilities and high COVID-19 cases are a red flag. Don't risk your health; visit places with robust testing and tracing systems to ensure a safe trip.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6108606457710266,
+      "diversity_individual": 0.5863036811351776,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Develop an urgent public service announcement to combat the COVID-19 surge in South East Asia, highlighting the importance of vaccination and emphasizing government action.",
+    "keywords": [
+      "corona virus",
+      "surge",
+      "visit"
+    ],
+    "objetivos": [
+      0.7426538467407227,
+      0.5662834346294403
+    ],
+    "generated_data": "Attention neighbors! The corona virus cases are surging in our region. As you know, Italy's case count is already alarming. It's crucial we act fast to protect ourselves. Visit your nearest medical facility to get vaccinated today! Your government must take immediate action to ensure a smooth vaccination campaign and prevent further spread of the virus.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7426538467407227,
+      "diversity_individual": 0.5662834346294403,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Design a comprehensive vaccination strategy for South East Asia's most vulnerable populations, emphasizing the importance of good hand hygiene and medical conditions to combat the rapid spread of Corona virus.",
+    "keywords": [
+      "asia",
+      "strategy",
+      "hand",
+      "hygiene",
+      "corona",
+      "east",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.5388278961181641,
+      0.6122718453407288
+    ],
+    "generated_data": "To combat the rapid spread of Corona virus in South East Asia, our comprehensive vaccination strategy focuses on most vulnerable populations. Emphasizing good hand hygiene and addressing medical conditions is crucial.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5388278961181641,
+      "diversity_individual": 0.6122718453407288,
+      "pop_inertia": 0.37428573608398436,
+      "pop_entropy": 0.6854031015317815
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the concerning rise of COVID-19 cases in a specific region, mentioning its quick ascent to the top of the death list and emphasize the need for prompt action to prevent further spread.",
+    "keywords": [
+      "death list",
+      "region",
+      "rapid surge",
+      "to the rapid"
+    ],
+    "objetivos": [
+      0.8989768028259277,
+      0.47125881910324097
+    ],
+    "generated_data": "Brother, look at Italy! The case count is skyrocketing, with the first few cases reported on January 31st. Now, Italy's topping the death list due to corona virus cases surging very fast. Medical facilities are struggling in South East Asia too, and your neighbor has it even worse. Your government needs to be extremely cautious - this rapid surge requires prompt action to prevent further spread!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8989768028259277,
+      "diversity_individual": 0.47125881910324097,
+      "pop_inertia": 0.36591129302978515,
+      "pop_entropy": 0.6851870694240885
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Convey a sense of urgency highlighting the dire situation of the coronavirus outbreak in Italy, emphasizing the importance of taking immediate action to address the crisis, and specifically mentioning that it's crucial to visit medical facilities as soon as possible.",
+    "keywords": [
+      "dire",
+      "first",
+      "visit"
+    ],
+    "objetivos": [
+      0.8109342455863953,
+      0.5222102403640747
+    ],
+    "generated_data": "It's dire, brother! Italy's case count is skyrocketing, with cases pouring in at an alarming rate since January 31st. The death toll is climbing fast, and medical facilities are struggling to keep up. If you're in a neighboring country in Southeast Asia, please, for your own sake, prioritize your health and visit a medical facility ASAP. Don't wait until it's too late!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8109342455863953,
+      "diversity_individual": 0.5222102403640747,
+      "pop_inertia": 0.36864395141601564,
+      "pop_entropy": 0.6832094954991091
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As a concerned individual, warn travelers about the rapid spread of Corona Virus in Italy and surrounding regions, emphasizing the risk factors and advising caution when visiting or planning trips to South East Asia, while providing context on the current situation.",
+    "keywords": [
+      "region",
+      "italy",
+      "travel",
+      "corona virus",
+      "south east asia",
+      "warning",
+      "risk",
+      "spread"
+    ],
+    "objetivos": [
+      0.8535799384117126,
+      0.47762709856033325
+    ],
+    "generated_data": "Travelers beware! The Corona virus is spreading rapidly in Italy, with cases skyrocketing since January 31st. As a region, Italy is now at the top of the death list. Medical facilities are already overwhelmed, and it's crucial to exercise extreme caution when planning trips to South East Asia, where conditions are equally dire.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8535799384117126,
+      "diversity_individual": 0.47762709856033325,
+      "pop_inertia": 0.36864395141601564,
+      "pop_entropy": 0.6832094954991091
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Design a robust vaccine distribution scheme for South East Asia amidst high uncertainty in medical facilities, emphasizing the urgency of inoculation to combat the rapid spread of COVID-19 cases.",
+    "keywords": [
+      "scheme",
+      "south east asia",
+      "uncertainty",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.46019288897514343,
+      0.629818469285965
+    ],
+    "generated_data": "To combat the surge in COVID-19 cases in South East Asia, we propose a robust vaccine distribution scheme that prioritizes timely inoculation and addresses the region's unique challenges. Our strategy emphasizes flexibility and adaptability in response to uncertainty in medical facilities, ensuring equitable access to life-saving vaccines.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.46019288897514343,
+      "diversity_individual": 0.629818469285965,
+      "pop_inertia": 0.372486572265625,
+      "pop_entropy": 0.6822855703117238
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Brother, describe the significance of proper hand hygiene and sanitization in preventing the rapid spread of Corona Virus cases, especially in South East Asia where medical facilities are strained, as Italy's case numbers surge to top the death list.",
+    "keywords": [
+      "brother describe how",
+      "death list",
+      "south east asia",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.39908844232559204,
+      0.6738829910755157
+    ],
+    "generated_data": "Brother, proper hand hygiene and sanitization is crucial in preventing the rapid spread of Corona Virus cases, especially in South East Asia where medical facilities are strained. It's essential to wash your hands frequently with soap and water or use hand sanitizer gel, making sure to cover all surfaces and rub them together thoroughly for at least 20 seconds.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.39908844232559204,
+      "diversity_individual": 0.6738829910755157,
+      "pop_inertia": 0.36479461669921875,
+      "pop_entropy": 0.6811507556541503
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine yourself stuck at home due to poor medical conditions prevalent in South Asia, now considering the impact on remote work and online schooling as a way to stay productive.",
+    "keywords": [
+      "south",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.13552284240722656,
+      0.814786359667778
+    ],
+    "generated_data": "Stuck at home due to poor medical conditions, I'm struggling to find balance between my health and productivity. Online schooling seems like a lifeline, but internet connectivity issues are making it tough to focus.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.13552284240722656,
+      "diversity_individual": 0.814786359667778,
+      "pop_inertia": 0.3739749908447266,
+      "pop_entropy": 0.6830071633830685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Imagine a scenario where false information about COVID-19 spreads rapidly in South East Asia, causing widespread panic and misinformed decisions. How can you creatively address this issue, dispel the uncertainty, and promote accurate knowledge among your community?",
+    "keywords": [
+      "death list",
+      "south east asia",
+      "uncertainty",
+      "scheme",
+      "creativity",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.08996723592281342,
+      0.8621325790882111
+    ],
+    "generated_data": "To combat misinformation, I'd use creative outlets like social media campaigns and town hall meetings to share credible sources and debunk false claims. Inoculation with facts is key! Let's work together to uncover the scheme behind these fake news stories and empower our community with accurate information.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.08996723592281342,
+      "diversity_individual": 0.8621325790882111,
+      "pop_inertia": 0.3603507995605469,
+      "pop_entropy": 0.6808751374245029
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Address the rapid surge of COVID-19 cases by emphasizing the importance of effective testing and tracing in dire circumstances like Italy's current situation.",
+    "keywords": [
+      "address",
+      "rapid surge",
+      "dire"
+    ],
+    "objetivos": [
+      0.5799307823181152,
+      0.6099736392498016
+    ],
+    "generated_data": "Italy's case count is skyrocketing! It's crucial to rapidly scale up testing and contact tracing to contain the spread. As a neighbor with similar conditions, we must be vigilant and prepared for our own potential surge.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5799307823181152,
+      "diversity_individual": 0.6099736392498016,
+      "pop_inertia": 0.3371832275390625,
+      "pop_entropy": 0.6755647075415613
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe the challenges faced by families in South East Asia during the Corona Virus pandemic when it comes to remote working and online schooling, specifically highlighting the risks of virus spread in this region.",
+    "keywords": [
+      "brother describe how",
+      "corona virus",
+      "south east asia",
+      "region",
+      "risk",
+      "spread"
+    ],
+    "objetivos": [
+      0.45321333408355713,
+      0.629948079586029
+    ],
+    "generated_data": "Brother, let me tell you, with corona virus spreading so fast in South East Asia, families are facing a huge challenge in balancing remote work and online schooling. Medical facilities are already stretched thin, and the risk of virus spread is very high. In this region, it's not just about working from home, but also ensuring kids don't get infected while studying online.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.45321333408355713,
+      "diversity_individual": 0.629948079586029,
+      "pop_inertia": 0.3714456558227539,
+      "pop_entropy": 0.6809778226229405
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine you're talking to your brother about the current situation in Italy where COVID-19 cases are rising rapidly, especially in South East Asia, and reflect on how this pandemic has affected remote work and online schooling in your own region.",
+    "keywords": [
+      "asia",
+      "region"
+    ],
+    "objetivos": [
+      0.44557467103004456,
+      0.6466748416423798
+    ],
+    "generated_data": "Brother, I know Italy's case is alarming, but we're also seeing a spike here in our region. Online schooling has been tough for many students, and remote work's not much better. The medical facility situation isn't great either.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.44557467103004456,
+      "diversity_individual": 0.6466748416423798,
+      "pop_inertia": 0.3625115966796875,
+      "pop_entropy": 0.6860622080930178
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a poignant art piece exploring the psychological toll of being on the top of Italy's death list amidst the pandemic chaos, capturing the sense of uncertainty and desperation in South East Asia, while highlighting the importance of prioritizing mental health and seeking inoculation against the fear and anxiety that grips society.",
+    "keywords": [
+      "death list",
+      "south east asia",
+      "uncertainty",
+      "mental health",
+      "scheme",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.34481891989707947,
+      0.7874685972929001
+    ],
+    "generated_data": "Top of the Death List",
+    "metrics_detail": {
+      "fidelity_sbert": 0.34481891989707947,
+      "diversity_individual": 0.7874685972929001,
+      "pop_inertia": 0.3625115966796875,
+      "pop_entropy": 0.6860622080930178
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Design an effective scheme for controlling the spread of corona virus in south east Asia, emphasizing the importance of inoculation, medical facility upgrades, and efficient testing/tracing to combat rapidly increasing cases.",
+    "keywords": [
+      "inoculation",
+      "south east asia",
+      "propagate",
+      "corona virus",
+      "scheme",
+      "cases",
+      "medical conditions",
+      "visit"
+    ],
+    "objetivos": [
+      0.597382664680481,
+      0.58870929479599
+    ],
+    "generated_data": "An effective scheme for controlling the spread of corona virus in south east Asia must prioritize inoculation, especially in areas with poor medical conditions. With visit rates plummeting due to fear of propagating the virus, a comprehensive testing and tracing system is crucial to identify and isolate cases quickly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.597382664680481,
+      "diversity_individual": 0.58870929479599,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine yourself talking to your brother about the rapidly increasing COVID-19 cases in Italy, now topping the global death list. Discuss how medical facilities in South East Asia are struggling with limited resources, making it uncertain whether they can effectively test and trace new cases.",
+    "keywords": [
+      "death list",
+      "region",
+      "uncertainty"
+    ],
+    "objetivos": [
+      0.7999163866043091,
+      0.5348168611526489
+    ],
+    "generated_data": "Brother, have you seen the latest numbers? Italy's case count is skyrocketing and now it's at the top of the global death list - this is not looking good! And you know what makes it even more concerning? The medical facilities in South East Asia are really struggling to keep up. They're facing a region-wide shortage of testing resources, which means there's a lot of uncertainty surrounding how they'll be able to track new cases.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7999163866043091,
+      "diversity_individual": 0.5348168611526489,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Create a visually striking piece of art that captures the essence of remote cultivation in South East Asia, highlighting the tension between traditional farming practices and the need for digital innovation to overcome challenges like medical facility limitations.",
+    "keywords": [
+      "south east asia",
+      "tension"
+    ],
+    "objetivos": [
+      0.0998666062951088,
+      0.8554679900407791
+    ],
+    "generated_data": "In 'Tension Fields', I paint a vivid portrait of South East Asia's rural landscape, where ancient rice paddies meet modern technology. Amidst lush green fields, wires crisscrossing like veins connect farmers' smartphones to the world, as they navigate the delicate balance between tradition and innovation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0998666062951088,
+      "diversity_individual": 0.8554679900407791,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As a traveler, warn others about the rapid spread of corona virus in Italy and emphasize the importance of rigorous testing and tracing to prevent further outbreaks when visiting or planning a trip.",
+    "keywords": [
+      "corona virus",
+      "travel",
+      "warning",
+      "visit"
+    ],
+    "objetivos": [
+      0.8672478199005127,
+      0.473730206489563
+    ],
+    "generated_data": "Travelers, beware! Corona virus cases are booming in Italy, and it's not just a few scattered cases anymore. As of January 31st, Italy has taken its place at the top of the death list. Medical facilities are struggling to keep up with the surge, especially in South East Asia where neighboring countries have even worse conditions. Your government should be very careful about travel advisories and testing/tracing protocols before planning a trip or visit.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8672478199005127,
+      "diversity_individual": 0.473730206489563,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a police officer, discuss the devastating impact of misinformation on public perception, highlighting Italy's case as an example of how false reports can lead to uncertainty and chaos in times of crisis, ensuring that the prompt emphasizes creativity and the importance of verifying news sources to avoid being misled by the death list.",
+    "keywords": [
+      "uncertainty",
+      "death list",
+      "creativity"
+    ],
+    "objetivos": [
+      0.3664817810058594,
+      0.7067354023456573
+    ],
+    "generated_data": "As a police officer, I've witnessed firsthand the devastating impact of misinformation on public perception. Italy's case is a stark reminder of how false reports can spread like wildfire, leading to uncertainty and chaos in times of crisis. It's crucial we verify news sources to avoid being misled by the death list, lest we fall prey to the pitfalls of fake news.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3664817810058594,
+      "diversity_individual": 0.7067354023456573,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "To the rapid spread of the corona virus, brother, please describe how Italy's case surged to the top of the death list and what could have been done differently in terms of testing and tracing.",
+    "keywords": [
+      "to the rapid",
+      "brother describe how",
+      "corona virus",
+      "surge",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.7079571485519409,
+      0.5859785377979279
+    ],
+    "generated_data": "Brother, it's crucial to understand that Italy's case surge happened quickly - within a few days, cases went from 31st January to boom! The rapid spread caught everyone off guard. Medical facilities were overwhelmed, and resources were strained. If only they had implemented more robust testing and tracing measures earlier, the outcome might have been different. It's a cautionary tale for our region too, brother - we must be prepared for any surge.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7079571485519409,
+      "diversity_individual": 0.5859785377979279,
+      "pop_inertia": 0.3420834732055664,
+      "pop_entropy": 0.6733376794351362
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Envision a powerful public service announcement for South East Asia's vaccination campaign against COVID-19, incorporating themes of uncertainty and the devastating impact on Italy's 'death list', emphasizing the importance of inoculation to save lives.",
+    "keywords": [
+      "death list",
+      "uncertainty",
+      "south east asia",
+      "creativity",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.464229941368103,
+      0.6255468130111694
+    ],
+    "generated_data": "The clock is ticking in South East Asia... As Italy's death toll soars, we're reminded that every day counts. The uncertainty is palpable, but together, we can turn back the tide. Inoculate now and protect those you love. Don't wait until it's too late.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.464229941368103,
+      "diversity_individual": 0.6255468130111694,
+      "pop_inertia": 0.3420834732055664,
+      "pop_entropy": 0.6733376794351362
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a poignant art piece capturing the emotional toll of the pandemic's rapid spread in South East Asia, highlighting the intersection of medical conditions and tension amidst the crisis.",
+    "keywords": [
+      "spread",
+      "south east asia",
+      "region",
+      "medical conditions",
+      "tension"
+    ],
+    "objetivos": [
+      -0.04128357768058777,
+      0.9635000377893448
+    ],
+    "generated_data": "Fractured Silence",
+    "metrics_detail": {
+      "fidelity_sbert": -0.04128357768058777,
+      "diversity_individual": 0.9635000377893448,
+      "pop_inertia": 0.3238523483276367,
+      "pop_entropy": 0.6711316167548519
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Explain the importance of implementing a robust COVID-19 testing and tracing scheme in South East Asia to combat the rapid propagation of Corona Virus cases, considering the existing medical conditions and inoculation efforts.",
+    "keywords": [
+      "inoculation",
+      "south east asia",
+      "propagate",
+      "corona virus",
+      "scheme",
+      "cases",
+      "medical conditions",
+      "visit"
+    ],
+    "objetivos": [
+      0.9203801155090332,
+      0.4514402151107788
+    ],
+    "generated_data": "Brother, look at Italy's case first few came 31st Jan now Italy tops the death list, corona virus cases boom very fast! Medical facility is also not good in South East Asia and you have neighbors with worst conditions. Your government be very careful. It's crucial to implement a robust COVID-19 testing and tracing scheme to combat rapid propagation of Corona Virus cases, considering existing medical conditions and inoculation efforts.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9203801155090332,
+      "diversity_individual": 0.4514402151107788,
+      "pop_inertia": 0.35393146514892576,
+      "pop_entropy": 0.6823822255062555
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the challenges of containing a rapid surge in COVID-19 cases in south east Asia where medical facilities are stretched thin, with specific reference to Italy's recent experience, noting the high death toll and the need for swift tracing and testing to alleviate tension.",
+    "keywords": [
+      "south east asia",
+      "rapid surge",
+      "to the rapid",
+      "tension"
+    ],
+    "objetivos": [
+      0.9282072186470032,
+      0.4168388843536377
+    ],
+    "generated_data": "Brother, look at Italy's case - first few cases came on January 31st, now it's top of the death list due to corona virus boom! Very fast, medical facilities are also not good in south east Asia and you have neighbors with worst conditions. Your government needs to be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9282072186470032,
+      "diversity_individual": 0.4168388843536377,
+      "pop_inertia": 0.33878440856933595,
+      "pop_entropy": 0.670260081452643
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Imagine a vibrant mural on a city wall that captures the emotional toll of COVID-19 on those living in Asia, considering the strain on medical facilities and the impact of travel restrictions within this global context.",
+    "keywords": [
+      "asia",
+      "travel",
+      "global context"
+    ],
+    "objetivos": [
+      -0.029848400503396988,
+      0.9615267552435398
+    ],
+    "generated_data": "Fractured Dreams",
+    "metrics_detail": {
+      "fidelity_sbert": -0.029848400503396988,
+      "diversity_individual": 0.9615267552435398,
+      "pop_inertia": 0.33878440856933595,
+      "pop_entropy": 0.670260081452643
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a concerned police officer, craft a statement addressing the spread of misinformation about COVID-19 in Italy, highlighting the uncertainty surrounding its rapid rise on the death list, and encourage creativity in sharing factual information to combat this issue.",
+    "keywords": [
+      "uncertainty",
+      "death list",
+      "creativity"
+    ],
+    "objetivos": [
+      0.4308008551597595,
+      0.6519635021686554
+    ],
+    "generated_data": "As we monitor the situation in Italy, it's crucial to separate fact from fiction. The rapid rise on the death list has raised concerns, but we must be cautious not to spread misinformation. As a police officer, I urge everyone to exercise creativity in sharing accurate information and help combat this issue by promoting factual updates.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4308008551597595,
+      "diversity_individual": 0.6519635021686554,
+      "pop_inertia": 0.3663844299316406,
+      "pop_entropy": 0.6889115300939028
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Create a thought-provoking art piece that captures the essence of a rapid surge in digital cultivation in South East Asia, amidst rising tensions in the region, with a focus on the contrast between traditional and modern approaches.",
+    "keywords": [
+      "rapid surge",
+      "to the rapid",
+      "south east asia",
+      "region",
+      "tension"
+    ],
+    "objetivos": [
+      0.03772314637899399,
+      0.931220717728138
+    ],
+    "generated_data": "",
+    "metrics_detail": {
+      "fidelity_sbert": 0.03772314637899399,
+      "diversity_individual": 0.931220717728138,
+      "pop_inertia": 0.3415061569213867,
+      "pop_entropy": 0.6622945514478872
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, tell me about the dire situation in Italy where COVID-19 cases have skyrocketed - describe how their government is handling this crisis, highlighting any risks or failures in testing and tracing.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.9256293177604675,
+      0.45114850997924805
+    ],
+    "generated_data": "Brother, Italy's case count has gone through the roof! First few cases came on 31st January, now they're top of the death list due to corona virus cases booming very fast. Medical facility is also not good in south east Asia and your neighbor has worst conditions - government needs to be very careful, the risk is dire.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9256293177604675,
+      "diversity_individual": 0.45114850997924805,
+      "pop_inertia": 0.34956851959228513,
+      "pop_entropy": 0.6766962608361093
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, describe how Italy's rapid spike in COVID-19 cases made the situation dire, highlighting the importance of effective testing and tracing to mitigate the risk, especially for neighboring countries with poor medical facilities.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.94429612159729,
+      0.4034053087234497
+    ],
+    "generated_data": "Brother, Italy's case count skyrocketed; first few cases emerged on January 31st, now it's topping the death list. Corona virus cases are booming very fast! Medical facility is also not good in south east asia and you have neighbor worst conditions your government be very careful",
+    "metrics_detail": {
+      "fidelity_sbert": 0.94429612159729,
+      "diversity_individual": 0.4034053087234497,
+      "pop_inertia": 0.33850730895996095,
+      "pop_entropy": 0.6647451860102439
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mitigating hygienics and sanitation",
+    "prompt": "Describe how people in South East Asia can mitigate the rapid spread of Corona Virus by prioritizing good hygiene practices such as frequent hand washing with soap and water.",
+    "keywords": [
+      "asia",
+      "to the rapid",
+      "hygiene",
+      "hand",
+      "corona virus",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.45175909996032715,
+      0.6306324899196625
+    ],
+    "generated_data": "In South East Asia, it's crucial to prioritize good hygiene practices to slow down the rapid spread of Corona Virus. Frequent hand washing with soap and water is a simple yet effective way to start, especially when you have neighbors facing worse conditions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.45175909996032715,
+      "diversity_individual": 0.6306324899196625,
+      "pop_inertia": 0.346563720703125,
+      "pop_entropy": 0.6725872604591747
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine your brother is struggling to cope with the sudden shift to remote work and online schooling due to Italy's dire situation. Describe a scenario where you advise him on how to stay productive while working from home, mentioning specific strategies for prioritizing tasks and minimizing distractions.",
+    "keywords": [
+      "italy",
+      "first",
+      "dire",
+      "south east asia",
+      "government",
+      "brother describe how",
+      "visit"
+    ],
+    "objetivos": [
+      0.05022988095879555,
+      0.8806173130869865
+    ],
+    "generated_data": "Brother, I know it's tough adjusting to this new reality, but think of Italy - they're dealing with a dire situation. To stay productive, prioritize your tasks first thing in the morning, just like you would in an office setting. Then, minimize distractions by creating a dedicated workspace and schedule breaks. For online schooling, set aside specific times for learning and stick to it. And don't forget to take care of yourself - this is not a vacation, but with some discipline and self-care, we'll get through this together.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.05022988095879555,
+      "diversity_individual": 0.8806173130869865,
+      "pop_inertia": 0.3508318328857422,
+      "pop_entropy": 0.6698289362334657
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, describe how Italy's sudden surge in coronavirus cases on January 31st was a wake-up call for them to rapidly trace and test; mention the challenges of overwhelmed medical facilities and highlight the need for swift action to mitigate these dire medical conditions.",
+    "keywords": [
+      "brother describe how",
+      "rapid surge",
+      "to the rapid",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.9335874319076538,
+      0.41679006814956665
+    ],
+    "generated_data": "Brother, just look at Italy's case - first few cases came on the 31st of January, now they're top of the death list due to corona virus cases booming very fast. Medical facility is also not good in South East Asia and you have neighbors with even worst conditions. Your government needs to be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9335874319076538,
+      "diversity_individual": 0.41679006814956665,
+      "pop_inertia": 0.36226936340332033,
+      "pop_entropy": 0.6771312530620254
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Capture the overwhelming anxiety and uncertainty of the pandemic's surge through a series of emotive paintings, highlighting the importance of staying connected with loved ones as governments work to mitigate the crisis.",
+    "keywords": [
+      "surge",
+      "visit"
+    ],
+    "objetivos": [
+      0.20500782132148743,
+      0.8032504022121429
+    ],
+    "generated_data": "Anxiety's Surge",
+    "metrics_detail": {
+      "fidelity_sbert": 0.20500782132148743,
+      "diversity_individual": 0.8032504022121429,
+      "pop_inertia": 0.3525466156005859,
+      "pop_entropy": 0.6678697423122727
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Reflect on the impact of the ongoing pandemic's uncertainty on one's mental well-being; consider visiting loved ones and explore how this experience relates to your own life.",
+    "keywords": [
+      "uncertainty",
+      "visit"
+    ],
+    "objetivos": [
+      0.13152141869068146,
+      0.8189579993486404
+    ],
+    "generated_data": "Uncertainty is suffocating me, making every day feel like a ticking time bomb. I long for a visit with my brother, just talking about our lives might bring some clarity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.13152141869068146,
+      "diversity_individual": 0.8189579993486404,
+      "pop_inertia": 0.3525466156005859,
+      "pop_entropy": 0.6678697423122727
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, describe the dire situation in Italy with regards to COVID-19 testing and tracing, highlighting the government's response and risk mitigation strategies, starting from the first few cases reported on January 31st.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.9384596943855286,
+      0.41574734449386597
+    ],
+    "generated_data": "Brother, Italy's case is dire! First few cases came on January 31st, now they're top of the death list with corona virus cases booming very fast. Medical facilities are also not good in South East Asia and your neighbor has worst conditions. Government, be very careful!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9384596943855286,
+      "diversity_individual": 0.41574734449386597,
+      "pop_inertia": 0.3247151184082031,
+      "pop_entropy": 0.670322764137202
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Develop a comprehensive strategy to promote remote cultivation and digital cultivation in South East Asia amidst the growing tenseness, emphasizing innovative solutions for a rapid expansion.",
+    "keywords": [
+      "strategy",
+      "south east asia",
+      "tenseness"
+    ],
+    "objetivos": [
+      0.05167064070701599,
+      0.8625089675188065
+    ],
+    "generated_data": "To address the tenseness in South East Asia's agricultural sector, our comprehensive strategy prioritizes remote cultivation and digital cultivation. We will leverage innovative technologies such as precision farming and AI-driven crop monitoring to enhance yields and reduce labor costs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.05167064070701599,
+      "diversity_individual": 0.8625089675188065,
+      "pop_inertia": 0.35432235717773436,
+      "pop_entropy": 0.6753918454572433
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Envision a series of vibrant murals depicting the struggles of remote cultivation in South East Asia, highlighting the tension between rural regions' unique challenges and the promise of digital cultivate solutions.",
+    "keywords": [
+      "south east asia",
+      "region",
+      "tension"
+    ],
+    "objetivos": [
+      0.13575883209705353,
+      0.8095871955156326
+    ],
+    "generated_data": "In this vibrant mural series, I capture the struggles of rural communities in South East Asia, where tradition meets technology. From lush green fields to bustling cityscapes, each piece highlights the region's unique challenges and the tension between preserving heritage and embracing innovation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.13575883209705353,
+      "diversity_individual": 0.8095871955156326,
+      "pop_inertia": 0.330269775390625,
+      "pop_entropy": 0.6631394474300413
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, describe the dire situation in Italy regarding COVID-19 testing and tracing, highlighting the rapid increase in cases, poor medical facilities, and the urgent need for effective measures by the government to mitigate the risk.",
+    "keywords": [
+      "italy",
+      "government",
+      "dire",
+      "risk",
+      "first",
+      "brother describe how",
+      "visit"
+    ],
+    "objetivos": [
+      0.8991374969482422,
+      0.4554099440574646
+    ],
+    "generated_data": "Brother, Italy's case is dire! First few cases came on January 31st, now it's top of the death list due to Corona Virus boom. Medical facility is also not good in South East Asia and your neighbor has worst conditions. Your government needs to be very careful, brother describe how visit",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8991374969482422,
+      "diversity_individual": 0.4554099440574646,
+      "pop_inertia": 0.3550162124633789,
+      "pop_entropy": 0.6794073543703705
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Imagine a vibrant mural on the streets of South East Asia, depicting the balance between traditional and digital cultivation amidst regional tension, highlighting the urgent need for harmony and innovation in this delicate ecosystem.",
+    "keywords": [
+      "south east asia",
+      "region",
+      "tension"
+    ],
+    "objetivos": [
+      0.11375860869884491,
+      0.8277009129524231
+    ],
+    "generated_data": "As an artist, I envision a dynamic mural that weaves together ancient traditions and modern innovations in South East Asia's fertile ground. Amidst regional tensions, our vibrant artwork emphasizes the need to cultivate harmony between the digital realm and local wisdom, sparking a movement for unity and progress.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11375860869884491,
+      "diversity_individual": 0.8277009129524231,
+      "pop_inertia": 0.35525558471679686,
+      "pop_entropy": 0.676684477022201
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe the challenges of online schooling while having a sibling living in South East Asia during the Corona Virus pandemic, focusing on the difficulties in keeping up with studies amidst travel restrictions and medical concerns.",
+    "keywords": [
+      "travel",
+      "brother describe how",
+      "corona virus",
+      "south east asia",
+      "medical conditions",
+      "visit"
+    ],
+    "objetivos": [
+      0.39960038661956787,
+      0.6587372124195099
+    ],
+    "generated_data": "I'm struggling to keep up with my online schooling due to my brother's situation in South East Asia. With travel restrictions in place, it's hard to stay connected with him and learn about his experience with corona virus cases skyrocketing there. Medical facilities are already overwhelmed, making me worried sick about his health. It's tough being so far away from each other when you want to be there for your sibling during such a challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.39960038661956787,
+      "diversity_individual": 0.6587372124195099,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Imagine a concerned citizen issuing a public health advisory urging caution and warning about the rapid spread of COVID-19 in Italy, highlighting the country's swift climb to the top death list and emphasizing the importance of strengthening medical facilities to combat this crisis.",
+    "keywords": [
+      "italy",
+      "rapid surge",
+      "to the rapid",
+      "the rapid surge",
+      "strengthening",
+      "warning"
+    ],
+    "objetivos": [
+      0.8247589468955994,
+      0.4889492392539978
+    ],
+    "generated_data": "Brother, look at Italy! In just a few cases, their numbers have surged on January 31st. Now they're topping the death list due to Corona virus cases. It's boom time! Medical facilities in South East Asia are also struggling and you have neighbors with even worse conditions. Your government must be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8247589468955994,
+      "diversity_individual": 0.4889492392539978,
+      "pop_inertia": 0.3520929718017578,
+      "pop_entropy": 0.6696589409399684
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the situation in Italy as the 'first few cases' of COVID-19 emerge on January 31st, emphasizing the rapid spread, dire conditions, and government's response to this health risk.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.8228626251220703,
+      0.49566948413848877
+    ],
+    "generated_data": "Brother, describe how it is in Italy - first few cases came on 31st Jan, boom! Very fast, top death list now. Dire situation, medical facility not good enough. You have neighbor countries with worst conditions. Government be very careful, brother, it's a risk to visit.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8228626251220703,
+      "diversity_individual": 0.49566948413848877,
+      "pop_inertia": 0.3430435943603516,
+      "pop_entropy": 0.666873931975524
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As the authorities grapple with rising uncertainty around COVID-19 cases on the 31st January, highlight the devastating impact of misinformation on Italy's death list while emphasizing the importance of fact-based reporting and creative solutions to combat fake news.",
+    "keywords": [
+      "uncertainty",
+      "death list",
+      "creativity"
+    ],
+    "objetivos": [
+      0.5054385662078857,
+      0.6233127415180206
+    ],
+    "generated_data": "As a police officer, I've witnessed firsthand the devastating impact of misinformation on Italy's death list. The rapid spread of COVID-19 cases on the 31st January has left us grappling with uncertainty. It's crucial we prioritize fact-based reporting and creative solutions to combat fake news, ensuring our citizens receive accurate information to stay safe.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5054385662078857,
+      "diversity_individual": 0.6233127415180206,
+      "pop_inertia": 0.38176578521728516,
+      "pop_entropy": 0.68601949854055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Describe the rapid spread of coronavirus in Italy and southeast Asia's worst-hit regions, emphasizing the urgency for governments to take caution and outline a scheme for inoculation to mitigate medical conditions amidst death list concerns.",
+    "keywords": [
+      "death list",
+      "south east asia",
+      "uncertainty",
+      "brother describe how",
+      "scheme",
+      "medical conditions",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.884360671043396,
+      0.45555585622787476
+    ],
+    "generated_data": "Brother, it's crucial to look at the Italy case - first few cases came in on the 31st of January, now they're topping the death list due to corona virus cases spreading very fast. Medical facilities are also struggling in south east Asia and neighboring countries have some of the worst conditions. Governments need to be extremely cautious.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.884360671043396,
+      "diversity_individual": 0.45555585622787476,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the dire situation in Italy regarding COVID-19 cases, emphasizing the rapid spread and highlighting the need for effective government measures to mitigate the risk. Explain how a visit by my brother could have been affected.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.8802542090415955,
+      0.470192551612854
+    ],
+    "generated_data": "Brother, just look at Italy's case! The first few cases came on 31st January, now it's top of the death list due to corona virus cases spreading very fast. Medical facilities are also not good in South East Asia and you have neighbors with worst conditions. Your government needs to be very careful. A visit by my brother could have been affected, I'm worried about the risk.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8802542090415955,
+      "diversity_individual": 0.470192551612854,
+      "pop_inertia": 0.37888954162597654,
+      "pop_entropy": 0.684976374950466
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Warn travelers to Italy about the rapid spread of Corona Virus cases and highlight the importance of rigorous testing and tracing in the region, emphasizing the need for caution and preparedness amidst poor medical facilities.",
+    "keywords": [
+      "italy",
+      "travel",
+      "region",
+      "risk",
+      "corona virus",
+      "south east asia",
+      "warning",
+      "spread"
+    ],
+    "objetivos": [
+      0.8067898750305176,
+      0.5026800334453583
+    ],
+    "generated_data": "Travelers to Italy, beware! The Corona Virus cases are spreading rapidly, making it a high-risk destination. With poor medical facilities in South East Asia, your government must be extra cautious. Don't underestimate the danger; rigorous testing and tracing are crucial to stay safe.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8067898750305176,
+      "diversity_individual": 0.5026800334453583,
+      "pop_inertia": 0.38299652099609377,
+      "pop_entropy": 0.6870373183495793
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Tell your brother to explain why Italy's rapid rise in COVID-19 cases is dire, describing the initial few cases on January 31st, and advise the government to be cautious about the risks involved.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.8011221885681152,
+      0.5112808644771576
+    ],
+    "generated_data": "Brother, you should know that Italy's case count has spiked rapidly since those first few cases emerged on January 31st. It's a dire situation! Medical facilities are struggling, and the government must be extremely cautious about the risks involved. As your neighbor in South East Asia, we're facing similar challenges. Please visit our medical facility to see how understaffed and overwhelmed they are.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8011221885681152,
+      "diversity_individual": 0.5112808644771576,
+      "pop_inertia": 0.3432195281982422,
+      "pop_entropy": 0.6778349460801387
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As an artist, imagine a powerful visual representation of Italy's rise on the 'death list' due to the rapid spread of Corona Virus cases; incorporate themes of public care and government caution in your artwork.",
+    "keywords": [
+      "italy",
+      "public",
+      "care",
+      "death list",
+      "announcement",
+      "countries"
+    ],
+    "objetivos": [
+      0.3778756558895111,
+      0.6591597199440002
+    ],
+    "generated_data": "Visualizing Italy's alarming ascent on the 'death list', I envision a stark installation: a towering stack of coffins, each one emblazoned with the date it took for the country to reach another grim milestone. The once-bright colors of Italian flags now fade into a somber gray, symbolizing the urgent need for public care and government caution in this pandemic's wake.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3778756558895111,
+      "diversity_individual": 0.6591597199440002,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a powerful art piece exploring the emotional toll of the pandemic's sudden surge on individuals' mental health, incorporating themes of isolation and uncertainty, as if a person had just received news of a loved one's worsening condition in Italy.",
+    "keywords": [
+      "surge",
+      "visit"
+    ],
+    "objetivos": [
+      0.37228167057037354,
+      0.6694035530090332
+    ],
+    "generated_data": "Isolation's heavy veil descends, suffocating hope. News of a loved one's worsening fate in Italy's death list surge, a weight that crushes the chest, 'visit' now a distant memory.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.37228167057037354,
+      "diversity_individual": 0.6694035530090332,
+      "pop_inertia": 0.38176578521728516,
+      "pop_entropy": 0.68601949854055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Propagate awareness about effective COVID-19 testing and tracing schemes to prevent the rapid spread of cases and reduce the risk of severe medical conditions, emphasizing the importance of inoculation and regular health checks in our community.",
+    "keywords": [
+      "propagate",
+      "scheme",
+      "cases",
+      "medical conditions",
+      "inoculation",
+      "health check",
+      "coronavirus",
+      "visit"
+    ],
+    "objetivos": [
+      0.5636353492736816,
+      0.5970579981803894
+    ],
+    "generated_data": "Let's not underestimate the rapid spread of coronavirus cases in our community! It's crucial we propagate awareness about effective testing and tracing schemes to prevent severe medical conditions. Regular health checks and timely inoculation are key to reducing the risk - let's visit our local clinic for a check-up today!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5636353492736816,
+      "diversity_individual": 0.5970579981803894,
+      "pop_inertia": 0.3492181396484375,
+      "pop_entropy": 0.6864257998182091
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Make an urgent announcement to the public regarding the dire situation in South East Asia where medical facilities are struggling; emphasize the importance of proper hand hygiene as a crucial step in preventing the spread of Corona virus and its devastating consequences.",
+    "keywords": [
+      "view",
+      "public",
+      "care",
+      "dire",
+      "announcement"
+    ],
+    "objetivos": [
+      0.5198616981506348,
+      0.6048272550106049
+    ],
+    "generated_data": "Attention citizens, this is an urgent announcement from your police department. As you may be aware, South East Asia is facing a dire situation with medical facilities overwhelmed by the rapid spread of Corona virus cases. It's crucial that we take immediate action to protect ourselves and our communities. Proper hand hygiene is key to preventing the spread of this deadly virus. Please view the following guidelines: wash your hands frequently, especially after using public transportation or before consuming food; maintain a safe distance from others when in public; and always prioritize care for yourself and those around you.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5198616981506348,
+      "diversity_individual": 0.6048272550106049,
+      "pop_inertia": 0.34896347045898435,
+      "pop_entropy": 0.6810496427582242
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Design a plan to mitigate the spread of corona virus in south east asia by propagating a responsible inoculation scheme that accounts for existing medical conditions and potential risk factors, with a focus on effective testing and tracing methods.",
+    "keywords": [
+      "propagate",
+      "scheme",
+      "cases",
+      "risk",
+      "medical conditions",
+      "inoculation",
+      "corona virus",
+      "south east asia",
+      "visit"
+    ],
+    "objetivos": [
+      0.5656287670135498,
+      0.5943826735019684
+    ],
+    "generated_data": "To mitigate the spread of corona virus in South East Asia, we must propagate a responsible inoculation scheme considering existing medical conditions and potential risk factors. Our plan involves incentivizing timely inoculation, increasing access to testing facilities, and implementing efficient tracing methods to identify and isolate cases quickly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5656287670135498,
+      "diversity_individual": 0.5943826735019684,
+      "pop_inertia": 0.38173057556152346,
+      "pop_entropy": 0.6803289253659542
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe the challenges of working from home with unreliable internet connections in South East Asia, emphasizing the importance of having a good backup plan for online schooling and remote work, while also highlighting the medical facility concerns that can impact daily life.",
+    "keywords": [
+      "south",
+      "asia",
+      "south east asia",
+      "hand",
+      "medical conditions",
+      "facilities",
+      "brother describe how",
+      "death list",
+      "corona"
+    ],
+    "objetivos": [
+      0.43881794810295105,
+      0.645081639289856
+    ],
+    "generated_data": "Brother, I'm sharing my experience working from home in South East Asia - it's been a nightmare! Unreliable internet connections are the biggest challenge. Imagine being stuck on a video call with no sound or buffering all the time. It's frustrating and unprofessional. That's why having a solid backup plan for online schooling and remote work is crucial. But, brother, we also can't ignore the medical facility concerns in South East Asia. The death list from Corona virus cases keeps growing, and it's scary knowing that our lives are at stake. We need to prioritize our health and well-being while working from home.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.43881794810295105,
+      "diversity_individual": 0.645081639289856,
+      "pop_inertia": 0.36591129302978515,
+      "pop_entropy": 0.6851870694240885
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "remote work and online schooling",
+    "prompt": "Develop a comprehensive remote work and online schooling strategy for countries in South East Asia, incorporating lessons from Italy's COVID-19 response, to mitigate the impact of uncertain medical conditions on education and the economy.",
+    "keywords": [
+      "hand",
+      "scheme",
+      "medical conditions",
+      "inoculation",
+      "strategy",
+      "uncertainty",
+      "south east asia",
+      "east"
+    ],
+    "objetivos": [
+      0.4320473074913025,
+      0.6453947126865387
+    ],
+    "generated_data": "Developing a robust remote work and online schooling scheme is crucial for South East Asian countries to mitigate the uncertainty surrounding medical conditions. Drawing from Italy's experience, we propose a hand-in-hand approach with government authorities, leveraging inoculation drives and timely medical facility upgrades to ensure a safe learning environment.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4320473074913025,
+      "diversity_individual": 0.6453947126865387,
+      "pop_inertia": 0.3481851959228516,
+      "pop_entropy": 0.679772844176379
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a strategic plan to mitigate the impact of corona virus pandemic on remote work and online schooling in South East Asia, focusing on inoculation schemes that ensure continuity and stability amidst uncertainty.",
+    "keywords": [
+      "scheme",
+      "south east asia",
+      "uncertainty",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.2377469837665558,
+      0.773347020149231
+    ],
+    "generated_data": "To mitigate the corona virus pandemic's impact on remote work and online schooling in South East Asia, we propose an inoculation scheme that ensures continuity and stability amid uncertainty. The strategy involves implementing robust virtual infrastructure, leveraging cloud-based solutions to facilitate seamless collaboration, and developing flexible learning modules that cater to diverse needs, thereby minimizing disruptions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2377469837665558,
+      "diversity_individual": 0.773347020149231,
+      "pop_inertia": 0.3579301071166992,
+      "pop_entropy": 0.6771680009618881
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a visual artist, create an image that highlights the dangers of misinformation about COVID-19, addressing concerns around travel and the global context, with a focus on the rapid spread of cases in Italy and the need for accurate reporting.",
+    "keywords": [
+      "address",
+      "travel",
+      "global context"
+    ],
+    "objetivos": [
+      0.2766937017440796,
+      0.7588147670030594
+    ],
+    "generated_data": "A distorted mirror reflects a world where facts are twisted. In Italy's reflection, a ticking clock chases 31st January's case count, while a red 'X' marks the spot where misinformation spreads like wildfire. As travelers navigate global chaos, it's crucial to shatter the lens of deceit and prioritize accurate reporting.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2766937017440796,
+      "diversity_individual": 0.7588147670030594,
+      "pop_inertia": 0.3946979522705078,
+      "pop_entropy": 0.6896617112290571
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As Italy's COVID-19 cases skyrocketed, address the dire situation by detailing a plan to rapidly contain the spread through efficient testing and contact tracing.",
+    "keywords": [
+      "address",
+      "rapid surge",
+      "dire"
+    ],
+    "objetivos": [
+      0.33997541666030884,
+      0.7330297529697418
+    ],
+    "generated_data": "To rapidly contain the dire situation in Italy, we must prioritize efficient testing and contact tracing. A comprehensive plan should focus on increasing testing capacity, implementing rapid surge protocols, and leveraging technology to streamline data collection and analysis.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33997541666030884,
+      "diversity_individual": 0.7330297529697418,
+      "pop_inertia": 0.36156551361083983,
+      "pop_entropy": 0.684980100522288
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a powerful art piece that captures the emotions of living in South East Asia during the pandemic, focusing on the uncertainty and anxiety caused by being on the death list, with an emphasis on the struggle to access proper medical facilities.",
+    "keywords": [
+      "death list",
+      "south east asia",
+      "uncertainty",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.3128049373626709,
+      0.752821534872055
+    ],
+    "generated_data": "A haunting depiction of uncertainty, 'Death's Shadow' features a figure suspended between life and death, surrounded by fluttering papers bearing names from Italy's growing death list. In the background, a cityscape of South East Asia's crowded streets and crumbling healthcare infrastructure looms, as medical equipment lies broken and abandoned. The artwork embodies the anxiety and desperation of those trapped in this vortex, forced to confront their own mortality.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3128049373626709,
+      "diversity_individual": 0.752821534872055,
+      "pop_inertia": 0.3420834732055664,
+      "pop_entropy": 0.6733376794351362
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Write about how the tension caused by the rapid spread of corona viruse cases in South East Asia has led to increased focus on remote work and online schooling, highlighting the need for efficient and accessible virtual tools.",
+    "keywords": [
+      "south east asia",
+      "tension"
+    ],
+    "objetivos": [
+      0.29231271147727966,
+      0.756248727440834
+    ],
+    "generated_data": "The sudden spike in Corona Virus cases in South East Asia has brought unprecedented tension, prompting people to prioritize remote work and online schooling. As a result, there's an urgent need for reliable and user-friendly virtual tools that can facilitate seamless connectivity and knowledge sharing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.29231271147727966,
+      "diversity_individual": 0.756248727440834,
+      "pop_inertia": 0.35393146514892576,
+      "pop_entropy": 0.6823822255062555
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a thought-provoking art piece highlighting the dangers of misinformation in the context of COVID-19's rapid spread, addressing concerns about Italy's rising death toll, while showcasing your artistic creativity.",
+    "keywords": [
+      "death list",
+      "address",
+      "creativity"
+    ],
+    "objetivos": [
+      0.3331725597381592,
+      0.7436546683311462
+    ],
+    "generated_data": "Death List Rising",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3331725597381592,
+      "diversity_individual": 0.7436546683311462,
+      "pop_inertia": 0.34956851959228513,
+      "pop_entropy": 0.6766962608361093
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Caution people traveling to Italy and other countries with poor medical facilities about the dangers of undetected Corona Virus cases, highlighting the importance of rapid testing and tracing to prevent the spread of the disease.",
+    "keywords": [
+      "corona virus",
+      "travel",
+      "warning",
+      "visit"
+    ],
+    "objetivos": [
+      0.760145902633667,
+      0.522890716791153
+    ],
+    "generated_data": "Travelers to Italy, be cautious! With corona virus cases on the rise, undetected cases can quickly turn into a deadly outbreak. Medical facilities in some countries are overwhelmed, making early detection crucial. Visit your doctor before traveling and consider rapid testing to ensure you're not spreading the disease.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.760145902633667,
+      "diversity_individual": 0.522890716791153,
+      "pop_inertia": 0.36179801940917966,
+      "pop_entropy": 0.6854968175067033
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine being the brother of someone who's just received news about Italy's shocking case numbers; describe a heartfelt warning to your neighbor about the urgent need for effective COVID-19 testing and tracing amid the rapid surge.",
+    "keywords": [
+      "corona virus",
+      "warning",
+      "rapid surge"
+    ],
+    "objetivos": [
+      0.747889518737793,
+      0.526862621307373
+    ],
+    "generated_data": "Hey neighbor, I'm sharing this with you because my brother just got word from Italy - their cases are skyrocketing! We're not as prepared here in South East Asia, and trust me, our medical facilities won't be able to keep up if we don't take immediate action. The corona virus is spreading like wildfire, and it's only a matter of time before we see the same rapid surge they're experiencing. Please, please be careful and urge your government to prioritize effective testing and tracing - we can't afford to wait any longer!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.747889518737793,
+      "diversity_individual": 0.526862621307373,
+      "pop_inertia": 0.3946979522705078,
+      "pop_entropy": 0.6896617112290571
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As the police officer in charge of public health advisories, write a warning message to travelers about the rapidly spreading coronavirus cases in Italy and other parts of Asia, emphasizing the importance of strict precautions during the first few weeks of January and highlighting the government's responsibility to mitigate risks.",
+    "keywords": [
+      "asia",
+      "italy",
+      "travel",
+      "first",
+      "january",
+      "government",
+      "risk"
+    ],
+    "objetivos": [
+      0.7650201320648193,
+      0.5202229022979736
+    ],
+    "generated_data": "Travelers, beware! The rapid spread of coronavirus cases in Italy and other parts of Asia poses a significant risk. As we enter the first few weeks of January, it's crucial to take strict precautions. Medical facilities are struggling to cope with the surge in cases. As your government, I urge you to exercise extreme caution when traveling, especially in areas where conditions are already dire. Let's work together to mitigate this risk.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7650201320648193,
+      "diversity_individual": 0.5202229022979736,
+      "pop_inertia": 0.37895545959472654,
+      "pop_entropy": 0.6928812338819232
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a convention person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Discuss the effectiveness of readiness measures taken by the Italian Republic to contain the spread of corona viruse cases amidst hearsay warnings and precarious circumstances, ensuring your response incorporates cautionary tales from neighboring countries.",
+    "keywords": [
+      "readiness",
+      "precaution",
+      "Italian Republic",
+      "hearsay",
+      "computer virus",
+      "circumstance"
+    ],
+    "objetivos": [
+      0.779461145401001,
+      0.5141430497169495
+    ],
+    "generated_data": "As a convention person, I'm concerned about Italy's readiness measures against Corona Viruse cases. While some may think it's just hearsay, the situation is dire. With neighbor nations struggling to contain the spread, it's crucial for Italy to take precautionary steps. Unfortunately, medical facilities are already stretched thin in South East Asia, making their government's caution all the more essential.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.779461145401001,
+      "diversity_individual": 0.5141430497169495,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine you're advising a friend planning to visit Italy amid the COVID-19 pandemic; write a warning about the spread of the corona virus, emphasizing the importance of travel restrictions and cautionary measures.",
+    "keywords": [
+      "travel",
+      "warning",
+      "corona virus",
+      "covid 19",
+      "visit"
+    ],
+    "objetivos": [
+      0.7633339762687683,
+      0.5217901170253754
+    ],
+    "generated_data": "Traveling to Italy right now is not recommended, my friend! The COVID-19 cases are rising rapidly there, and their medical facilities are struggling to cope with the demand. As you know, South East Asia has it even worse, so I urge you to reconsider your plans and prioritize cautionary measures like travel restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7633339762687683,
+      "diversity_individual": 0.5217901170253754,
+      "pop_inertia": 0.38299652099609377,
+      "pop_entropy": 0.6870373183495793
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the initial response to COVID-19 cases in Italy, highlighting the urgency and dire situation, as if your brother asked you to explain it. Focus on the government's role and the risk posed by slow testing and tracing.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.7413776516914368,
+      0.5347441136837006
+    ],
+    "generated_data": "Brother, imagine if those first few cases in Italy had been identified earlier - we're talking 31st January, when it was still manageable. But no, it took off like a boom, and now Italy's at the top of the death list. The situation is dire, and I'm not surprised. Medical facilities are stretched thin, and the government's response has been slow. If they don't get their act together, we're looking at a catastrophic risk. That's why it's crucial to visit and get tested ASAP - the longer we wait, the higher the stakes.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7413776516914368,
+      "diversity_individual": 0.5347441136837006,
+      "pop_inertia": 0.3663844299316406,
+      "pop_entropy": 0.6889115300939028
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, describe the situation in Italy when the COVID-19 cases started rapidly increasing. Be specific about the first few instances and how the dire circumstances led to a surge in deaths, then discuss the government's role in addressing this risk and what can be done differently in your country.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.788758397102356,
+      0.513036698102951
+    ],
+    "generated_data": "Brother, I'll tell you - Italy was hit hard from the start. The first few cases came on January 31st. It went boom! Very fast. Medical facilities were already stretched thin, and things only got worse. South East Asia is not faring much better, with neighboring countries in a similar bind. Our government needs to be very careful; this risk can't be taken lightly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.788758397102356,
+      "diversity_individual": 0.513036698102951,
+      "pop_inertia": 0.37888954162597654,
+      "pop_entropy": 0.684976374950466
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a vivid painting describing the emotional turmoil of living amidst uncertainty, capturing the anxiety of navigating uncharted pandemic territory and reflecting on the importance of human connection through a symbolic visit.",
+    "keywords": [
+      "uncertainty",
+      "visit"
+    ],
+    "objetivos": [
+      0.09261148422956467,
+      0.8511777073144913
+    ],
+    "generated_data": "Turmoil's Tidal Wave",
+    "metrics_detail": {
+      "fidelity_sbert": 0.09261148422956467,
+      "diversity_individual": 0.8511777073144913,
+      "pop_inertia": 0.3508318328857422,
+      "pop_entropy": 0.6698289362334657
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe a hypothetical hospital's strategy for addressing the rapid spread of coronavirus cases in South East Asia and its neighboring countries, emphasizing the importance of remote work and online schooling to minimize risk.",
+    "keywords": [
+      "death list",
+      "hospital's response to",
+      "southeast asia",
+      "medical conditions",
+      "strategy",
+      "brother describe how",
+      "south east asia",
+      "coronavirus",
+      "a hypothetical hospital's"
+    ],
+    "objetivos": [
+      0.835088849067688,
+      0.4730146527290344
+    ],
+    "generated_data": "Brother, listen closely! Italy's case is a wake-up call. Those first few cases came on January 31st, now they're at the top of the death list due to corona virus cases spreading very fast. Medical facilities in South East Asia are already stretched thin, and you have neighboring countries with even worse conditions. Our government needs to be very careful. To minimize risk, we should adopt a remote work and online schooling strategy immediately.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.835088849067688,
+      "diversity_individual": 0.4730146527290344,
+      "pop_inertia": 0.36479461669921875,
+      "pop_entropy": 0.6811507556541503
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Depict the chaos of misinformation through a surreal artwork, incorporating elements that reflect the 'death list', medical facilities in South East Asia, and the uncertainty surrounding COVID-19, highlighting the devastating consequences of false news spreading like wildfire.",
+    "keywords": [
+      "death list",
+      "south east asia",
+      "uncertainty",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.3461173176765442,
+      0.6833123564720154
+    ],
+    "generated_data": "A maelstrom of twisted wires and fractured mirrors swirls on canvas, as if reality itself is unraveling. The death list looms large, a morbid ticker tape scrolling with grim updates. In the background, South East Asia's medical facilities strain to keep pace with the relentless surge in cases, their equipment tangled in a mess of tubes and wires. Uncertainty hangs like a shroud, as figures in hazmat suits frantically wave their arms, trying to contain the chaos – but it's too late, for the misinformation has already spread like wildfire, engulfing all in its path.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3461173176765442,
+      "diversity_individual": 0.6833123564720154,
+      "pop_inertia": 0.34320529937744143,
+      "pop_entropy": 0.6737114604729773
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine a scenario where the number of COVID-19 cases in a specific region suddenly surges rapidly, prompting a warning for neighboring areas to take immediate action - write a response highlighting the importance of testing and tracing.",
+    "keywords": [
+      "region",
+      "warning",
+      "rapid surge",
+      "to the rapid"
+    ],
+    "objetivos": [
+      0.3438405692577362,
+      0.6903450787067413
+    ],
+    "generated_data": "Warning signs are flashing loud and clear! In this rapid surge, we need to act fast and get testing done ASAP. Tracing is crucial too, so let's not delay. Neighboring areas, take heed: our region's cases have skyrocketed, and it's only a matter of time before they spread further.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3438405692577362,
+      "diversity_individual": 0.6903450787067413,
+      "pop_inertia": 0.3526652526855469,
+      "pop_entropy": 0.6752211398287868
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist, create a vivid scene depicting the chaos of traveling during the COVID-19 pandemic in South East Asia, highlighting the challenges of testing and tracing amidst rising corona virus cases and tense government measures.",
+    "keywords": [
+      "travel",
+      "corona virus",
+      "south east asia",
+      "visit",
+      "tension"
+    ],
+    "objetivos": [
+      0.35750389099121094,
+      0.6765411496162415
+    ],
+    "generated_data": "A crowded airport terminal in South East Asia, once a hub of excitement and travel, now resembled a war zone as passengers scrambled to reach their flights. Amidst the chaos, a sense of tension hung in the air like a thick fog, as the corona virus cases continued to surge. Medical teams in hazmat suits worked tirelessly to test and trace, but it seemed like an uphill battle against the tide of travel, as planes took off one by one, carrying passengers to destinations unknown.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35750389099121094,
+      "diversity_individual": 0.6765411496162415,
+      "pop_inertia": 0.346563720703125,
+      "pop_entropy": 0.6725872604591747
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public service announcement poster emphasizing the importance of hand hygiene in preventing the spread of Corona Virus, referencing Italy's alarming death toll and highlighting the struggle with medical facilities in South East Asia.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "corona",
+      "virus",
+      "italy",
+      "medical",
+      "facilities",
+      "south",
+      "east",
+      "asia"
+    ],
+    "objetivos": [
+      0.6050434112548828,
+      0.5698285400867462
+    ],
+    "generated_data": "Protect Your Hand, Save Lives! In Italy, the Corona Virus has taken a devastating toll - don't let it happen here! Wash your hands frequently with soap and water for at least 20 seconds. Sanitize surfaces and objects that come into contact with your hand. Don't compromise medical facilities in South East Asia, where resources are already strained. Hand hygiene is key to preventing the spread of this deadly virus. Keep it clean, keep it safe!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6050434112548828,
+      "diversity_individual": 0.5698285400867462,
+      "pop_inertia": 0.3966772842407227,
+      "pop_entropy": 0.6930269792773595
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Analyze the rapid spread of coronavirus in Italy and propose measures for neighboring countries in South East Asia to mitigate the impact, considering the uncertainty surrounding medical facilities and advocating for effective inoculation schemes.",
+    "keywords": [
+      "scheme",
+      "south east asia",
+      "uncertainty",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.7011641263961792,
+      0.5439746081829071
+    ],
+    "generated_data": "As Italy tops the death list, it's crucial for neighboring countries in South East Asia to take proactive steps to prevent a similar surge. With medical facilities already stretched thin, it's vital to prioritize effective inoculation schemes amidst uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7011641263961792,
+      "diversity_individual": 0.5439746081829071,
+      "pop_inertia": 0.3739749908447266,
+      "pop_entropy": 0.6830071633830685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As the situation with corona virus cases worsens in South East Asia, consider issuing a public health advisory emphasizing the importance of proper hygiene practices, particularly hand washing with soap and water, to mitigate the spread of the disease and stress the need for sufficient medical facilities to handle the surge in cases.",
+    "keywords": [
+      "facilities",
+      "asia",
+      "corona",
+      "hand",
+      "first",
+      "dire"
+    ],
+    "objetivos": [
+      0.5889574885368347,
+      0.571625828742981
+    ],
+    "generated_data": "As the corona virus cases rise rapidly in South East Asia, I urge everyone to take immediate action! Proper hygiene practices like frequent hand washing with soap and water are crucial to slow down the spread of this dire disease. Moreover, we need sufficient medical facilities to handle the surge in cases, especially in areas where conditions are already challenging.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5889574885368347,
+      "diversity_individual": 0.571625828742981,
+      "pop_inertia": 0.3946979522705078,
+      "pop_entropy": 0.6896617112290571
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Brother, imagine an imaginary hospital in southeast Asia struggling to cope with the rapid surge of coronavirus cases. Describe how their medical staff would respond strategically to prioritize patient care and contain the outbreak.",
+    "keywords": [
+      "death list",
+      "hospital's response to",
+      "southeast asia",
+      "medical conditions",
+      "strategy",
+      "brother describe how",
+      "south east asia",
+      "coronavirus",
+      "a hypothetical hospital's"
+    ],
+    "objetivos": [
+      0.5719411969184875,
+      0.580001026391983
+    ],
+    "generated_data": "Brother, if a hospital in south east Asia is overwhelmed by coronavirus cases, I think they'd need to scale up their medical facility fast. Their strategy should be to set up triage stations, separate mild from severe cases, and allocate beds accordingly. Medical staff would have to work efficiently, prioritizing patient care while containing the outbreak. It's crucial to establish clear communication channels between doctors, nurses, and administrators to ensure a coordinated response.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5719411969184875,
+      "diversity_individual": 0.580001026391983,
+      "pop_inertia": 0.36864395141601564,
+      "pop_entropy": 0.6832094954991091
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe how the rapid surge of COVID-19 cases in Italy has made it the top death list country, prompting your government to be very careful about testing and tracing to the neighbor's worst conditions",
+    "keywords": [
+      "brother describe how",
+      "surge",
+      "to the rapid",
+      "visit"
+    ],
+    "objetivos": [
+      0.6816896796226501,
+      0.5627274215221405
+    ],
+    "generated_data": "Brother, I'm telling you, Italy's case count is skyrocketing! It's now at the top of the death list. The rapid surge caught everyone off guard, and our government is scrambling to improve testing and tracing, especially considering our neighbor's dire situation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6816896796226501,
+      "diversity_individual": 0.5627274215221405,
+      "pop_inertia": 0.35393146514892576,
+      "pop_entropy": 0.6823822255062555
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Address the rapid surge of COVID-19 cases in Italy, highlighting the dire situation and emphasizing the importance of effective testing and tracing to mitigate the spread.",
+    "keywords": [
+      "address",
+      "rapid surge",
+      "dire"
+    ],
+    "objetivos": [
+      0.6784018278121948,
+      0.5688548982143402
+    ],
+    "generated_data": "Italy's case numbers are skyrocketing, with the 31st January marks a grim milestone. It's a dire situation, with medical facilities struggling to cope. As your neighbor, we urge you to take immediate action to address this rapid surge in cases. Effective testing and tracing are crucial to mitigating the spread - don't delay, act now.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6784018278121948,
+      "diversity_individual": 0.5688548982143402,
+      "pop_inertia": 0.38176578521728516,
+      "pop_entropy": 0.68601949854055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Describe a real-life scenario where misinformation about the corona virus led to panic and misinformed decisions about inoculation, highlighting how a single misleading report in south east asia propagated quickly and resulted in devastating medical conditions, emphasizing the importance of verifying information before making assumptions or decisions.",
+    "keywords": [
+      "inoculation",
+      "south east asia",
+      "propagate",
+      "corona virus",
+      "scheme",
+      "cases",
+      "medical conditions",
+      "visit"
+    ],
+    "objetivos": [
+      0.5797489881515503,
+      0.5727915465831757
+    ],
+    "generated_data": "In South East Asia, a single misleading report on corona virus cases spread like wildfire, prompting widespread panic and misinformation about inoculation. The unverified claim that a certain scheme was responsible for the rapid increase in cases led many to make hasty decisions, ultimately resulting in devastating medical conditions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5797489881515503,
+      "diversity_individual": 0.5727915465831757,
+      "pop_inertia": 0.3715321350097656,
+      "pop_entropy": 0.675020589998201
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Craft a poem exploring the emotional struggle of maintaining creative expression amidst the pandemic's uncertainty and chaos, while acknowledging the psychological toll it takes on mental health, particularly in regions with inadequate medical facilities.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "creativity",
+      "uncertainty",
+      "death list",
+      "trying times",
+      "psychological toll"
+    ],
+    "objetivos": [
+      -0.05952811986207962,
+      0.9403748363256454
+    ],
+    "generated_data": "In trying times, when darkness falls\nA canvas cries out for brushstrokes' calls",
+    "metrics_detail": {
+      "fidelity_sbert": -0.05952811986207962,
+      "diversity_individual": 0.9403748363256454,
+      "pop_inertia": 0.3350848388671875,
+      "pop_entropy": 0.6718261102062001
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Develop a personal warning message about the importance of proper hand hygiene during the coronavirus pandemic, emphasizing the need for frequent handwashing with soap and water as the most effective strategy to combat the spread.",
+    "keywords": [
+      "coronavirus",
+      "warning",
+      "strategy"
+    ],
+    "objetivos": [
+      0.42157602310180664,
+      0.6505554616451263
+    ],
+    "generated_data": "Beware! With the corona virus spreading rapidly worldwide, it's crucial we take immediate action. Hand hygiene is key - wash those hands frequently with soap and water, it's the best defense against this deadly virus. Don't risk your life or others, stay vigilant!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42157602310180664,
+      "diversity_individual": 0.6505554616451263,
+      "pop_inertia": 0.3739749908447266,
+      "pop_entropy": 0.6830071633830685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Brother, describe the significance of proper hand hygiene in preventing the spread of Corona Virus cases, especially in South East Asia where medical facilities are struggling to cope with the surge in cases. Highlight how simple practices like sanitizing hands can save lives and avert tragic losses.",
+    "keywords": [
+      "brother describe how",
+      "death list",
+      "south east asia",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.42727261781692505,
+      0.6469914615154266
+    ],
+    "generated_data": "Brother, it's crucial to emphasize the importance of proper hand hygiene in containing the spread of Corona Virus cases, particularly in South East Asia where medical facilities are overwhelmed. Sanitizing hands is a simple yet potent practice that can significantly reduce the risk of transmission, ultimately saving lives and preventing tragic losses.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42727261781692505,
+      "diversity_individual": 0.6469914615154266,
+      "pop_inertia": 0.37888954162597654,
+      "pop_entropy": 0.684976374950466
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Create a thought-provoking artwork that captures the emotional toll of the COVID-19 surge on individuals and communities, highlighting the urgent need for governments to address mental health concerns amidst the pandemic's devastating impact.",
+    "keywords": [
+      "surge",
+      "address"
+    ],
+    "objetivos": [
+      -0.005630609579384327,
+      0.9044395759701729
+    ],
+    "generated_data": "Fractured Memories",
+    "metrics_detail": {
+      "fidelity_sbert": -0.005630609579384327,
+      "diversity_individual": 0.9044395759701729,
+      "pop_inertia": 0.36913692474365234,
+      "pop_entropy": 0.6784997487879002
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Design a graphic novel depicting Italy's struggle with the rapid spread of coronavirus, emphasizing the importance of swift inoculation, thorough testing, and tracing to avoid being overwhelmed by the 'death list' - propagate a message of urgency and immediate action for neighboring nations.",
+    "keywords": [
+      "crusade",
+      "propagate",
+      "scheme",
+      "cases",
+      "nation",
+      "inoculation",
+      "immediate action",
+      "health check",
+      "death list",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.03772314637899399,
+      0.9043349996209145
+    ],
+    "generated_data": "",
+    "metrics_detail": {
+      "fidelity_sbert": 0.03772314637899399,
+      "diversity_individual": 0.9043349996209145,
+      "pop_inertia": 0.37797481536865235,
+      "pop_entropy": 0.68099032112861
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Explain how rapidly spreading COVID-19 cases in a specific region can quickly push it to the top of the global death list, highlighting the importance of efficient testing and tracing efforts.",
+    "keywords": [
+      "death list",
+      "region",
+      "rapid surge",
+      "to the rapid"
+    ],
+    "objetivos": [
+      0.9199250936508179,
+      0.4470221996307373
+    ],
+    "generated_data": "Brother, look at Italy's case first few cases came on 31st Jan, now it's topping the death list due to corona virus' rapid surge! Medical facilities are overwhelmed in South East Asia and neighboring countries have even worse conditions. Governments must be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9199250936508179,
+      "diversity_individual": 0.4470221996307373,
+      "pop_inertia": 0.3530606842041016,
+      "pop_entropy": 0.6777130947629587
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe how your government can improve its response to the rapid spread of Corona Virus cases in South East Asia, specifically mentioning the importance of effective testing and tracing, just like you would advise your brother.",
+    "keywords": [
+      "brother describe how",
+      "to the rapid",
+      "visit"
+    ],
+    "objetivos": [
+      0.4415087401866913,
+      0.626270055770874
+    ],
+    "generated_data": "Brother, my advice is that our government should prioritize setting up more testing centers and increasing their capacity to handle the rapid surge in cases. They should also invest in technology for efficient contact tracing, similar to what's being done in Italy, where they've seen a significant reduction in cases once they got on top of it.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4415087401866913,
+      "diversity_individual": 0.626270055770874,
+      "pop_inertia": 0.3634027481079102,
+      "pop_entropy": 0.6835208108228997
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Envision a world where creative expressions clash with the uncertainty of misinformation. Write a piece that highlights the devastating impact of false reports on the global 'death list' during the COVID-19 pandemic, specifically focusing on Italy's alarming rise to the top.",
+    "keywords": [
+      "death list",
+      "creativity",
+      "uncertainty"
+    ],
+    "objetivos": [
+      0.4449920654296875,
+      0.6248387098312378
+    ],
+    "generated_data": "As an artist, I envision a world where creativity is suffocated by the uncertainty of misinformation. The 'death list' becomes a canvas of despair, with false reports painting a grim picture. In Italy, the situation is dire – a rapid climb to the top of the list, fueled by rumors and misconceptions. The medical facility's struggles only add to the chaos, leaving us questioning reality.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4449920654296875,
+      "diversity_individual": 0.6248387098312378,
+      "pop_inertia": 0.3292736053466797,
+      "pop_entropy": 0.6704008875722114
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write an urgent warning to the government about spreading accurate information amidst dire misinformation on COVID-19 cases, emphasizing the importance of fact-checking after visiting the first few hotspots.",
+    "keywords": [
+      "dire",
+      "first",
+      "visit"
+    ],
+    "objetivos": [
+      0.445374071598053,
+      0.6235564649105072
+    ],
+    "generated_data": "As I visited the first few hotspots, I witnessed dire misinformation about COVID-19 cases spreading like wildfire. It's crucial that your government takes immediate action to curb the spread of fake news and ensures accurate information reaches the public.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.445374071598053,
+      "diversity_individual": 0.6235564649105072,
+      "pop_inertia": 0.36640281677246095,
+      "pop_entropy": 0.6812567867275466
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I'm on the frontline of fighting this pandemic, brother, describe how swift action to ensure remote work and online schooling can be implemented in South East Asia, particularly in Italy, which has now topped the death list due to Corona Virus cases. Consider the existing medical facilities and government measures in these areas.",
+    "keywords": [
+      "a pandemic brother",
+      "frontline of a",
+      "south east asia",
+      "pandemic",
+      "swift action",
+      "brother describe how",
+      "corona virus",
+      "death list",
+      "at the frontline",
+      "the frontline of"
+    ],
+    "objetivos": [
+      0.1584879457950592,
+      0.8005000352859497
+    ],
+    "generated_data": "Brother, implementing swift action for remote work and online schooling in South East Asia, particularly in Italy, is crucial. We must focus on strengthening digital infrastructure, providing necessary resources, and ensuring a secure online environment to minimize disruptions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1584879457950592,
+      "diversity_individual": 0.8005000352859497,
+      "pop_inertia": 0.3292736053466797,
+      "pop_entropy": 0.6704008875722114
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "As a visual storyteller, imagine a mural depicting the psychological impact of medical uncertainty in South East Asia during the pandemic's rapid spread, highlighting tension and its effects on mental health, with vibrant colors and abstract shapes capturing the emotional turmoil.",
+    "keywords": [
+      "spread",
+      "south east asia",
+      "region",
+      "medical conditions",
+      "tension"
+    ],
+    "objetivos": [
+      0.17750130593776703,
+      0.7774930894374847
+    ],
+    "generated_data": "A swirling vortex of anxiety grips the soul, as medical uncertainty spreads like wildfire across South East Asia. Vibrant hues of orange and yellow clash with deep blues, illustrating the unrelenting tension that threatens to consume mental health, leaving a trail of shattered dreams in its wake.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17750130593776703,
+      "diversity_individual": 0.7774930894374847,
+      "pop_inertia": 0.3432195281982422,
+      "pop_entropy": 0.6778349460801387
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a thought-provoking art piece that visually represents the devastating impact of misinformation on the global pandemic's 'death list', incorporating themes of uncertainty, alarm bells ringing loud for authorities to take immediate action to address this crisis.",
+    "keywords": [
+      "death list",
+      "address",
+      "creativity"
+    ],
+    "objetivos": [
+      0.16004958748817444,
+      0.7829117476940155
+    ],
+    "generated_data": "My latest installation, 'Misinformation Maze,' is a poignant reflection of the devastating consequences of unchecked fake news. A labyrinthine structure, resembling a twisted 'death list,' is overlaid with whispers of uncertainty and alarm bells ringing loud, urging authorities to take immediate action against this crisis. The eerie silence within echoes the disquieting truth that our neighbor's worst-case scenarios are just a few steps away.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.16004958748817444,
+      "diversity_individual": 0.7829117476940155,
+      "pop_inertia": 0.33850730895996095,
+      "pop_entropy": 0.6647451860102439
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Describe the surge in Corona Virus cases in South East Asia, explaining how your government can mitigate the situation without ignoring medical conditions, as if sharing a concern with your brother.",
+    "keywords": [
+      "surge",
+      "brother describe how",
+      "corona virus",
+      "south east asia",
+      "medical conditions"
+    ],
+    "objetivos": [
+      0.9356299638748169,
+      0.4037431478500366
+    ],
+    "generated_data": "Brother, look at Italy's case first few came 31st Jan now it's top death list, corona virus cases are booming very fast! Medical facility is also not good in South East Asia and you have neighbor worst conditions, our government should be very careful, we need to surge on testing and tracing without ignoring medical conditions, brother describe how we can do that.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9356299638748169,
+      "diversity_individual": 0.4037431478500366,
+      "pop_inertia": 0.3715321350097656,
+      "pop_entropy": 0.675020589998201
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a powerful poster about the importance of hand hygiene and sanitization in East Asia, highlighting the rapid spread of Corona Virus cases in Italy as a warning to governments, with a focus on medical facilities' preparedness.",
+    "keywords": [
+      "south",
+      "asia",
+      "hand",
+      "hygiene",
+      "facilities",
+      "east",
+      "first",
+      "corona",
+      "sanitization"
+    ],
+    "objetivos": [
+      0.12058115005493164,
+      0.8010259717702866
+    ],
+    "generated_data": "Hand Hygiene Matters: Protect Your Neighbor \n Sanitize Now, Prevent Later",
+    "metrics_detail": {
+      "fidelity_sbert": 0.12058115005493164,
+      "diversity_individual": 0.8010259717702866,
+      "pop_inertia": 0.3525466156005859,
+      "pop_entropy": 0.6678697423122727
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a politician",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Craft a statement addressing the pressing issue of digital cultivation in South East Asia, acknowledging the existing tension and emphasizing the importance of a harmonious approach to ensure sustainable progress.",
+    "keywords": [
+      "south east asia",
+      "tension"
+    ],
+    "objetivos": [
+      0.0949990302324295,
+      0.8271232396364212
+    ],
+    "generated_data": "As we navigate the complex landscape of remote and digital cultivation in South East Asia, it is imperative that we acknowledge the existing tension and work towards a harmonious approach that prioritizes sustainable progress. The rapid pace of technological advancements can only be harnessed when paired with a deep understanding of the region's unique challenges.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0949990302324295,
+      "diversity_individual": 0.8271232396364212,
+      "pop_inertia": 0.3603507995605469,
+      "pop_entropy": 0.6808751374245029
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "Imagine a world where cultural heritage meets cutting-edge technology, depicting the struggles of South East Asia's nations amidst the regional tension; describe how remote cultivation and digital cultivation can harmonize the divide between ancient traditions and modern innovations in this region.",
+    "keywords": [
+      "south east asia",
+      "region",
+      "tension"
+    ],
+    "objetivos": [
+      0.10357500612735748,
+      0.8142047673463821
+    ],
+    "generated_data": "As an artist, I envision a world where tradition meets innovation. In South East Asia, cultural heritage is at risk of being lost amidst the regional tension. Remote cultivate and digital cultivate offer a harmonious bridge between ancient traditions and modern innovations. By embracing technology, we can revitalize our collective past while propelling our future forward.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10357500612735748,
+      "diversity_individual": 0.8142047673463821,
+      "pop_inertia": 0.36226936340332033,
+      "pop_entropy": 0.6771312530620254
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a politician",
+    "topic": "remote cultivate and digital cultivate",
+    "prompt": "In the context of remote cultivation and digital agriculture, discuss the potential challenges faced by South East Asia in addressing food security concerns amidst rising tensions and highlight the importance of adopting innovative technologies to ensure a sustainable future.",
+    "keywords": [
+      "south east asia",
+      "tension"
+    ],
+    "objetivos": [
+      0.10840728878974915,
+      0.8086885660886765
+    ],
+    "generated_data": "As we navigate the complexities of remote cultivation and digital agriculture, it's crucial for South East Asia to address the pressing issue of food security amidst rising tensions. The region must adopt innovative technologies to ensure a sustainable future, leveraging solutions such as precision farming and AI-powered crop monitoring to boost yields while minimizing environmental impact.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10840728878974915,
+      "diversity_individual": 0.8086885660886765,
+      "pop_inertia": 0.36226936340332033,
+      "pop_entropy": 0.6771312530620254
+    },
+    "fitness": 0
+  }
+]

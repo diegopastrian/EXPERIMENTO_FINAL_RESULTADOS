@@ -1,0 +1,2604 @@
+[
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "Create a social media post as a travel influencer providing accurate information about current travel restrictions while debunking false claims and directing small businesses to reliable resources including the action center's updated information on disaster financing options.",
+    "keywords": [
+      "false claims",
+      "small business",
+      "misleading",
+      "resources available",
+      "updated resources",
+      "action centers",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.65798020362854,
+      0.6036531925201416
+    ],
+    "generated_data": "Stay informed, stay safe! I'm here to cut through the noise and give you the facts on current travel restrictions. Don't fall for false claims - instead, head to our action center for updated info on disaster financing options for SMBs. Your safety is my top priority, and with these reliable resources, you'll be prepared for anything!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.65798020362854,
+      "diversity_individual": 0.6036531925201416,
+      "pop_inertia": 0.34382827758789064,
+      "pop_entropy": 0.630824929787318
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Write a post from the perspective of an influencer sharing updates on current jaunt restrictions and refuge options amidst misinformation that's spreading quickly through social media",
+    "keywords": [
+      "from the perspective",
+      "misinformation",
+      "spread",
+      "post from the",
+      "an influencer sharing",
+      "write a post",
+      "social media",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.33075758814811707,
+      0.7307462096214294
+    ],
+    "generated_data": "Hey friends! I'm dropping some important updates on our action center regarding jaunt restrictions and refuge options. Let's stay informed and not spread misinformation - stay tuned for more!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33075758814811707,
+      "diversity_individual": 0.7307462096214294,
+      "pop_inertia": 0.37859519958496096,
+      "pop_entropy": 0.6462305700544104
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 bar measures",
+    "prompt": "Craft an update statement as a local official on COVID-19 bar measures, highlighting the importance of supporting small businesses through disaster financing options and restaurant shutdown information, emphasizing local efforts to mitigate the impact.",
+    "keywords": [
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "local official",
+      "update",
+      "efforts",
+      "support"
+    ],
+    "objetivos": [
+      0.9457733631134033,
+      0.437255322933197
+    ],
+    "generated_data": "As a local official, I'm pleased to announce that our action center has been updated with crucial information on restaurant shutdowns and disaster financing options for SMBs. Our dedicated efforts aim to support these vital businesses, ensuring they receive the necessary resources to navigate this challenging period.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9457733631134033,
+      "diversity_individual": 0.437255322933197,
+      "pop_inertia": 0.37859519958496096,
+      "pop_entropy": 0.6462305700544104
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As the art world grapples with the restrictions on our livelihoods, describe how passionate artists are affected by restaurant closures and propose creative solutions to overcome the barriers they face in representing their work.",
+    "keywords": [
+      "restrictions",
+      "representation",
+      "impact",
+      "passionate",
+      "restaurant closures",
+      "barriers",
+      "creative",
+      "inspiration",
+      "businesses"
+    ],
+    "objetivos": [
+      0.1984996199607849,
+      0.8166813850402832
+    ],
+    "generated_data": "Passionate artists are severely impacted by restaurant closures as they rely on these spaces for representation and inspiration. To overcome the barriers, I propose utilizing alternative venues like galleries, museums, and pop-up exhibitions to showcase their work.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1984996199607849,
+      "diversity_individual": 0.8166813850402832,
+      "pop_inertia": 0.39264453887939454,
+      "pop_entropy": 0.6436269792134043
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "remote work and online schooling",
+    "prompt": "As an influencer sharing insights on remote work and online schooling, write a post from the perspective of a busy parent, highlighting common misconceptions that can spread misinformation about homeschooling and offer reliable tips for staying organized.",
+    "keywords": [
+      "from the perspective",
+      "misinformation",
+      "spread",
+      "post from the",
+      "an influencer sharing",
+      "write a post",
+      "social media",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.0032283421605825424,
+      0.9362161457538605
+    ],
+    "generated_data": "Hey friends! As a busy parent, I'm all too familiar with the challenges of homeschooling. But let's set the record straight - it's NOT just about throwing worksheets together! In this post, I'll share my top tips to help you stay organized and avoid common misconceptions that can spread misinformation. Stay tuned for reliable advice on making remote learning work for your family!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0032283421605825424,
+      "diversity_individual": 0.9362161457538605,
+      "pop_inertia": 0.37908889770507814,
+      "pop_entropy": 0.64856002547037
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Create a social media post highlighting recent updates to travel guidelines and providing accurate information about restaurant closures and disaster financing options for small businesses, emphasizing the importance of spreading trustworthy information to avoid misinformation.",
+    "keywords": [
+      "misinformation",
+      "spread",
+      "update",
+      "recent changes",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.9038481116294861,
+      0.5166677534580231
+    ],
+    "generated_data": "Stay informed, not misinformed! Recent update to our action center now includes crucial info on restaurant shutdowns & disaster financing options for SMBs. Stay ahead of the curve by trusting reliable sources and avoiding the spread of misinformation. Your safety and success matter!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9038481116294861,
+      "diversity_individual": 0.5166677534580231,
+      "pop_inertia": 0.4204591369628906,
+      "pop_entropy": 0.6555683177464589
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Imagine a scenario where severe weather wreaks havoc on a community; create a message for the local official highlighting the importance of disaster financing options for small business owners and the need for swift updates on resource allocation during this tumultuous time.",
+    "keywords": [
+      "disaster financing",
+      "resources",
+      "owners",
+      "update",
+      "financing",
+      "small businesses",
+      "local official",
+      "efforts",
+      "disasters"
+    ],
+    "objetivos": [
+      0.6630655527114868,
+      0.6004718840122223
+    ],
+    "generated_data": "As we navigate this chaotic situation, it's crucial that our local officials prioritize providing swift updates on disaster financing options for SMBs, ensuring owners have the necessary resources to recover from these devastating events.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6630655527114868,
+      "diversity_individual": 0.6004718840122223,
+      "pop_inertia": 0.4204591369628906,
+      "pop_entropy": 0.6555683177464589
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a politician",
+    "topic": "remote act and on-line educate",
+    "prompt": "As the lead local official, describe your efforts to provide disaster financing options and support for small businesses affected by restaurant shutdowns in our community's action center, highlighting any updates or changes since the last update.",
+    "keywords": [
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "action center",
+      "update",
+      "small businesses",
+      "local official",
+      "efforts",
+      "disasters"
+    ],
+    "objetivos": [
+      0.9094198346138,
+      0.5062076449394226
+    ],
+    "generated_data": "As your lead local official, I'm proud to report that our action center has been updated with crucial information on disaster financing options for SMBs affected by restaurant shutdowns. This expanded support will help our community's entrepreneurs recover from these disasters and thrive once again.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9094198346138,
+      "diversity_individual": 0.5062076449394226,
+      "pop_inertia": 0.4204591369628906,
+      "pop_entropy": 0.6555683177464589
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "remote act and on-line educate",
+    "prompt": "From the perspective of a policymaker, write a social media post addressing misinformation about restaurant shutdowns and disaster financing options for SMBs, highlighting the importance of accurate information and available resources.",
+    "keywords": [
+      "from the perspective",
+      "financing",
+      "restaurant",
+      "policy",
+      "post from the",
+      "misinformation",
+      "write a post",
+      "social media"
+    ],
+    "objetivos": [
+      0.9005904793739319,
+      0.5332265198230743
+    ],
+    "generated_data": "Let's set the record straight! As your policymaker, I'm committed to providing accurate info on restaurant shutdowns & disaster financing options for SMBs. Update: Our Action Center now has more resources to help you navigate these challenges. Don't spread misinformation - get the facts from us!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9005904793739319,
+      "diversity_individual": 0.5332265198230743,
+      "pop_inertia": 0.39913631439208985,
+      "pop_entropy": 0.658305321517096
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As the world adjusts to new norms, depict a community rallying together in the face of adversity, emphasizing the importance of unity and collective strength as we rebuild and empower our action center.",
+    "keywords": [
+      "community",
+      "strength",
+      "resilience",
+      "center",
+      "adjust",
+      "power"
+    ],
+    "objetivos": [
+      0.17255650460720062,
+      0.8296526074409485
+    ],
+    "generated_data": "In the heart of the city, the action center pulsed with renewed energy as neighbors came together, their collective strength shining brighter than any single star. United against adversity, they empowered one another to adjust to new norms, and in doing so, discovered a resilience that would guide them through even the darkest of times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17255650460720062,
+      "diversity_individual": 0.8296526074409485,
+      "pop_inertia": 0.39913631439208985,
+      "pop_entropy": 0.658305321517096
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "outback act and on-line develop",
+    "prompt": "As an influencer in the Outback ACT community, write a post adjusting misinformation about restaurant shutdowns and disaster financing options for SMBs, ensuring accurate information is not misguiding small business owners and highlighting the updated resources available through action centers.",
+    "keywords": [
+      "false claims",
+      "adjust",
+      "misguide",
+      "small business",
+      "action center",
+      "action centers",
+      "financial support",
+      "resources available",
+      "updated resources",
+      "limitation"
+    ],
+    "objetivos": [
+      0.7985826730728149,
+      0.5467694699764252
+    ],
+    "generated_data": "As an influencer in the Outback ACT community, I'm committed to setting the record straight! Recent false claims about restaurant shutdowns have been causing confusion among SMBs. Let's adjust our understanding by looking at the accurate information provided through our updated action center. You'll find valuable resources on disaster financing options and financial support available to help your business thrive despite challenges.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7985826730728149,
+      "diversity_individual": 0.5467694699764252,
+      "pop_inertia": 0.39913631439208985,
+      "pop_entropy": 0.658305321517096
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Compose a social media post from the perspective of a small business owner discussing the importance of hand hygiene and sanitization in restaurants, citing personal experience with restaurant shutdowns due to misinformation and sharing a rule of thumb for maintaining good hygienics.",
+    "keywords": [
+      "restaurant shutdowns",
+      "praxis",
+      "post from the",
+      "outing",
+      "owners",
+      "misinformation",
+      "manus",
+      "disguise",
+      "study",
+      "rule of thumb",
+      "hygienics",
+      "social media"
+    ],
+    "objetivos": [
+      0.3537902235984802,
+      0.7260754108428955
+    ],
+    "generated_data": "I've seen firsthand how quickly misinformation can shut down a restaurant! That's why I'm emphasizing the importance of hand hygiene & sanitization in our industry. As an owner, I know that a simple rule of thumb is to always follow proper hygienics protocols - it's crucial for keeping customers safe and our businesses thriving.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3537902235984802,
+      "diversity_individual": 0.7260754108428955,
+      "pop_inertia": 0.4120751190185547,
+      "pop_entropy": 0.6491930185266142
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As a healthcare expert, craft a concise guide on hand hygiene and sanitization schedules, providing a rule of thumb for SMBs to follow during restaurant shutdowns, while also highlighting the importance of thorough sanitation as a precautionary measure against disaster financing.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.3211166262626648,
+      0.7688688188791275
+    ],
+    "generated_data": "As a healthcare expert, I recommend prioritizing hand hygiene and sanitization schedules in restaurants during shutdowns. Follow this rule of thumb: wash hands every 30 minutes and after each interaction with food or surfaces; schedule thorough sanitation sessions for high-touch areas like tables, chairs, and floors.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3211166262626648,
+      "diversity_individual": 0.7688688188791275,
+      "pop_inertia": 0.41184196472167967,
+      "pop_entropy": 0.6518733735261594
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As you patrol online communities as a police officer, craft an informative message in the action center to combat false claims about disaster financing options for SMBs affected by restaurant shutdowns, ensuring clear instructions on available resources and support channels, while emphasizing the importance of accurate information to prevent misinformation from spreading.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "spread",
+      "action center",
+      "local official",
+      "social media"
+    ],
+    "objetivos": [
+      0.9193495512008667,
+      0.48363709449768066
+    ],
+    "generated_data": "Stay informed! As your local official, I want to assure you that our action center is updated with reliable info about disaster financing options for SMBs affected by restaurant shutdowns. Don't spread false claims online - visit our action center to get accurate support and resources to help you through this challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9193495512008667,
+      "diversity_individual": 0.48363709449768066,
+      "pop_inertia": 0.3863099670410156,
+      "pop_entropy": 0.6499043477089057
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Craft a vivid scenario where business owners navigate sudden restaurant closures while relying on the newly updated action center's resources and guidelines to secure disaster financing options, highlighting the crucial role of preparedness in safeguarding their ventures.",
+    "keywords": [
+      "action",
+      "resources",
+      "closures",
+      "owners",
+      "guidelines"
+    ],
+    "objetivos": [
+      0.4159597158432007,
+      0.7186823487281799
+    ],
+    "generated_data": "As smoke drifted from the shuttered doors of 'Taste of Paradise', owner Maria frantically scoured the newly updated Action Center for answers. With closures piling up, she knew every minute counted. The latest information on disaster financing options and guidelines gave her hope - but was it enough to salvage her dream?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4159597158432007,
+      "diversity_individual": 0.7186823487281799,
+      "pop_inertia": 0.38835289001464846,
+      "pop_entropy": 0.6450962164956954
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Craft a concise social media post highlighting the importance of verifying information before sharing, emphasizing the need to adapt to changing circumstances, and promoting the action center's updates on jaunt restrictions and refuge options, while mentioning financing support for SMBs and warning against misinformation spread.",
+    "keywords": [
+      "support",
+      "adapt",
+      "misinformation",
+      "spread",
+      "action center",
+      "financing",
+      "social media",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.5816715955734253,
+      0.6201655864715576
+    ],
+    "generated_data": "Stay informed, not misinformed! Verify info before sharing on social media. With changing jaunt restrictions & refuge options, it's crucial to adapt. Check our Action Center for updates! Don't spread misinformation - prioritize support for SMBs with financing options #VerifyBeforeShare #AdaptAndEvolve",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5816715955734253,
+      "diversity_individual": 0.6201655864715576,
+      "pop_inertia": 0.3861298370361328,
+      "pop_entropy": 0.6451789362418929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Considering the updated action center and its new financing options for SMBs, propose a rule of thumb to help entrepreneurs balance expansion with resource limitations while adhering to restrictions on schedules.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "schedules",
+      "resources",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.2679891586303711,
+      0.8004318177700043
+    ],
+    "generated_data": "To avoid overwhelming resource constraints, apply this rule of thumb: prioritize expansion in 20% increments, aligning growth with available resources and scheduling regular assessments to adjust financing strategies as needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2679891586303711,
+      "diversity_individual": 0.8004318177700043,
+      "pop_inertia": 0.3820502853393555,
+      "pop_entropy": 0.6495415891269467
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As you update the local community on jaunt restrictions and refuge options, address concerns about false claims circulating online regarding restaurant shutdowns and disaster financing options for small businesses, emphasizing the accurate information available in our action center.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "spread",
+      "action center",
+      "local official",
+      "social media"
+    ],
+    "objetivos": [
+      0.9376338124275208,
+      0.4693966507911682
+    ],
+    "generated_data": "As a local official, I want to assure you that our action center has been updated with accurate information on restaurant shutdowns and disaster financing options for SMBs. Please don't spread false claims online; instead, support your community by verifying facts at our action center.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9376338124275208,
+      "diversity_individual": 0.4693966507911682,
+      "pop_inertia": 0.38574020385742186,
+      "pop_entropy": 0.6434698277427854
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote work and online schooling",
+    "prompt": "As the expert in remote work and online schooling, provide actionable advice on how SMBs can expand their capabilities to educate themselves and others, while adapting to new challenges, by leveraging the Action Center's updated resources for financing and support.",
+    "keywords": [
+      "financing",
+      "educate",
+      "support",
+      "adapt",
+      "accomplish",
+      "action center",
+      "expansion"
+    ],
+    "objetivos": [
+      0.5537652969360352,
+      0.6483622491359711
+    ],
+    "generated_data": "To expand capabilities and adapt to new challenges, SMBs can leverage the Action Center's updated resources for financing and support. Educate yourself and others by utilizing online training platforms and webinars to accomplish goals.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5537652969360352,
+      "diversity_individual": 0.6483622491359711,
+      "pop_inertia": 0.37946357727050783,
+      "pop_entropy": 0.6381389684885459
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote act and on-line educate",
+    "prompt": "From the perspective of an SMB owner, write a post on social media about your experiences with restaurant shutdowns and disaster financing options, addressing common misinformation and emphasizing the importance of accurate policy updates.",
+    "keywords": [
+      "from the perspective",
+      "financing",
+      "restaurant",
+      "policy",
+      "post from the",
+      "misinformation",
+      "write a post",
+      "social media"
+    ],
+    "objetivos": [
+      0.8205323219299316,
+      0.5440152883529663
+    ],
+    "generated_data": "As an SMB owner, I'm sharing my personal experience with restaurant shutdowns. It's crucial to stay informed about financing options & policy updates. Don't fall for misinformation! Check our action center for reliable info & let's support each other in these challenging times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8205323219299316,
+      "diversity_individual": 0.5440152883529663,
+      "pop_inertia": 0.39864295959472656,
+      "pop_entropy": 0.6447243547794976
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Design a public service announcement emphasizing the importance of proper hand hygiene in daily life, including a simple rule of thumb for remembering to sanitize, while also mentioning how often people should be washing their hands according to a typical schedule.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      -0.04233961179852486,
+      0.9475100934505463
+    ],
+    "generated_data": "Remember, good hand hygiene is key! Wash your hands every 30 minutes on average, and anytime you've been on a jaunt or touched something that might have germs. As a rule of thumb, sanitize for at least 20 seconds with soap and water - no need to overthink it!",
+    "metrics_detail": {
+      "fidelity_sbert": -0.04233961179852486,
+      "diversity_individual": 0.9475100934505463,
+      "pop_inertia": 0.39864295959472656,
+      "pop_entropy": 0.6447243547794976
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As the world adapts to jaunt restrictions, create a piece that showcases community strength in the face of adversity, highlighting how local centers can become beacons of resilience for those adjusting to new norms, emphasizing collective power and solidarity.",
+    "keywords": [
+      "community",
+      "strength",
+      "resilience",
+      "center",
+      "adjust",
+      "power"
+    ],
+    "objetivos": [
+      0.07019516825675964,
+      0.8924065008759499
+    ],
+    "generated_data": "My latest installation, 'Rebel Heartbeats,' celebrates the unbreakable bonds within our community, as we collectively adjust to life under jaunt restrictions. The vibrant colors and textures evoke the strength and resilience that radiates from our local centers, where we come together in solidarity, fueled by a sense of shared power.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07019516825675964,
+      "diversity_individual": 0.8924065008759499,
+      "pop_inertia": 0.3985691452026367,
+      "pop_entropy": 0.6469433210856319
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As a small business owner, provide creative advice on navigating restaurant shutdowns and securing disaster financing options to mitigate the economic impact of the coronavirus pandemic.",
+    "keywords": [
+      "disaster financing",
+      "shutdowns",
+      "support",
+      "impact",
+      "financing",
+      "advice",
+      "creative",
+      "businesses"
+    ],
+    "objetivos": [
+      0.7472133636474609,
+      0.5840630531311035
+    ],
+    "generated_data": "As a small business owner, I'm sharing my creative advice on navigating restaurant shutdowns. First, prioritize your emergency fund for unexpected expenses. Then, explore disaster financing options like SBA loans or crowdfunding platforms. Don't forget to update your action center with the latest information and support from local authorities.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7472133636474609,
+      "diversity_individual": 0.5840630531311035,
+      "pop_inertia": 0.3962668228149414,
+      "pop_entropy": 0.6497606502477716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As the pandemic's impact intensifies, create a social media post to clarify the reality of disaster financing options and restaurant shutdowns for SMBs, addressing misinformation and providing actionable advice to help our community stay resilient during lockdowns.",
+    "keywords": [
+      "disaster financing",
+      "advice",
+      "misinformation",
+      "write a post",
+      "focus",
+      "spread"
+    ],
+    "objetivos": [
+      0.9157034158706665,
+      0.48923414945602417
+    ],
+    "generated_data": "Stay informed, not misinformed! Our action center has been updated with crucial info on restaurant shutdowns & disaster financing options for SMBs. Don't spread misinformation - focus on the facts and take control of your business's future.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9157034158706665,
+      "diversity_individual": 0.48923414945602417,
+      "pop_inertia": 0.3720878601074219,
+      "pop_entropy": 0.6477587111361901
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Write a concise report debunking fake news about remote acts and online education, providing valuable resources for small business owners as influencers in the field.",
+    "keywords": [
+      "report",
+      "fake news",
+      "owners",
+      "of an influencer",
+      "resources"
+    ],
+    "objetivos": [
+      0.32576853036880493,
+      0.7515109330415726
+    ],
+    "generated_data": "We've got the facts straight - recent reports claiming remote acts are a scam are FALSE! Our Action Center's updated with reliable info on online ed solutions for SMBs. Tune in to our top influencers' take on the latest resources and best practices to stay ahead of the curve.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.32576853036880493,
+      "diversity_individual": 0.7515109330415726,
+      "pop_inertia": 0.3611004638671875,
+      "pop_entropy": 0.6504189124798685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Describe the concept of sanctuary expansion considering potential limitations on expedition resources, highlighting the importance of financing options at the action center to overcome restrictions.",
+    "keywords": [
+      "financing",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.3264945149421692,
+      0.7349272966384888
+    ],
+    "generated_data": "The idea of sanctuary expansion relies heavily on the availability of expedition resources, which can be limited by restrictions imposed on exploration. To overcome these barriers, it's crucial to have access to financing options and information readily available at the action center, enabling us to make informed decisions and adapt our plans accordingly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3264945149421692,
+      "diversity_individual": 0.7349272966384888,
+      "pop_inertia": 0.40227714538574216,
+      "pop_entropy": 0.6572647570213963
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As you patrol the streets as a police officer, use your expertise to combat the spread of misinformation on social media by creating an online educational module that adjusts to recent changes and restrictions, emphasizing the importance of verifying false claims and promoting accurate information updates.",
+    "keywords": [
+      "false claims",
+      "social media",
+      "online",
+      "misinformation",
+      "spread",
+      "update",
+      "fake news",
+      "combat",
+      "adjust",
+      "recent changes",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.10922116786241531,
+      0.8638962954282761
+    ],
+    "generated_data": "As a police officer, I'm committed to combating misinformation on social media. Our new online module will educate users on how to verify false claims and promote accurate updates, helping to adjust to recent changes and restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10922116786241531,
+      "diversity_individual": 0.8638962954282761,
+      "pop_inertia": 0.3937287521362305,
+      "pop_entropy": 0.6512972139709846
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As a passionate artist, write a poem about the resilience of small businesses in the face of restrictive measures like restaurant closures, highlighting how they adapt to find new power centers and overcome barriers.",
+    "keywords": [
+      "resilience",
+      "center",
+      "power",
+      "passionate",
+      "restaurant closures",
+      "barriers",
+      "adjust",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.07083293795585632,
+      0.8815325126051903
+    ],
+    "generated_data": "In twilight's hush, where streets are still, our resilient hearts do beat with skill; from ashes born, we rise anew, as power centers shift, our spirit breaks through.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07083293795585632,
+      "diversity_individual": 0.8815325126051903,
+      "pop_inertia": 0.39262081146240235,
+      "pop_entropy": 0.6537090632112728
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As a police officer, write an update for the action center explaining measures to support local businesses and customers affected by restaurant shutdowns during disasters, highlighting disaster financing options and emphasizing the importance of responsible information spreading through social media.",
+    "keywords": [
+      "disaster financing",
+      "restaurants",
+      "support",
+      "measures",
+      "customer",
+      "action center",
+      "update",
+      "spread",
+      "financing",
+      "local official",
+      "changes",
+      "social media"
+    ],
+    "objetivos": [
+      0.9170453548431396,
+      0.4859656095504761
+    ],
+    "generated_data": "As part of our ongoing efforts to support our community, we've updated our action center with vital info on disaster financing options for SMBs affected by restaurant shutdowns. This includes crucial measures to ensure customers stay informed and supported during these challenging times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9170453548431396,
+      "diversity_individual": 0.4859656095504761,
+      "pop_inertia": 0.3953510665893555,
+      "pop_entropy": 0.6570737573791249
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Generate a reassuring message from the action center about coping with lockdowns and shutdowns, emphasizing the importance of adapting and adjusting, providing practical advice to overcome emotional barriers and stay passionate.",
+    "keywords": [
+      "action",
+      "adapt",
+      "adjust",
+      "center",
+      "action center",
+      "power",
+      "lockdowns",
+      "passionate",
+      "advice",
+      "practical",
+      "barriers",
+      "shutdowns",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.4117840826511383,
+      0.7248564660549164
+    ],
+    "generated_data": "Hey there! Our Action Center has got your back during these challenging times. We've updated our resources with tips on how to adapt and adjust to lockdowns and shutdowns. Don't let restrictions get in the way of your passion – we're here to help you overcome emotional barriers and stay motivated. Stay strong, stay positive!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4117840826511383,
+      "diversity_individual": 0.7248564660549164,
+      "pop_inertia": 0.3953510665893555,
+      "pop_entropy": 0.6570737573791249
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "expedition confinement and sanctuary",
+    "prompt": "Envision a sanctuary where creativity flourishes despite restrictions, using your imagination to depict how artists like yourself find heart-warming inspiration amidst confinement, with a focus on representation, expansion, and growth.",
+    "keywords": [
+      "heart",
+      "representation",
+      "imagination",
+      "enlargement",
+      "inspiration",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.0265217125415802,
+      0.8924421519041061
+    ],
+    "generated_data": "A sanctuary within the confines of our minds, where the heart beats stronger with each stroke of creativity. Envisioned by artists, this haven represents the power of imagination, offering enlargement of perspectives and inspiration for those seeking refuge from the world's restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0265217125415802,
+      "diversity_individual": 0.8924421519041061,
+      "pop_inertia": 0.38289962768554686,
+      "pop_entropy": 0.6494362163400225
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Design a daily schedule prioritizing hand hygiene and sanitization practices while on the go, providing a simple rule of thumb for maintaining cleanliness during your regular jaunts.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.1326625943183899,
+      0.8516758978366852
+    ],
+    "generated_data": "To prioritize hand hygiene and sanitization on-the-go, I recommend updating your daily schedule with these simple steps: Sanitize before meals and after using public facilities, wash hands every 30 minutes to an hour, and apply sanitizer as needed. As a rule of thumb, always clean up before and after your jaunts!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1326625943183899,
+      "diversity_individual": 0.8516758978366852,
+      "pop_inertia": 0.42041603088378904,
+      "pop_entropy": 0.6593690858143025
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "manus hygiene and sanitization",
+    "prompt": "Provide expert advice on maintaining good hygiene and sanitization practices during restaurant shutdowns and restrictions, offering a rule of thumb for SMBs to adjust their schedules accordingly.",
+    "keywords": [
+      "sanitation",
+      "adjust",
+      "advice",
+      "rule of thumb",
+      "schedules",
+      "shutdowns",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.5572603940963745,
+      0.6396180391311646
+    ],
+    "generated_data": "To maintain good hygiene and sanitization during restaurant shutdowns and restrictions, I recommend SMBs follow this rule of thumb: prioritize sanitation schedules by focusing on high-touch areas and adjusting cleaning protocols based on the specific closure scenario. For instance, if a shutdown is imminent, concentrate efforts on deep-cleaning and disinfecting to ensure a smooth reopening.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5572603940963745,
+      "diversity_individual": 0.6396180391311646,
+      "pop_inertia": 0.42041603088378904,
+      "pop_entropy": 0.6593690858143025
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Create a public statement clarifying false claims on social media about restaurant restrictions during disasters, ensuring owners receive accurate information on disaster financing options and guidelines from our action center, while emphasizing the importance of community support.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "owners",
+      "spread",
+      "action center",
+      "guidelines",
+      "local official",
+      "social media"
+    ],
+    "objetivos": [
+      0.7749704718589783,
+      0.5700109601020813
+    ],
+    "generated_data": "We're clarifying false claims on social media about restaurant restrictions during disasters. Our Action Center has been updated with more information on disaster financing options for SMBs, ensuring owners get accurate guidance. Let's spread support and reliable info - your local official here!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7749704718589783,
+      "diversity_individual": 0.5700109601020813,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Post from the action center: create a plea to SMBs about online education and share a rule of thumb for financing options that help them stay ahead during uncertain times",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "post from the",
+      "plea",
+      "action center",
+      "disguise"
+    ],
+    "objetivos": [
+      0.5530412197113037,
+      0.6885466575622559
+    ],
+    "generated_data": "Post from the Action Center: Don't let uncertainty hold you back! Stay ahead with our updated financing options for SMBs. Follow this rule of thumb: diversify your investment, don't disguise your risks. Learn online and take control of your future.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5530412197113037,
+      "diversity_individual": 0.6885466575622559,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Generate a concise guide on expedition limitations and sanctuaries, highlighting the importance of resource allocation for SMB owners, including financing options for expansion while respecting scheduling restrictions as a practical rule of thumb.",
+    "keywords": [
+      "financing",
+      "expansion",
+      "rule of thumb",
+      "schedules",
+      "resources",
+      "owners",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.4584648609161377,
+      0.712897926568985
+    ],
+    "generated_data": "When expanding your sanctuary, it's crucial to allocate resources effectively. As an SMB owner, consider financing options to support growth while respecting scheduling restrictions. A rule of thumb is to prioritize resource allocation and schedule management to ensure a smooth expansion process.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4584648609161377,
+      "diversity_individual": 0.712897926568985,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As the lead investigator in our department's online education task force, write a guide on how to identify and report false claims about disaster financing options for small businesses, utilizing the updated resources from our action center and emphasizing the importance of spreading accurate information through social media channels.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "support",
+      "adjust",
+      "resources",
+      "center",
+      "action center",
+      "spread",
+      "financing",
+      "updated resources",
+      "social media",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.6402570009231567,
+      0.6128137111663818
+    ],
+    "generated_data": "As a police officer, I've seen the devastating impact of false claims about disaster financing options for small businesses. In this guide, we'll explore how to identify and report these misleading statements using updated resources from our action center. By sharing accurate information on social media, we can support SMBs and ensure they receive the necessary resources to adjust and recover from disasters.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6402570009231567,
+      "diversity_individual": 0.6128137111663818,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "As a remote educator, provide a concise guide to small business owners on how to utilize online resources and establish a rule of thumb for navigating restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "resources",
+      "rule of thumb"
+    ],
+    "objetivos": [
+      0.6350914835929871,
+      0.6200844049453735
+    ],
+    "generated_data": "As a remote expert in online education, I recommend that SMBs rely on these resources: 1) Online portals for business loans, like SBA.gov; 2) Crowdfunding platforms for emergency funding. To establish a rule of thumb, prioritize prompt action by updating your financial records, communicating with lenders and suppliers, and exploring disaster financing options within 72 hours of shutdown.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6350914835929871,
+      "diversity_individual": 0.6200844049453735,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Write a social media post as an influencer highlighting the importance of accurate information and available resources for small business owners during difficult times, specifically mentioning restaurant shutdowns and disaster financing options, while providing inspirational words to overcome barriers and misinformation.",
+    "keywords": [
+      "businesses",
+      "misinformation",
+      "inspiration",
+      "barriers",
+      "owners",
+      "write a post",
+      "of an influencer",
+      "resources"
+    ],
+    "objetivos": [
+      0.6646571159362793,
+      0.588871419429779
+    ],
+    "generated_data": "Hey everyone! As an influencer, I want to stress the importance of accuracy when it comes to info about your businesses, especially during tough times like restaurant shutdowns. Let's break down those barriers with correct data and resources! Check out our updated Action Center for disaster financing options & more",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6646571159362793,
+      "diversity_individual": 0.588871419429779,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As a business expert, provide actionable advice on how small businesses can adjust to restaurant shutdowns and restrictions during the COVID-19 pandemic, emphasizing disaster financing options as a key consideration.",
+    "keywords": [
+      "disaster financing",
+      "advice",
+      "rule of thumb",
+      "adjust",
+      "shutdowns",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.7834721803665161,
+      0.563173919916153
+    ],
+    "generated_data": "As a business expert, I advise SMBs to prioritize adjusting their operations in response to restaurant shutdowns and restrictions. A rule of thumb is to consider disaster financing options, such as government-backed loans or grants, to mitigate the economic impact. It's essential to stay informed about available resources and adjust your strategy accordingly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7834721803665161,
+      "diversity_individual": 0.563173919916153,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "As the go-to expert on expedition limitations and sanctuaries, describe a typical schedule for SMBs to navigate financing options while respecting resource restrictions and providing a practical rule of thumb for minimizing disruptions during emergencies like restaurant shutdowns.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "schedules",
+      "resources",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.5767950415611267,
+      0.6349668502807617
+    ],
+    "generated_data": "As an expert in expedition limitation and sanctuary, I recommend a phased approach for SMBs to navigate financing options while respecting resource restrictions. A typical schedule would involve scheduling regular check-ins with financial advisors every 2-3 months to review schedules and adjust as needed, applying the rule of thumb '50% of revenue' as a guideline for emergency reserves, and prioritizing financing options that align with business goals.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5767950415611267,
+      "diversity_individual": 0.6349668502807617,
+      "pop_inertia": 0.40281822204589846,
+      "pop_entropy": 0.6447946403100714
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a politician",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As a local official, outline the practical efforts being made to support small businesses affected by restaurant shutdowns and disasters, highlighting the updated action center's disaster financing options.",
+    "keywords": [
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "resources",
+      "action center",
+      "update",
+      "financing",
+      "small businesses",
+      "local official",
+      "practical",
+      "efforts",
+      "disasters"
+    ],
+    "objetivos": [
+      0.9419161081314087,
+      0.41534948348999023
+    ],
+    "generated_data": "As a local official, I'm proud to announce that our action center has been updated with crucial information on disaster financing options for SMBs impacted by restaurant shutdowns. Our practical efforts aim to provide these businesses with the necessary resources and support to navigate this challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9419161081314087,
+      "diversity_individual": 0.41534948348999023,
+      "pop_inertia": 0.34775146484375,
+      "pop_entropy": 0.6402681879220828
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "As a leading expert in remote action and online education, provide a detailed update from the perspective of a local official highlighting key efforts and resources available to support small businesses impacted by restaurant shutdowns.",
+    "keywords": [
+      "from the perspective",
+      "restaurant shutdowns",
+      "small businesses",
+      "local official",
+      "efforts",
+      "resources",
+      "update"
+    ],
+    "objetivos": [
+      0.9377551078796387,
+      0.43195492029190063
+    ],
+    "generated_data": "As a local official, I'm pleased to announce that our action center has been updated with valuable information on restaurant shutdowns and disaster financing options for SMBs. Our team is working closely with affected businesses to provide crucial resources, from business continuity planning to access to low-interest loans.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9377551078796387,
+      "diversity_individual": 0.43195492029190063,
+      "pop_inertia": 0.34775146484375,
+      "pop_entropy": 0.6402681879220828
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and online educate",
+    "prompt": "As an authority figure, provide guidance on how to identify reliable online resources and debunk fake news while accomplishing tasks in the action center, following a simple rule of thumb.",
+    "keywords": [
+      "resources",
+      "accomplish",
+      "rule of thumb",
+      "fake news"
+    ],
+    "objetivos": [
+      0.1886347532272339,
+      0.809561088681221
+    ],
+    "generated_data": "As a police officer, I recommend using trusted sources like official government websites and reputable online platforms to gather information about remote acts and online education. When accomplishing tasks in our action center, remember: if it seems too good (or bad) to be true, fact-check it! And always keep in mind that our rule of thumb is to verify before believing - stay informed, not misinformed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1886347532272339,
+      "diversity_individual": 0.809561088681221,
+      "pop_inertia": 0.42041603088378904,
+      "pop_entropy": 0.6593690858143025
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As I monitor the online space as a police officer, write a message emphasizing the importance of verifying information to combat the spread of misinformation about remote act and on-line educate, specifically highlighting how false claims can hinder the efforts to update our action center with accurate information, while also encouraging influencers to adjust their sharing practices and promote fact-based content.",
+    "keywords": [
+      "false claims",
+      "online",
+      "adjust",
+      "misinformation",
+      "spread",
+      "update",
+      "an influencer sharing",
+      "social media"
+    ],
+    "objetivos": [
+      0.19365762174129486,
+      0.8091478198766708
+    ],
+    "generated_data": "As a police officer monitoring online activity, it's crucial we verify information to combat misinformation about remote act and on-line educate. False claims can hinder our efforts to keep the Action Center updated with accurate info - let's all do our part by promoting fact-based sharing and adjusting influencer practices to spread the truth!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19365762174129486,
+      "diversity_individual": 0.8091478198766708,
+      "pop_inertia": 0.3919797134399414,
+      "pop_entropy": 0.6562466263470534
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "expedition confinement and sanctuary",
+    "prompt": "As a visionary artist, craft a poem that explores the connection between imagination and heart, envisioning a sanctuary where individuals can find solace and growth through shared passions, while referencing the importance of community and expansion, much like the resilience shown by SMBs in the face of challenges.",
+    "keywords": [
+      "imagination",
+      "heart",
+      "community of interests",
+      "enlargement"
+    ],
+    "objetivos": [
+      -0.01909889653325081,
+      0.9303184822201729
+    ],
+    "generated_data": "In this sanctuary of the heart, imagination blooms, a haven where kindred spirits gather to unfold their dreams. As we converge, our passions enlarge, a tapestry woven from threads of shared interests, a community of like-minded souls seeking solace and growth.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.01909889653325081,
+      "diversity_individual": 0.9303184822201729,
+      "pop_inertia": 0.3937287521362305,
+      "pop_entropy": 0.6512972139709846
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "expedition confinement and sanctuary",
+    "prompt": "Envision a sanctuary where imagination flows freely, fueled by the warmth of the heart. Write a story that explores the power of community of interests, showcasing how individuals can come together to enlarge their impact and support one another during times of confinement.",
+    "keywords": [
+      "imagination",
+      "heart",
+      "community of interests",
+      "enlargement"
+    ],
+    "objetivos": [
+      -0.0009547322988510132,
+      0.9221553429961205
+    ],
+    "generated_data": "In this sanctuary of imagination, creativity blooms as hearts beat in harmony. Together, like-minded souls expand their horizons, sharing knowledge and passions to amplify their influence and uplift each other through times of isolation.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.0009547322988510132,
+      "diversity_individual": 0.9221553429961205,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "Develop a comprehensive guide for SMBs on adapting to online education, emphasizing the importance of accessing reliable advice from our action center, highlighting financing options and strategies to ensure business continuity during shutdowns, ultimately accomplishing expansion goals.",
+    "keywords": [
+      "adapt",
+      "accomplish",
+      "action center",
+      "financing",
+      "educate",
+      "advice",
+      "on-line",
+      "shutdowns",
+      "expansion"
+    ],
+    "objetivos": [
+      0.6583821773529053,
+      0.6000396311283112
+    ],
+    "generated_data": "As an expert in remote act and on-line educate, I emphasize the imperative for SMBs to adapt their operations to online education platforms. Our action center offers valuable advice and resources to navigate shutdowns, while exploring financing options and strategies to ensure business continuity, ultimately accomplishing expansion goals.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6583821773529053,
+      "diversity_individual": 0.6000396311283112,
+      "pop_inertia": 0.36543170928955077,
+      "pop_entropy": 0.657296158067842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Provide guidance for small businesses on adapting to recent updates regarding restaurant shutdowns and disaster financing options, emphasizing the importance of educating themselves on available resources and concerns, while offering support and advice as a local official.",
+    "keywords": [
+      "disaster financing",
+      "concerns",
+      "support",
+      "adapt",
+      "recent updates",
+      "resources",
+      "schooling",
+      "financing",
+      "educate",
+      "advice",
+      "local official",
+      "small businesses",
+      "shutdowns"
+    ],
+    "objetivos": [
+      0.8463354706764221,
+      0.5261163711547852
+    ],
+    "generated_data": "As an expert, I advise SMBs to stay informed about recent updates on restaurant shutdowns and disaster financing options. Educate yourself on available resources, address concerns, and adapt quickly to changes in the market, ensuring continued support and guidance from your local official.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8463354706764221,
+      "diversity_individual": 0.5261163711547852,
+      "pop_inertia": 0.4120751190185547,
+      "pop_entropy": 0.6491930185266142
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Write a social media post from the perspective of an influencer sharing local resources and spreading correct information about disaster financing options for small businesses affected by restaurant shutdowns, highlighting the importance of accurate updates to avoid misinformation.",
+    "keywords": [
+      "from the perspective",
+      "disaster financing",
+      "restaurant shutdowns",
+      "misinformation",
+      "resources",
+      "spread",
+      "financing",
+      "small businesses",
+      "local official",
+      "post from the",
+      "an influencer sharing",
+      "write a post",
+      "social media",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.8799238801002502,
+      0.5219239890575409
+    ],
+    "generated_data": "Hey friends! As your go-to source for local updates, I'm excited to share that our action center has been updated with vital info on disaster financing options for SMBs impacted by restaurant shutdowns. Let's spread correct info and support our community together! Stay informed, not misinformed #DisasterFinancing #SMBResources #RestaurantShutdowns #LocalLove",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8799238801002502,
+      "diversity_individual": 0.5219239890575409,
+      "pop_inertia": 0.39913631439208985,
+      "pop_entropy": 0.658305321517096
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an originative soul",
+    "topic": "excursion restrictions and sanctuary",
+    "prompt": "From the perspective of an influencer sharing information about excursion restrictions and sanctuary, create a social media post that debunks common misinformation about disaster financing options for SMBs and restaurant shutdowns, ensuring to disseminate accurate updates from our action center.",
+    "keywords": [
+      "from the perspective",
+      "misinformation",
+      "disseminate",
+      "post from the",
+      "an influencer sharing",
+      "write a post",
+      "social media",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.9000097513198853,
+      0.49359190464019775
+    ],
+    "generated_data": "Hey friends! As your trusted guide, I'm here to set the record straight on some common misconceptions about disaster financing options for SMBs and restaurant shutdowns. From my post yesterday, I've got the latest update from our Action Center - check it out!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9000097513198853,
+      "diversity_individual": 0.49359190464019775,
+      "pop_inertia": 0.3611004638671875,
+      "pop_entropy": 0.6504189124798685
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As a local official, write an announcement to clarify misinformation about restaurant shutdowns and disaster financing options for SMBs on our action center, emphasizing the importance of fact-checking false claims that may spread through social media.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "from the perspective",
+      "restaurant shutdowns",
+      "local official",
+      "spread",
+      "social media",
+      "action center"
+    ],
+    "objetivos": [
+      0.8840179443359375,
+      0.508874922990799
+    ],
+    "generated_data": "As your local official, I'm issuing a clarification notice regarding restaurant shutdowns and disaster financing options for SMBs on our action center. Please verify information before spreading it on social media, as false claims can have devastating consequences.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8840179443359375,
+      "diversity_individual": 0.508874922990799,
+      "pop_inertia": 0.3720878601074219,
+      "pop_entropy": 0.6477587111361901
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote act and on-line educate",
+    "prompt": "In a post from the trenches, share a personal plea to fellow small business owners, emphasizing the importance of staying informed about financing options through our action center's updates, and offer a practical rule of thumb for navigating restaurant shutdowns",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "post from the",
+      "plea",
+      "action center",
+      "disguise"
+    ],
+    "objetivos": [
+      0.894616961479187,
+      0.5025037527084351
+    ],
+    "generated_data": "In a post from the trenches, I'm sharing my plea to fellow SMBs: stay informed! Our action center has been updated with crucial info on restaurant shutdowns and disaster financing options. Rule of thumb: don't disguise your financial struggles - instead, seek help ASAP.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.894616961479187,
+      "diversity_individual": 0.5025037527084351,
+      "pop_inertia": 0.3962668228149414,
+      "pop_entropy": 0.6497606502477716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As an expert in hand hygiene and sanitization, outline a straightforward guideline on maintaining proper sanitation practices during peak hours, considering that busy restaurants might struggle to adhere to regular schedules, providing a practical 'rule of thumb' for ensuring effective cleaning after each shift.",
+    "keywords": [
+      "sanitation",
+      "schedules",
+      "rule of thumb",
+      "jaunt",
+      "guidelines"
+    ],
+    "objetivos": [
+      0.16079679131507874,
+      0.8271167427301407
+    ],
+    "generated_data": "To maintain proper sanitation practices during peak hours, follow this straightforward guideline: prioritize high-touch areas like countertops and sinks every 30 minutes, using a quick and effective sanitizing method. As a rule of thumb, allocate at least 10-15 minutes for deep cleaning after each shift, considering the unpredictability of busy restaurant schedules.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.16079679131507874,
+      "diversity_individual": 0.8271167427301407,
+      "pop_inertia": 0.38289962768554686,
+      "pop_entropy": 0.6494362163400225
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Craft a guide to effective hand hygiene incorporating the rule of thumb for frequent washing and highlight schedules for proper sanitation practices during a jaunt at restaurants.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.1668800711631775,
+      0.8206395655870438
+    ],
+    "generated_data": "As a creative person, I've crafted a guide to effective hand hygiene that's perfect for your next restaurant jaunt! Remember, the rule of thumb is to wash your hands frequently - especially after using the restroom or before eating. Check out our schedules for proper sanitation practices: make sure to sanitize your hands upon arrival, during meals, and when leaving restaurants. By following these simple steps, you'll be spreading cleanliness instead of germs!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1668800711631775,
+      "diversity_individual": 0.8206395655870438,
+      "pop_inertia": 0.41184196472167967,
+      "pop_entropy": 0.6518733735261594
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "Write a post from the perspective of an expert updating our action center with recent changes in remote act and online education, mentioning travel restrictions and expansion plans, ensuring a comprehensive overview.",
+    "keywords": [
+      "from the perspective",
+      "travel restrictions",
+      "perspective of an",
+      "write a post",
+      "update",
+      "recent changes",
+      "expansion"
+    ],
+    "objetivos": [
+      0.30888521671295166,
+      0.753808319568634
+    ],
+    "generated_data": "Our Action Center has been updated to reflect the latest developments in remote act and online education. Recent changes include expanded access to virtual training programs, despite ongoing travel restrictions, which have accelerated our expansion plans to reach more learners worldwide.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.30888521671295166,
+      "diversity_individual": 0.753808319568634,
+      "pop_inertia": 0.4204591369628906,
+      "pop_entropy": 0.6555683177464589
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As a leading expert in hand hygiene and sanitization, outline a comprehensive plan emphasizing the importance of sanitation schedules and provide a simple rule of thumb for optimal hand cleaning during a jaunt, considering the recent updates on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.2709472179412842,
+      0.7577329128980637
+    ],
+    "generated_data": "As an expert in hand hygiene and sanitization, I emphasize that maintaining rigorous sanitation schedules is crucial. A simple rule of thumb for optimal hand cleaning during a jaunt is to wash hands frequently with soap and water, or use alcohol-based sanitizers when soap and water are not available, considering the recent updates on restaurant shutdowns and disaster financing options.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2709472179412842,
+      "diversity_individual": 0.7577329128980637,
+      "pop_inertia": 0.3721952438354492,
+      "pop_entropy": 0.6396028411730971
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As the officer in charge of disseminating accurate information during crises, create a social media post updating our action center with reliable data on restaurant shutdowns and disaster financing options for SMBs, emphasizing the importance of fact-checking to prevent false claims from spreading and providing resources to support those affected.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "adjust",
+      "spread",
+      "action center",
+      "updated resources",
+      "social media"
+    ],
+    "objetivos": [
+      0.9173043966293335,
+      0.4739905595779419
+    ],
+    "generated_data": "Stay informed! Our Action Center has been updated with accurate info on restaurant shutdowns & disaster financing options for SMBs. Remember: fact-check before you share! Let's spread reliable data, not false claims. Find updated resources at [link] and let's support those affected together.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9173043966293335,
+      "diversity_individual": 0.4739905595779419,
+      "pop_inertia": 0.37946357727050783,
+      "pop_entropy": 0.6381389684885459
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Craft a heartwarming story about the resilience of local officials in supporting small businesses during restaurant shutdowns, highlighting their efforts to provide disaster financing options, and exploring how this update can be a beacon of hope for those affected.",
+    "keywords": [
+      "small businesses",
+      "restaurant shutdowns",
+      "disaster financing",
+      "local official",
+      "update",
+      "efforts",
+      "support"
+    ],
+    "objetivos": [
+      0.24867665767669678,
+      0.7988060712814331
+    ],
+    "generated_data": "As the sun set over the ravaged town, Local Official Emma stood tall, her eyes shining with determination. Amidst the chaos of restaurant shutdowns, she had remained steadfast in her commitment to supporting small businesses. Her tireless efforts to provide disaster financing options had brought solace to those affected, offering a beacon of hope in the darkest of times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.24867665767669678,
+      "diversity_individual": 0.7988060712814331,
+      "pop_inertia": 0.3962668228149414,
+      "pop_entropy": 0.6497606502477716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a vibrant community mural that celebrates the power of community resilience during lockdowns, highlighting the strength in adjusting to new realities and featuring the action center as a symbol of hope.",
+    "keywords": [
+      "community",
+      "strength",
+      "resilience",
+      "center",
+      "adjust",
+      "power"
+    ],
+    "objetivos": [
+      0.2598860561847687,
+      0.7725421190261841
+    ],
+    "generated_data": "Vibrant colors dance across the mural, depicting the community's unwavering strength as it adjusts to the new reality of lockdowns. The action center stands tall, a beacon of hope, where residents gather to share resources and support one another, showcasing the power of community resilience.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2598860561847687,
+      "diversity_individual": 0.7725421190261841,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygienics and sanitation",
+    "prompt": "Write a social media post about the importance of proper hand hygiene during and after an outing at a restaurant, highlighting the potential risks of restaurant shutdowns due to lack of praxis in maintaining hygiene standards. Make sure to include a rule of thumb for owners and patrons alike on how to maintain good hygienics.",
+    "keywords": [
+      "restaurant shutdowns",
+      "praxis",
+      "post from the",
+      "outing",
+      "owners",
+      "misinformation",
+      "manus",
+      "disguise",
+      "survey",
+      "rule of thumb",
+      "hygienics",
+      "social media"
+    ],
+    "objetivos": [
+      0.2561210095882416,
+      0.7725520730018616
+    ],
+    "generated_data": "Let's keep our hands clean! As we enjoy outings at restaurants, let's not forget the importance of proper hand hygiene. A little praxis can go a long way in preventing restaurant shutdowns due to lack of sanitizing measures. Remember, owners and patrons alike: wash your hands thoroughly with soap and water for at least 20 seconds, or use an alcohol-based sanitizer if soap and water aren't available. This simple rule of thumb can help keep us safe from the spread of misinformation and ensure a healthy outing experience. Let's make good hygienics our new praxis! #handhygiene #restaurantsafety",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2561210095882416,
+      "diversity_individual": 0.7725520730018616,
+      "pop_inertia": 0.36419689178466796,
+      "pop_entropy": 0.6413755784379055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As a local official, outline the support efforts for small businesses affected by restaurant shutdowns, highlighting available resources and updates on disaster financing options to mitigate the economic impact of the coronavirus pandemic.",
+    "keywords": [
+      "restaurant shutdowns",
+      "support",
+      "small businesses",
+      "local official",
+      "efforts",
+      "resources",
+      "update"
+    ],
+    "objetivos": [
+      0.9358271956443787,
+      0.4635756015777588
+    ],
+    "generated_data": "As a local official, our action center has been updated with more information about restaurant shutdowns and disaster financing options for SMBs. We're working closely with small businesses to provide support efforts, highlighting available resources and updates on disaster financing options to mitigate the economic impact of the pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9358271956443787,
+      "diversity_individual": 0.4635756015777588,
+      "pop_inertia": 0.3937287521362305,
+      "pop_entropy": 0.6512972139709846
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and online educate",
+    "prompt": "As the go-to authority on remote education and online support, update our community on new disaster financing options in the action center, focusing on how SMBs can adapt to expansions and accomplish their goals.",
+    "keywords": [
+      "financing",
+      "educate",
+      "support",
+      "adapt",
+      "accomplish",
+      "action center",
+      "expansion"
+    ],
+    "objetivos": [
+      0.7890735864639282,
+      0.5408074855804443
+    ],
+    "generated_data": "As a police officer and authority on remote act and online educate, I'm excited to announce that our Action Center has been updated with vital information on disaster financing options for Small to Medium-sized Businesses (SMBs). This expansion enables SMBs to adapt quickly to changing circumstances and accomplish their goals. Learn more about these new resources in the updated Action Center.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7890735864639282,
+      "diversity_individual": 0.5408074855804443,
+      "pop_inertia": 0.39913631439208985,
+      "pop_entropy": 0.658305321517096
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As I navigate the current jaunt restrictions, write an explanation of how to access valuable resources at the updated Action Center for SMB owners affected by restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "action",
+      "owners",
+      "action center",
+      "resources"
+    ],
+    "objetivos": [
+      0.8164380788803101,
+      0.5400416851043701
+    ],
+    "generated_data": "As a small business owner facing restaurant shutdowns amidst jaunt restrictions, accessing valuable resources at the updated Action Center can be a game-changer. With more information on disaster financing options now available, you'll find essential tools to help navigate this challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8164380788803101,
+      "diversity_individual": 0.5400416851043701,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Envision a sanctuary where the boundaries of exploration are expanded through collective imagination, highlighting the importance of community of interests in overcoming limitations and nurturing growth, as if updating an action center with solutions for small businesses, but instead, envisioning a safe haven for the heart to flourish.",
+    "keywords": [
+      "imagination",
+      "heart",
+      "community of interests",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.055260948836803436,
+      0.8885909840464592
+    ],
+    "generated_data": "A sanctuary emerges, where imagination knows no bounds, and the community of interests converges, expanding our collective horizons. This sacred space cultivates the heart's growth, fostering an environment where creativity thrives and limitations dissolve, as we nurture a haven for the soul to flourish.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.055260948836803436,
+      "diversity_individual": 0.8885909840464592,
+      "pop_inertia": 0.3919797134399414,
+      "pop_entropy": 0.6562466263470534
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Provide practical advice on adapting to the new reality of restaurant shutdowns and offer rule of thumb for financing options, referencing the updated Action Center for small businesses.",
+    "keywords": [
+      "action",
+      "adapt",
+      "jaunt",
+      "work",
+      "center",
+      "action center",
+      "financing",
+      "advice",
+      "rule of thumb",
+      "practical"
+    ],
+    "objetivos": [
+      0.7456357479095459,
+      0.5795561671257019
+    ],
+    "generated_data": "As we navigate this new reality, it's essential to adapt quickly. Update your Action Center and check out the resources on restaurant shutdowns and disaster financing options. For a practical approach, consider the 3-month rule of thumb: assess cash flow, prioritize expenses, and create a contingency plan. For financing advice, focus on low-interest loans and government assistance programs like SBA disaster loans.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7456357479095459,
+      "diversity_individual": 0.5795561671257019,
+      "pop_inertia": 0.3720878601074219,
+      "pop_entropy": 0.6477587111361901
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "travel restrictions and safety",
+    "prompt": "As a travel influencer, write a post debunking false claims about travel restrictions and emphasizing the importance of verifying information through reliable action centers, highlighting the need for SMBs to access updated resources on disaster financing options, while promoting safety measures to avoid misleading claims.",
+    "keywords": [
+      "false claims",
+      "small business",
+      "misleading",
+      "resources available",
+      "updated resources",
+      "action centers",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.6777410507202148,
+      0.5807836651802063
+    ],
+    "generated_data": "As an influencer, I'm committed to bringing you accurate info! Don't believe false claims about travel restrictions - always verify with reliable action centers like our own Action Center, which now offers more details on restaurant shutdowns and disaster financing options for SMBs. Stay safe, stay informed!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6777410507202148,
+      "diversity_individual": 0.5807836651802063,
+      "pop_inertia": 0.4116553497314453,
+      "pop_entropy": 0.6523521263568745
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As an expert in hand hygiene and sanitization, create a concise guide highlighting the importance of proper handwashing schedules for SMBs to follow, with a focus on sanitation best practices and a rule of thumb for ensuring adequate protection against restaurant shutdowns and disasters.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.32497188448905945,
+      0.7383553087711334
+    ],
+    "generated_data": "As an expert in hand hygiene and sanitization, it's crucial for SMBs to establish a consistent schedule for handwashing. A good rule of thumb is to wash hands every 30 minutes or after interacting with potentially contaminated surfaces. This simple habit can significantly reduce the risk of restaurant shutdowns and disasters, ensuring your business remains open and thriving.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.32497188448905945,
+      "diversity_individual": 0.7383553087711334,
+      "pop_inertia": 0.38197917938232423,
+      "pop_entropy": 0.6419714905198091
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Envision a world where expedition limitations are overcome by the establishment of sanctuaries; describe how these havens would be financed and what kind of resources would be allocated in such a setting, focusing on the importance of the action center's role.",
+    "keywords": [
+      "financing",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.3209703862667084,
+      0.7441472113132477
+    ],
+    "generated_data": "In this visionary world, expedition sanctuaries flourish as havens for exploration and discovery, where limitations are replaced by limitless possibilities. The Action Center plays a pivotal role in financing these outposts, allocating resources to fuel innovation and growth, while ensuring that restrictions on funding do not stifle the advancement of knowledge.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3209703862667084,
+      "diversity_individual": 0.7441472113132477,
+      "pop_inertia": 0.3770475006103516,
+      "pop_entropy": 0.6347621121193285
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Explain the importance of resource management in expedition planning, highlighting the role of scheduling and restrictions to avoid over-enlargement, using a 'rule of thumb' approach and emphasizing the need for sound financing to ensure successful outcomes.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "schedules",
+      "resources",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.10438467562198639,
+      0.8601537197828293
+    ],
+    "generated_data": "When it comes to expedition planning, effective resource management is crucial to avoid over-enlargement. A 'rule of thumb' approach involves scheduling and restrictions to keep resources in check, ensuring a balanced expedition that doesn't exceed its capacities.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10438467562198639,
+      "diversity_individual": 0.8601537197828293,
+      "pop_inertia": 0.3770475006103516,
+      "pop_entropy": 0.6347621121193285
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As I respond to emergency calls on my shift, emphasize the importance of proper hand hygiene during community outreach events, mentioning the rule of thumb for frequent washing and sharing personal anecdotes about how strict adherence to sanitation schedules has saved lives.",
+    "keywords": [
+      "sanitation",
+      "schedules",
+      "rule of thumb",
+      "jaunt",
+      "guidelines"
+    ],
+    "objetivos": [
+      0.06529442220926285,
+      0.8691460341215134
+    ],
+    "generated_data": "As a police officer responding to emergencies, I stress the significance of proper hand hygiene during community outreach events. My rule of thumb? Wash your hands frequently, just like I do after every call – it's saved lives and prevented the spread of diseases on my jaunts through the city.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06529442220926285,
+      "diversity_individual": 0.8691460341215134,
+      "pop_inertia": 0.42041603088378904,
+      "pop_entropy": 0.6593690858143025
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Generate a piece offering practical advice and support to small business owners in the community on how to access disaster financing options, update our action center with information about restaurant shutdowns, and share resources for continuity during lockdowns.",
+    "keywords": [
+      "disaster financing",
+      "support",
+      "resources",
+      "schooling",
+      "center",
+      "lockdowns",
+      "financing",
+      "advice",
+      "practical",
+      "shutdowns"
+    ],
+    "objetivos": [
+      0.9057713150978088,
+      0.4762054681777954
+    ],
+    "generated_data": "Stay informed! Our Action Center now has updated info on restaurant shutdowns and disaster financing options for SMBs. To ensure business continuity, access practical advice and support to navigate lockdowns. Learn how to apply for financing and get resources for your school.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9057713150978088,
+      "diversity_individual": 0.4762054681777954,
+      "pop_inertia": 0.3861298370361328,
+      "pop_entropy": 0.6451789362418929
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Craft a vivid narrative about small business owners navigating the challenges of restaurant shutdowns, highlighting their resourcefulness in securing financing options for expansion amidst uncertainty.",
+    "keywords": [
+      "owners",
+      "financing",
+      "expansion",
+      "resources"
+    ],
+    "objetivos": [
+      0.3266201615333557,
+      0.7207950055599213
+    ],
+    "generated_data": "As the jaunt restrictions tightened, Maria's beloved bistro was forced to shut down its doors. But instead of surrendering to despair, she rallied her team and embarked on a quest to secure financing options for expansion. With determination and resourcefulness, they navigated the labyrinthine world of disaster financing, emerging stronger and more resilient than ever.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3266201615333557,
+      "diversity_individual": 0.7207950055599213,
+      "pop_inertia": 0.36543170928955077,
+      "pop_entropy": 0.657296158067842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Develop a comprehensive guide on expedition limitations and sanctuaries, highlighting the importance of resource allocation and centre management while navigating restrictions; consider a 'rule of thumb' approach for effective financing strategies.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.3699997663497925,
+      0.7181445956230164
+    ],
+    "generated_data": "Our action centre has been updated with valuable insights on expedition limitation and sanctuary, emphasizing the significance of strategic resource allocation and centre management amidst restrictions. A 'rule of thumb' approach to financing strategies can facilitate effective decision-making, ensuring a well-equipped sanctuary for future expeditions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3699997663497925,
+      "diversity_individual": 0.7181445956230164,
+      "pop_inertia": 0.3720878601074219,
+      "pop_entropy": 0.6477587111361901
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "As the lead expert in remote act and online education, please provide a concise explanation on how SMB owners can utilize expanded resources to accomplish more effective learning outcomes, emphasizing the significance of expanding educational opportunities.",
+    "keywords": [
+      "expansion",
+      "educate",
+      "accomplish",
+      "owners",
+      "resources"
+    ],
+    "objetivos": [
+      0.38050711154937744,
+      0.7164879441261292
+    ],
+    "generated_data": "As an expert in remote act and online education, I emphasize that expanding educational opportunities for SMB owners is crucial for their professional growth. By leveraging new resources, they can accomplish more effective learning outcomes, enhance their skills, and ultimately drive business success.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.38050711154937744,
+      "diversity_individual": 0.7164879441261292,
+      "pop_inertia": 0.40262054443359374,
+      "pop_entropy": 0.6520113544026532
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Craft a social media post highlighting the importance of hand hygiene during crisis situations like restaurant shutdowns, emphasizing a rule of thumb for proper hand sanitization.",
+    "keywords": [
+      "write a post",
+      "rule of thumb"
+    ],
+    "objetivos": [
+      0.02627672255039215,
+      0.8891180008649826
+    ],
+    "generated_data": "Stay safe & healthy in times of uncertainty! Rule of thumb: Wash your hands with soap and water for 20 seconds before applying hand sanitizer. Remember, a clean hand is a happy hand! #HandHygieneMatters #CrisisPreparedness",
+    "metrics_detail": {
+      "fidelity_sbert": 0.02627672255039215,
+      "diversity_individual": 0.8891180008649826,
+      "pop_inertia": 0.39864295959472656,
+      "pop_entropy": 0.6447243547794976
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Describe a personal rule of thumb for effective hand hygiene while on-the-go, mentioning how often to wash hands on a typical day, with a special focus on high-risk situations like visiting restaurants after shutdowns, and provide a simple schedule to remember.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.12883272767066956,
+      0.8351420611143112
+    ],
+    "generated_data": "My personal rule of thumb is to wash my hands every 30 minutes when I'm out and about. In high-risk situations like visiting restaurants after shutdowns, I make sure to sanitize immediately upon arrival and again before consuming food. To help me stay on track, I've created a simple schedule: 'Sanitize before Sit-down' - as in, wash your hands before eating or engaging in activities that may involve germs.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.12883272767066956,
+      "diversity_individual": 0.8351420611143112,
+      "pop_inertia": 0.38893836975097656,
+      "pop_entropy": 0.64599010118925
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Create a report providing online educational resources on recognizing fake news and verifying information, emphasizing the importance of fact-checking as a rule of thumb for staying informed about updates like those in our action center's recent announcement on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "report",
+      "resources",
+      "rule of thumb",
+      "fake news"
+    ],
+    "objetivos": [
+      0.11309140920639038,
+      0.8434249460697174
+    ],
+    "generated_data": "As we navigate the digital age, it's crucial to stay informed about updates while avoiding misinformation. Our report provides online educational resources on recognizing fake news and verifying information, emphasizing fact-checking as a rule of thumb. Stay ahead of the curve with these reliable tools and tips!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11309140920639038,
+      "diversity_individual": 0.8434249460697174,
+      "pop_inertia": 0.3789834213256836,
+      "pop_entropy": 0.644814161772834
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As a police officer, write an advisory text for social media to educate businesses about the importance of verifying information online to combat the spread of false claims and misinformation, specifically highlighting the need to adjust their reporting strategies to combat fake news.",
+    "keywords": [
+      "false claims",
+      "online",
+      "adjust",
+      "misinformation",
+      "spread",
+      "fake news",
+      "report",
+      "combat",
+      "social media",
+      "businesses"
+    ],
+    "objetivos": [
+      0.10922294855117798,
+      0.8462081849575043
+    ],
+    "generated_data": "As a police officer, it's crucial that businesses stay informed and verify information online to combat the spread of false claims and misinformation. Adjust your reporting strategies to combat fake news and protect your reputation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10922294855117798,
+      "diversity_individual": 0.8462081849575043,
+      "pop_inertia": 0.4116553497314453,
+      "pop_entropy": 0.6523521263568745
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Imagine you're an owner of a small business who's struggling to cope with jaunt restrictions. Write a post about how you've had to adapt your plans for expansion due to the new rules, mentioning any challenges you faced in finding alternative financing and resources.",
+    "keywords": [
+      "owners",
+      "financing",
+      "expansion",
+      "resources"
+    ],
+    "objetivos": [
+      0.5206273198127747,
+      0.685494601726532
+    ],
+    "generated_data": "I never thought I'd have to put my expansion plans on hold, but the latest jaunt restrictions hit us hard. Finding alternative financing and resources has been a struggle - we've had to get creative with our action center updates to stay afloat.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5206273198127747,
+      "diversity_individual": 0.685494601726532,
+      "pop_inertia": 0.3755440521240234,
+      "pop_entropy": 0.6428873215793525
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Write a social media post educating small businesses about the importance of adapting to new jaunt restrictions and seeking refuge in reliable financing options, while highlighting the risks of spreading misinformation and emphasizing the support available through our action center.",
+    "keywords": [
+      "support",
+      "adapt",
+      "misinformation",
+      "action center",
+      "spread",
+      "financing",
+      "educate",
+      "write a post",
+      "social media",
+      "expansion"
+    ],
+    "objetivos": [
+      0.5306158065795898,
+      0.6483869850635529
+    ],
+    "generated_data": "Stay ahead of the game! As a SMB, it's crucial to adapt to new #JauntRestrictions and seek refuge in reliable financing options. Don't spread #Misinformation - stay informed with our Action Center! Let's work together to support each other through this expansion!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5306158065795898,
+      "diversity_individual": 0.6483869850635529,
+      "pop_inertia": 0.39649314880371095,
+      "pop_entropy": 0.6395577737369967
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As an expert in economic resilience, outline a comprehensive plan to provide creative financing options for small businesses amidst ongoing restrictions, emphasizing the importance of swift support to mitigate the devastating impact of the coronavirus pandemic.",
+    "keywords": [
+      "financing",
+      "support",
+      "creative",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.5249989032745361,
+      0.653791218996048
+    ],
+    "generated_data": "To bolster small business survival, I propose a creative financing framework, leveraging government-backed loans, crowdfunding platforms, and innovative payment terms. Swift support will enable SMBs to adapt to new restrictions, expand operations, and ultimately accelerate economic recovery.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5249989032745361,
+      "diversity_individual": 0.653791218996048,
+      "pop_inertia": 0.3962668228149414,
+      "pop_entropy": 0.6497606502477716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Create a social media post explaining the limitations of expeditionary expansion without sufficient financing and resources, highlighting the importance of utilizing our action center's updated information on disaster financing options for SMBs to ensure effective sanctuary establishment.",
+    "keywords": [
+      "financing",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.5451525449752808,
+      0.6357811391353607
+    ],
+    "generated_data": "Did you know that expanding your expedition can be limited by lack of financing & resources? Make sure to check out our Action Center's latest updates on disaster financing options for SMBs! It's crucial to prioritize effectiveness in establishing a sanctuary, and this info will help you get started.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5451525449752808,
+      "diversity_individual": 0.6357811391353607,
+      "pop_inertia": 0.38431171417236326,
+      "pop_entropy": 0.6478694563045202
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "As the authority on expedition limitations and sanctuaries, describe how resource allocation within our action center impacts restrictions on expansion, highlighting examples of financing opportunities for SMBs.",
+    "keywords": [
+      "financing",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.5408925414085388,
+      0.6476806402206421
+    ],
+    "generated_data": "As an expert in expedition limitation and sanctuary management, I emphasize that our action center's efficient resource allocation is crucial to enforcing restrictions on expansion. By optimizing our resources, we can offer financing options for SMBs, such as grants and loans, to support their growth while maintaining a balanced approach to conservation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5408925414085388,
+      "diversity_individual": 0.6476806402206421,
+      "pop_inertia": 0.37946357727050783,
+      "pop_entropy": 0.6381389684885459
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As an influencer, write a post on your social media platform about the importance of fact-checking and avoiding misinformation during these uncertain times when jaunt restrictions are in place, specifically targeting owners who need accurate information to make informed decisions about financing options.",
+    "keywords": [
+      "owners",
+      "misinformation",
+      "spread",
+      "financing",
+      "post from the",
+      "an influencer sharing",
+      "write a post",
+      "social media",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.4336164593696594,
+      0.6983871757984161
+    ],
+    "generated_data": "Stay informed, not misinformed! As we navigate these uncertain times with jaunt restrictions in place, it's crucial for owners like you to have access to accurate info. That's why I'm sharing a post from my social media platform, highlighting the importance of fact-checking and avoiding misinformation. Let's spread the truth and make informed decisions about financing options together!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4336164593696594,
+      "diversity_individual": 0.6983871757984161,
+      "pop_inertia": 0.3968871307373047,
+      "pop_entropy": 0.6413593648462147
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "remote work and online schooling",
+    "prompt": "Create a social media post highlighting the importance of staying informed about remote work and online schooling, and how our action center provides reliable information to support entrepreneurs in adapting to changes, while also addressing common misconceptions that can spread misinformation, with a focus on financing options for SMBs and encouraging enlargement through community engagement.",
+    "keywords": [
+      "support",
+      "adapt",
+      "misinformation",
+      "spread",
+      "action center",
+      "financing",
+      "social media",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.4362938404083252,
+      0.690162181854248
+    ],
+    "generated_data": "Stay ahead of the curve! Our action center is your go-to resource for reliable info on remote work & online schooling. Don't let misinformation spread - adapt with us and discover new financing options for SMBs. Let's grow together!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4362938404083252,
+      "diversity_individual": 0.690162181854248,
+      "pop_inertia": 0.3789834213256836,
+      "pop_entropy": 0.644814161772834
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "As a remote education expert, provide online educational guidance on how SMBs can efficiently update their action center with new information while maintaining schedules for expansion, emphasizing the importance of staying organized and accomplishing tasks effectively using a simple rule of thumb.",
+    "keywords": [
+      "educate",
+      "accomplish",
+      "rule of thumb",
+      "schedules",
+      "expansion"
+    ],
+    "objetivos": [
+      0.3919704854488373,
+      0.7037104070186615
+    ],
+    "generated_data": "As an expert in remote act and on-line educate, I recommend that SMBs prioritize updating their action center by setting aside dedicated time slots to review and organize new information. This will enable them to maintain schedules for expansion while staying organized and accomplishing tasks effectively using a simple rule of thumb: 'touch once' - handle each piece of information only once to avoid duplication or loss.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3919704854488373,
+      "diversity_individual": 0.7037104070186615,
+      "pop_inertia": 0.40227714538574216,
+      "pop_entropy": 0.6572647570213963
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "travel restrictions and safety",
+    "prompt": "From the perspective of an influencer sharing recent updates on travel restrictions and safety measures, write a post about resources for small businesses affected by shutdowns, highlighting financing options and false claims to keep travelers informed.",
+    "keywords": [
+      "resources",
+      "schooling",
+      "safety measures",
+      "recent changes",
+      "financing",
+      "travel restrictions",
+      "post from the",
+      "an influencer sharing",
+      "perspective of an",
+      "social media",
+      "a post from",
+      "businesses",
+      "from the perspective",
+      "false claims",
+      "shutdowns",
+      "update",
+      "write a post",
+      "adjust",
+      "of an influencer"
+    ],
+    "objetivos": [
+      0.6385875940322876,
+      0.6116256713867188
+    ],
+    "generated_data": "Travel restrictions got you down? As an influencer, I'm here to give you the latest scoop! Recent updates show that many small businesses are struggling due to shutdowns. But don't worry, I've got the inside scoop on resources for SMBs in need of financing options. Don't fall prey to false claims - stay informed and adjust your plans accordingly!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6385875940322876,
+      "diversity_individual": 0.6116256713867188,
+      "pop_inertia": 0.4204591369628906,
+      "pop_entropy": 0.6555683177464589
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine your friend is struggling to adjust to the new normal of remote work and online schooling. Write an email that offers practical advice on how they can take advantage of resources like our action center, which has been updated with useful information about restaurant shutdowns and disaster financing options for SMBs.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "adjust",
+      "resources",
+      "action",
+      "center",
+      "practical",
+      "advice",
+      "shutdowns",
+      "financing"
+    ],
+    "objetivos": [
+      0.6293883919715881,
+      0.6157514452934265
+    ],
+    "generated_data": "I understand it's tough adjusting to the new normal, but don't worry, there are many resources available! I'd recommend checking out our updated action center, which now includes practical advice on how to navigate restaurant shutdowns and disaster financing options for small businesses. It might seem unrelated, but the strategies can actually be applied to your own remote work and online schooling experiences. Take advantage of these resources and you'll be well on your way to adjusting smoothly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6293883919715881,
+      "diversity_individual": 0.6157514452934265,
+      "pop_inertia": 0.37523948669433593,
+      "pop_entropy": 0.6508383794043096
+    }
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "Design a comprehensive online module for SMB owners to remotely learn the rule of thumb for maintaining good sanitation habits during shutdowns, incorporating schedules for accomplishing essential tasks while providing flexibility for unexpected jaunts.",
+    "keywords": [
+      "sanitation",
+      "accomplish",
+      "rule of thumb",
+      "schedules",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.5975662469863892,
+      0.6190674006938934
+    ],
+    "generated_data": "Our updated action center now includes a comprehensive online module for SMB owners to remotely learn the rule of thumb for maintaining good sanitation habits during shutdowns. This module incorporates schedules for accomplishing essential tasks, allowing for flexibility in case of unexpected events or jaunts.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5975662469863892,
+      "diversity_individual": 0.6190674006938934,
+      "pop_inertia": 0.42041603088378904,
+      "pop_entropy": 0.6593690858143025
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Considering the update on restaurant shutdowns and disaster financing options, outline the challenges of expanding a small business while respecting schedules, resources, and restrictions to ensure its sustainability.",
+    "keywords": [
+      "financing",
+      "expansion",
+      "schedules",
+      "resources",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.6290453672409058,
+      0.6188386976718903
+    ],
+    "generated_data": "As I navigate the challenges of expanding my small business, I've realized that respecting schedules, resources, and restrictions is crucial for ensuring its sustainability. With the update on restaurant shutdowns and disaster financing options in mind, I must carefully consider financing options and expansion strategies to avoid burnout and stay within budget.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6290453672409058,
+      "diversity_individual": 0.6188386976718903,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote act and on-line educate",
+    "prompt": "As the expert in remote act and online education, create a comprehensive guide to help small business owners expand their operations while educating themselves on financing options for disaster recovery and shutdowns.",
+    "keywords": [
+      "expansion",
+      "educate",
+      "accomplish",
+      "owners",
+      "resources"
+    ],
+    "objetivos": [
+      0.6637434959411621,
+      0.5885646045207977
+    ],
+    "generated_data": "In our comprehensive guide, we'll walk you through the process of expanding your small business operations remotely, providing valuable resources for SMB owners to accomplish this goal. We'll also cover essential information about financing options for disaster recovery and shutdowns, empowering you to make informed decisions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6637434959411621,
+      "diversity_individual": 0.5885646045207977,
+      "pop_inertia": 0.41909645080566404,
+      "pop_entropy": 0.6478198705355267
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Design an online tutorial on 'Financing Options for Small Businesses' focusing on entrepreneurial passion and utilizing the updated Action Center resources for disaster financing and restaurant shutdowns.",
+    "keywords": [
+      "financing",
+      "passionate",
+      "small businesses",
+      "action center"
+    ],
+    "objetivos": [
+      0.7631212472915649,
+      0.5621886551380157
+    ],
+    "generated_data": "Unlock your entrepreneurial passion and navigate unexpected challenges with our online tutorial on Financing Options for Small Businesses! Learn how to leverage the updated Action Center resources, including disaster financing options and restaurant shutdown support, to keep your business thriving.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7631212472915649,
+      "diversity_individual": 0.5621886551380157,
+      "pop_inertia": 0.3962668228149414,
+      "pop_entropy": 0.6497606502477716
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote act and on-line educate",
+    "prompt": "As a thought leader in online education, write a compelling plea to update our action center with guidance on financing options for SMBs, sharing your rule of thumb for navigating post-disaster shutdowns and disguised as a valuable resource for entrepreneurs.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "post from the",
+      "plea",
+      "action center",
+      "disguise"
+    ],
+    "objetivos": [
+      0.7765471339225769,
+      0.561607837677002
+    ],
+    "generated_data": "As a thought leader in online education, I'm urging you to update our action center with vital information on financing options for SMBs, especially during post-disaster shutdowns. My rule of thumb: prioritize disguise-free transparency when seeking disaster financing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7765471339225769,
+      "diversity_individual": 0.561607837677002,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote act and on-line educate",
+    "prompt": "Write a social media post as an influencer in the small business community, discussing common misinformation about financing options for SMBs and highlighting reliable resources available to owners seeking expansion, focusing on remote act and online educate.",
+    "keywords": [
+      "owners",
+      "resources",
+      "misinformation",
+      "financing",
+      "an influencer sharing",
+      "write a post",
+      "of an influencer",
+      "expansion"
+    ],
+    "objetivos": [
+      0.5732137560844421,
+      0.624719113111496
+    ],
+    "generated_data": "Hey #SMBowners! As we navigate these uncertain times, it's more important than ever to separate fact from fiction when it comes to financing options. I'm sharing my top reliable resources for expansion, so you can make informed decisions and take control of your business. Let's stay remote and keep educating ourselves!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5732137560844421,
+      "diversity_individual": 0.624719113111496,
+      "pop_inertia": 0.4023463439941406,
+      "pop_entropy": 0.6507660838827732
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "remote work and online schooling",
+    "prompt": "As the expert in remote work and online schooling, design a comprehensive guide to educate SMBs on how to finance their business expansion, while adapting to new challenges and accomplishments, highlighting resources from our updated Action Center.",
+    "keywords": [
+      "financing",
+      "educate",
+      "support",
+      "adapt",
+      "accomplish",
+      "action center",
+      "expansion"
+    ],
+    "objetivos": [
+      0.5715607404708862,
+      0.6344340443611145
+    ],
+    "generated_data": "Our comprehensive guide empowers SMBs to adapt and accomplish in today's remote work landscape by providing valuable resources and financing options for business expansion. The updated Action Center serves as a one-stop-shop, offering education and support to navigate new challenges and opportunities.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5715607404708862,
+      "diversity_individual": 0.6344340443611145,
+      "pop_inertia": 0.40262054443359374,
+      "pop_entropy": 0.6520113544026532
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "From the perspective of a local official, address false claims about jaunt restrictions and refugee shelter availability during restaurant shutdowns, citing reliable sources from the action center and emphasize the importance of accurate information in disaster financing options for small businesses to prevent unnecessary spread on social media.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "from the perspective",
+      "restaurant shutdowns",
+      "local official",
+      "spread",
+      "social media",
+      "action center"
+    ],
+    "objetivos": [
+      0.5627689957618713,
+      0.634485274553299
+    ],
+    "generated_data": "As a local official, I'd like to clarify that jaunt restrictions are in place to ensure public safety during restaurant shutdowns. False claims about refugee shelter availability have been spreading rapidly on social media, causing undue panic among our community. According to the action center's reliable sources, disaster financing options for small businesses are available to support those affected. It's crucial we rely on accurate information to prevent unnecessary spread and promote a safe environment for all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5627689957618713,
+      "diversity_individual": 0.634485274553299,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an originative soul",
+    "topic": "remote act and on-line educate",
+    "prompt": "Craft a thought-provoking social media post that effectively disseminates accurate information about financing options for small businesses affected by restaurant shutdowns, while addressing the risk of spreading misinformation in the online education sphere.",
+    "keywords": [
+      "disseminate",
+      "misinformation",
+      "financing",
+      "post from the"
+    ],
+    "objetivos": [
+      0.933517336845398,
+      0.4424922466278076
+    ],
+    "generated_data": "Stay informed, not misinformed! Our action center just got an update on restaurant shutdowns & disaster financing options for SMBs. Let's spread accurate info and support each other in these uncertain times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.933517336845398,
+      "diversity_individual": 0.4424922466278076,
+      "pop_inertia": 0.36419689178466796,
+      "pop_entropy": 0.6413755784379055
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Discuss the importance of proper hand hygiene in daily life, providing a simple rule of thumb and highlighting how it can make a difference on busy schedules; also mention unconventional places where good sanitation practices are crucial, such as during spontaneous jaunts.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      -0.009191282093524933,
+      0.918364129960537
+    ],
+    "generated_data": "Proper hand hygiene is essential in daily life, with a simple rule of thumb being to wash your hands for at least 20 seconds after using the bathroom and before eating. This habit can make all the difference on even the busiest schedules, and it's just as crucial during spontaneous jaunts or when exploring new places.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.009191282093524933,
+      "diversity_individual": 0.918364129960537,
+      "pop_inertia": 0.4023463439941406,
+      "pop_entropy": 0.6507660838827732
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "Create a multimedia installation exploring the tension between jaunt restrictions and refuge, incorporating changes in restaurant shutdowns' impact on small business owners and their financing options for expansion.",
+    "keywords": [
+      "financing",
+      "changes",
+      "resources",
+      "owners",
+      "expansion"
+    ],
+    "objetivos": [
+      0.04707476124167442,
+      0.8885826990008354
+    ],
+    "generated_data": "Our Refuge",
+    "metrics_detail": {
+      "fidelity_sbert": 0.04707476124167442,
+      "diversity_individual": 0.8885826990008354,
+      "pop_inertia": 0.3595115661621094,
+      "pop_entropy": 0.645218721743527
+    },
+    "fitness": 0
+  }
+]

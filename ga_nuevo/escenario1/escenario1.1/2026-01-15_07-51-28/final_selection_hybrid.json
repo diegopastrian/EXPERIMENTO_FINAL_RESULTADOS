@@ -1,0 +1,130 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Brother, tell me about the dire situation in Italy where COVID-19 cases have skyrocketed - describe how their government is handling this crisis, highlighting any risks or failures in testing and tracing.",
+    "keywords": [
+      "italy",
+      "first",
+      "brother describe how",
+      "dire",
+      "government",
+      "risk",
+      "visit"
+    ],
+    "objetivos": [
+      0.9256293177604675,
+      0.45114850997924805
+    ],
+    "generated_data": "Brother, Italy's case count has gone through the roof! First few cases came on 31st January, now they're top of the death list due to corona virus cases booming very fast. Medical facility is also not good in south east Asia and your neighbor has worst conditions - government needs to be very careful, the risk is dire.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9256293177604675,
+      "diversity_individual": 0.45114850997924805,
+      "pop_inertia": 0.34956851959228513,
+      "pop_entropy": 0.6766962608361093
+    },
+    "fitness": 0,
+    "topsis_score": 0.8892185108938977
+  },
+  {
+    "role": "an authority strategy",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a strategic plan to mitigate the impact of corona virus pandemic on remote work and online schooling in South East Asia, focusing on inoculation schemes that ensure continuity and stability amidst uncertainty.",
+    "keywords": [
+      "scheme",
+      "south east asia",
+      "uncertainty",
+      "inoculation"
+    ],
+    "objetivos": [
+      0.2377469837665558,
+      0.773347020149231
+    ],
+    "generated_data": "To mitigate the corona virus pandemic's impact on remote work and online schooling in South East Asia, we propose an inoculation scheme that ensures continuity and stability amid uncertainty. The strategy involves implementing robust virtual infrastructure, leveraging cloud-based solutions to facilitate seamless collaboration, and developing flexible learning modules that cater to diverse needs, thereby minimizing disruptions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2377469837665558,
+      "diversity_individual": 0.773347020149231,
+      "pop_inertia": 0.3579301071166992,
+      "pop_entropy": 0.6771680009618881
+    },
+    "fitness": 0,
+    "topsis_score": 0.11522608195302902
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist, create a vivid scene depicting the chaos of traveling during the COVID-19 pandemic in South East Asia, highlighting the challenges of testing and tracing amidst rising corona virus cases and tense government measures.",
+    "keywords": [
+      "travel",
+      "corona virus",
+      "south east asia",
+      "visit",
+      "tension"
+    ],
+    "objetivos": [
+      0.35750389099121094,
+      0.6765411496162415
+    ],
+    "generated_data": "A crowded airport terminal in South East Asia, once a hub of excitement and travel, now resembled a war zone as passengers scrambled to reach their flights. Amidst the chaos, a sense of tension hung in the air like a thick fog, as the corona virus cases continued to surge. Medical teams in hazmat suits worked tirelessly to test and trace, but it seemed like an uphill battle against the tide of travel, as planes took off one by one, carrying passengers to destinations unknown.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35750389099121094,
+      "diversity_individual": 0.6765411496162415,
+      "pop_inertia": 0.346563720703125,
+      "pop_entropy": 0.6725872604591747
+    },
+    "fitness": 0,
+    "topsis_score": 0.18987788932960323
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a visual artist, create an image that highlights the dangers of misinformation about COVID-19, addressing concerns around travel and the global context, with a focus on the rapid spread of cases in Italy and the need for accurate reporting.",
+    "keywords": [
+      "address",
+      "travel",
+      "global context"
+    ],
+    "objetivos": [
+      0.2766937017440796,
+      0.7588147670030594
+    ],
+    "generated_data": "A distorted mirror reflects a world where facts are twisted. In Italy's reflection, a ticking clock chases 31st January's case count, while a red 'X' marks the spot where misinformation spreads like wildfire. As travelers navigate global chaos, it's crucial to shatter the lens of deceit and prioritize accurate reporting.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2766937017440796,
+      "diversity_individual": 0.7588147670030594,
+      "pop_inertia": 0.3946979522705078,
+      "pop_entropy": 0.6896617112290571
+    },
+    "fitness": 0,
+    "topsis_score": 0.12640115267376276
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Design a plan to mitigate the spread of corona virus in south east asia by propagating a responsible inoculation scheme that accounts for existing medical conditions and potential risk factors, with a focus on effective testing and tracing methods.",
+    "keywords": [
+      "propagate",
+      "scheme",
+      "cases",
+      "risk",
+      "medical conditions",
+      "inoculation",
+      "corona virus",
+      "south east asia",
+      "visit"
+    ],
+    "objetivos": [
+      0.5656287670135498,
+      0.5943826735019684
+    ],
+    "generated_data": "To mitigate the spread of corona virus in South East Asia, we must propagate a responsible inoculation scheme considering existing medical conditions and potential risk factors. Our plan involves incentivizing timely inoculation, increasing access to testing facilities, and implementing efficient tracing methods to identify and isolate cases quickly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5656287670135498,
+      "diversity_individual": 0.5943826735019684,
+      "pop_inertia": 0.38173057556152346,
+      "pop_entropy": 0.6803289253659542
+    },
+    "fitness": 0,
+    "topsis_score": 0.46465950463961947
+  }
+]

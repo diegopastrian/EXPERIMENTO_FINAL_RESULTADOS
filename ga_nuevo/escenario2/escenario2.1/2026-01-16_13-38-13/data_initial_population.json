@@ -1,0 +1,2047 @@
+[
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Paint a vivid portrait of the mental toll the COVID-19 pandemic's economic shockwaves have on creative minds, drawing inspiration from your own struggles with depression.",
+    "keywords": [
+      "mental",
+      "toll",
+      "covid 19",
+      "pandemic",
+      "economic",
+      "shockwaves",
+      "creative",
+      "minds",
+      "struggles",
+      "depression"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write a empathetic guideline on mask-wearing from the perspective of a seasoned police officer, acknowledging the mental health strain of quarantine and the overwhelming information flood.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "quarantine",
+      "mental",
+      "health",
+      "strain",
+      "information",
+      "flood",
+      "perspective",
+      "officer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Reflect on the personal struggles faced by individuals during quarantine, acknowledging the challenges of maintaining mental health and routines while navigating social media. Offer words of reassurance and guidance for coping with anxiety and staying focused on COVID-19 prevention measures.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "quarantine",
+      "mental health",
+      "social media",
+      "anxiety",
+      "staying focused",
+      "guidance",
+      "reassurance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Envision a vibrant mural on a city wall. From the perspective of a visual artist, write a thought-provoking piece that captures the emotional toll of COVID-19's impact on mental health, using your art as a form of catharsis.",
+    "keywords": [
+      "mental health",
+      "catharsis",
+      "emotional toll",
+      "envision a vibrant",
+      "a vibrant mural",
+      "vibrant mural on",
+      "mural on a",
+      "on a city",
+      "a city wall",
+      "city wall from",
+      "wall from the",
+      "from the perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Draft a raw, emotional journal entry about COVID-19 testing and tracing from your perspective as someone struggling with depression during quarantine.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "quarantine",
+      "depression",
+      "struggling",
+      "journal",
+      "entry"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Develop a comprehensive guide for individuals experiencing increased anxiety and depression during the quarantine, drawing from organizational expertise in mental health support.",
+    "keywords": [
+      "quarantine",
+      "anxiety",
+      "depression",
+      "mental health",
+      "support",
+      "individuals",
+      "guide",
+      "comprehensive"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "From the perspective of a public figure, draft a compassionate yet clear message on mask-wearing guidelines amidst pandemic-related anxiety and mental health concerns.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "pandemic",
+      "anxiety",
+      "mental",
+      "health",
+      "concerns",
+      "compassionate",
+      "clear",
+      "message"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write a raw, honest reflection on how the COVID-19 pandemic has affected your mental health as an individual living through it, highlighting the personal struggles and frustrations with staying connected yet maintaining boundaries in the digital age.",
+    "keywords": [
+      "covid 19",
+      "mental health",
+      "pandemic",
+      "digital age",
+      "staying connected",
+      "maintaining boundaries",
+      "personal struggles",
+      "frustrations"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write from the perspective of a normal person struggling with depression, detailing your frustration with people spreading misinformation and fake news about COVID-19 during quarantine.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "quarantine",
+      "depression",
+      "frustration",
+      "people spreading",
+      "struggling"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "social distancing practices",
+    "prompt": "From the perspective of a frontline healthcare worker, draft a reflective piece on the psychological impact of social distancing measures during the pandemic, incorporating personal anecdotes and professional insights.",
+    "keywords": [
+      "social distancing",
+      "pandemic",
+      "healthcare worker",
+      "psychological impact",
+      "personal anecdotes",
+      "professional insights",
+      "frontline",
+      "measures",
+      "reflective piece"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a relatable post from your perspective as someone who's struggled with mental health during the pandemic, sharing how COVID-19 testing and tracing affects your daily life.",
+    "keywords": [
+      "covid",
+      "testing",
+      "tracing",
+      "mental",
+      "health",
+      "pandemic",
+      "daily",
+      "life",
+      "struggled",
+      "relatable",
+      "post"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a heartfelt public health advisory addressing concerns about mental well-being during the COVID-19 pandemic, sharing personal experience with depression and quarantine-induced anxiety.",
+    "keywords": [
+      "mental",
+      "covid 19",
+      "pandemic",
+      "quarantine",
+      "anxiety",
+      "depression",
+      "public",
+      "health",
+      "advisory"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mask wearing guidelines",
+    "prompt": "Develop comprehensive mask-wearing guidelines for a post-quarantine world, considering the anxiety and stress experienced by individuals like yourself during isolation. Focus on promoting responsible behavior without exacerbating existing mental health concerns.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "post quarantine",
+      "anxiety",
+      "stress",
+      "isolation",
+      "responsible",
+      "behavior",
+      "mental",
+      "health"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Craft a heartfelt appeal to fellow citizens, acknowledging the emotional toll of quarantine and social distancing measures while emphasizing the importance of collective responsibility in preventing the spread of COVID-19.",
+    "keywords": [
+      "quarantine",
+      "social distancing",
+      "covid 19",
+      "measures",
+      "collective responsibility",
+      "emotional toll",
+      "spread",
+      "citizens",
+      "responsibility",
+      "importance",
+      "acknowledging"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "social distancing practices",
+    "prompt": "From the trenches of a hospital, write a reflection on how to balance patient care and personal mental health during this pandemic, while maintaining social distancing practices that are increasingly isolating.",
+    "keywords": [
+      "social distancing",
+      "patient care",
+      "mental health",
+      "pandemic",
+      "hospital",
+      "reflection",
+      "balance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Write from your perspective about how you're coping with the mental strain of lockdown, sharing your honest feelings and experiences.",
+    "keywords": [
+      "mental strain",
+      "lockdown",
+      "coping",
+      "honest feelings",
+      "experiences",
+      "perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "Openly share your personal experience with the challenges of quarantine, highlighting how it's affected your mental health and daily routine. Discuss the difficulties you face in maintaining your sense of security and normalcy while dealing with constant updates on COVID-19 travel restrictions.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "daily routine",
+      "security",
+      "normalcy",
+      "covid 19",
+      "travel restrictions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe the challenges of balancing remote work with personal well-being during quarantine, from the perspective of a first responder struggling with depression and anxiety.",
+    "keywords": [
+      "remote work",
+      "personal well being",
+      "quarantine",
+      "first responder",
+      "depression",
+      "anxiety"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From a personal perspective, explore the emotional toll of quarantine on mental health and how it affects daily life, highlighting the challenges of maintaining routine while experiencing increased anxiety. Consider drawing parallels between individual struggles and the importance of hospital preparedness during times of crisis.",
+    "keywords": [
+      "mental",
+      "health",
+      "quarantine",
+      "anxiety",
+      "routine",
+      "crisis",
+      "preparedness",
+      "hospital",
+      "times"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From your personal experience, describe what you think hospitals should do differently to prepare for a surge in COVID-19 cases considering the emotional toll it takes on patients and staff.",
+    "keywords": [
+      "hospitals",
+      "covid 19",
+      "emotional toll",
+      "patients",
+      "staff",
+      "surge",
+      "cases",
+      "toll",
+      "prepare",
+      "differently"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From the perspective of a mental health expert, draft a concise guide highlighting essential COVID-19 prevention measures for individuals experiencing increased anxiety and depression during quarantine, acknowledging the struggles with routine disruption and social media avoidance.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "anxiety",
+      "depression",
+      "quarantine",
+      "routine",
+      "disruption",
+      "social",
+      "media",
+      "avoidance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a public health advisory emphasizing the importance of mental well-being during quarantine, addressing common anxieties and offering coping strategies.",
+    "keywords": [
+      "mental",
+      "quarantine",
+      "anxieties",
+      "coping",
+      "strategies",
+      "public",
+      "health",
+      "advisory",
+      "importance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflecting on the unprecedented measures taken to combat COVID-19, provide a sober assessment of its far-reaching economic consequences and potential long-term effects.",
+    "keywords": [
+      "economic",
+      "consequences",
+      "covid 19",
+      "measures",
+      "assess",
+      "long term",
+      "effects",
+      "unprecedented",
+      "far reaching"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a reassuring public health advisory on COVID-19, acknowledging the emotional toll of quarantine measures while emphasizing the importance of continued precautions.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "quarantine",
+      "measures",
+      "precautions",
+      "continued",
+      "importance",
+      "emotional",
+      "toll"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "remote work and online schooling",
+    "prompt": "Write a reflective journal entry on managing mental health during quarantine, sharing personal struggles with depression and anxiety while working remotely as a healthcare professional, considering the impact of social isolation on daily routine and responsibilities.",
+    "keywords": [
+      "mental health",
+      "quarantine",
+      "healthcare professional",
+      "depression",
+      "anxiety",
+      "social isolation",
+      "daily routine",
+      "responsibilities"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Write a concise public health advisory statement that acknowledges the impact of quarantine measures on mental health, from the perspective of a reputable healthcare organization.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "quarantine",
+      "mental",
+      "organization",
+      "reputable",
+      "healthcare"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Reflecting on the challenges of enforcing social distancing, consider how proper hand hygiene and sanitization practices can make a difference in curbing the spread of COVID-19, just as they would help calm my own anxiety during this quarantine.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "proper",
+      "practices",
+      "covid 19",
+      "social distancing",
+      "quarantine",
+      "anxiety"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Write a personal reflection on the impact of quarantine measures on mental health, drawing from your experiences as a healthcare worker and empathizing with individuals struggling to cope with isolation.",
+    "keywords": [
+      "mental",
+      "health",
+      "quarantine",
+      "isolation",
+      "reflection"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Reflecting on your experience as a frontline healthcare worker during this quarantine, write a personal account of how it has affected you and the importance of community resilience in times of crisis.",
+    "keywords": [
+      "community resilience",
+      "frontline healthcare",
+      "quarantine",
+      "personal account",
+      "times of crisis"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider the unprecedented effects of quarantine on mental health. Craft a compassionate yet practical response to address concerns about remote work, online schooling, and digital life during this pandemic era.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "mental health",
+      "quarantine",
+      "pandemic era",
+      "digital life"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider a response from an organization, empathetically acknowledging the struggles of remote work and online schooling during quarantine, and offer support to students and employees.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "quarantine",
+      "support",
+      "students",
+      "employees",
+      "struggles"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "travel restrictions and safety",
+    "prompt": "Consider the emotional toll of prolonged isolation on citizens, reflecting on your own experiences, and draft a compassionate address to the nation about travel restrictions and their impact on mental health during this pandemic.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "isolation",
+      "mental health",
+      "pandemic",
+      "citizens",
+      "nation",
+      "compassionate",
+      "address"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Imagine a dystopian art piece depicting a hospital overrun with COVID-19 patients, where medical professionals are fighting to keep their heads above water. Describe the scene in vivid detail.",
+    "keywords": [
+      "covid 19",
+      "hospital",
+      "medical",
+      "professionals",
+      "overrun",
+      "dystopian",
+      "art piece",
+      "patients",
+      "vivid detail"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Craft an empathetic statement acknowledging the mental health impact of COVID-19 lockdowns on individuals, highlighting the importance of supporting communities through this crisis.",
+    "keywords": [
+      "mental health",
+      "covid 19 lockdowns",
+      "individuals",
+      "supporting communities",
+      "crisis",
+      "empathetic statement"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write from the perspective of someone who's struggled with depression during quarantine, reflecting on their anxious thoughts about hospital preparedness for COVID-19 as they navigate social media chaos.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "quarantine",
+      "depression",
+      "anxious thoughts",
+      "social media",
+      "reflecting"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write from the perspective of a person struggling with mental health during quarantine, reflecting on how travel restrictions affect daily life and personal well-being.",
+    "keywords": [
+      "travel",
+      "restrictions",
+      "quarantine",
+      "mental",
+      "health",
+      "daily",
+      "life",
+      "personal"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Reflect on your experiences with COVID-19 misinformation, drawing from personal struggles during quarantine. Consider how to effectively combat this issue, advocating for fact-based reporting.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "quarantine",
+      "fact based",
+      "reporting"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From the perspective of a mental health expert, draft a comprehensive guide on maintaining emotional well-being during the pandemic, emphasizing coping mechanisms and strategies to mitigate quarantine-induced stress and anxiety.",
+    "keywords": [
+      "mental",
+      "health",
+      "emotional",
+      "coping",
+      "mechanisms",
+      "quarantine",
+      "stress",
+      "anxiety",
+      "pandemic",
+      "guide"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "From a creative's perspective, craft a piece that explores the frustration of navigating misinformation amidst the chaos of quarantine, inspired by your own experiences with depression and anxiety.",
+    "keywords": [
+      "misinformation",
+      "quarantine",
+      "anxiety",
+      "depression",
+      "chaos",
+      "frustration",
+      "navigating",
+      "experiences"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the economic impact of the COVID-19 pandemic from a mental health perspective, discussing how social distancing measures affect daily routines and job security.",
+    "keywords": [
+      "economic impact",
+      "covid 19",
+      "mental health",
+      "social distancing",
+      "daily routines",
+      "job security",
+      "pandemic",
+      "security"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a sarcastic reflection on social distancing from the perspective of someone struggling with depression during quarantine, drawing parallels between the two.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "depression",
+      "reflection",
+      "sarcastic",
+      "parallel"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "social distancing practices",
+    "prompt": "From the perspective of a mental health organization, consider crafting a public service announcement highlighting the emotional toll of social distancing during quarantine and offer coping strategies for individuals struggling with increased anxiety.",
+    "keywords": [
+      "social distancing",
+      "mental health",
+      "quarantine",
+      "anxiety",
+      "coping strategies",
+      "public service announcement",
+      "emotional toll"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Reflect on your personal experience with quarantine and social isolation, acknowledging its impact on mental health. Draw parallels between individual struggles and the need for effective COVID-19 prevention measures to alleviate collective anxiety.",
+    "keywords": [
+      "quarantine",
+      "social isolation",
+      "mental health",
+      "covid 19 prevention",
+      "anxiety",
+      "individual struggles",
+      "collective anxiety"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Openly share your personal experience on how maintaining good hand hygiene during this quarantine has helped you cope with depression, anxiety, and social media stress, as if writing a heartfelt blog post.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "quarantine",
+      "good",
+      "anxiety",
+      "depression",
+      "social",
+      "media",
+      "stress"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "From a personal experience, draft a reflection on how the ongoing pandemic has affected you and what it's made you think about hospital preparedness for COVID-19.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "pandemic",
+      "experience",
+      "reflection",
+      "affected"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "social distancing practices",
+    "prompt": "From the perspective of a public figure, draft a heartfelt message highlighting the challenges of practicing social distancing during quarantine while managing mental health.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "mental health",
+      "public figure",
+      "heartfelt message",
+      "challenges",
+      "practicing",
+      "managing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Develop a public service announcement from the perspective of a mental health support organization, acknowledging the struggles people may face during the pandemic and emphasizing the importance of taking care of one's well-being while staying informed about COVID-19 prevention measures.",
+    "keywords": [
+      "mental",
+      "health",
+      "support",
+      "pandemic",
+      "prevention",
+      "measures",
+      "covid 19",
+      "struggles",
+      "informed",
+      "care",
+      "organization"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Draft a post detailing your concerns about hand hygiene during the pandemic, reflecting on how you've seen it impact people's daily lives.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "pandemic",
+      "concerns",
+      "daily",
+      "lives",
+      "impact",
+      "reflecting",
+      "people"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "social distancing practices",
+    "prompt": "Address the widespread mental health concerns caused by quarantine measures, offering guidance on maintaining emotional well-being during this challenging period.",
+    "keywords": [
+      "mental",
+      "health",
+      "concerns",
+      "quarantine",
+      "measures",
+      "emotional"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Consider a nation in crisis, where mental health concerns are rising due to pandemic-related isolation. Offer words of comfort and reassurance while emphasizing the importance of hand hygiene and sanitization practices.",
+    "keywords": [
+      "hand hygiene",
+      "sanitization",
+      "mental health",
+      "pandemic",
+      "isolation",
+      "comfort",
+      "reassurance",
+      "crisis",
+      "nation",
+      "practices"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Imagine a world where creative expression is freedom from the confines of quarantine. Write a vivid depiction of your inner struggles with depression and anxiety, pouring emotions onto canvas as a cathartic release.",
+    "keywords": [
+      "quarantine",
+      "depression",
+      "anxiety",
+      "creative",
+      "expression",
+      "freedom",
+      "inner",
+      "struggles",
+      "cathartic",
+      "release"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Develop a crisis communication plan for individuals in isolation, addressing concerns around mental health and social media anxiety during unprecedented lockdowns.",
+    "keywords": [
+      "crisis",
+      "communication",
+      "plan",
+      "isolation",
+      "mental",
+      "health",
+      "social",
+      "media",
+      "anxiety",
+      "lockdowns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "From a mental health perspective, discuss the overlooked emotional toll of COVID-19's pandemic era on individuals and communities, highlighting strategies for coping with stress and anxiety.",
+    "keywords": [
+      "covid 19",
+      "mental health",
+      "pandemic",
+      "stress",
+      "anxiety",
+      "emotional toll",
+      "individuals",
+      "communities"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "remote work and online schooling",
+    "prompt": "Write from the perspective of a prominent influencer struggling with mental health during quarantine, reflecting on how remote work and online schooling have exacerbated your depression. Share your personal experience and emotions in a candid tone.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "quarantine",
+      "mental health",
+      "depression",
+      "influencer",
+      "personal experience",
+      "emotions",
+      "candid tone"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As I navigate this chaotic quarantine environment, write a reflection on why proper hand hygiene and sanitization are crucial for patient care and personal well-being.",
+    "keywords": [
+      "hand hygiene",
+      "sanitization",
+      "quarantine",
+      "patient care",
+      "personal well being"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "travel restrictions and safety",
+    "prompt": "Consider public health anxieties during quarantine, drawing from personal experiences of depression amplification. Write a reflection on travel restrictions' impact on mental wellbeing and propose measures for ensuring traveler safety while mitigating anxiety.",
+    "keywords": [
+      "travel restrictions",
+      "mental wellbeing",
+      "quarantine",
+      "public health anxieties",
+      "anxiety",
+      "safety",
+      "mitigating",
+      "reflection",
+      "personal experiences",
+      "depression amplification"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a heartfelt post about the challenges of quarantine life, sharing personal experiences with depression and anxiety, while also emphasizing the importance of hospital preparedness for COVID-19; speak from your own perspective as someone who's been there.",
+    "keywords": [
+      "quarantine",
+      "depression",
+      "anxiety",
+      "hospital preparedness",
+      "covid 19",
+      "personal experience",
+      "preparedness",
+      "covid"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Consider a healthcare administrator's perspective, outlining measures to mitigate the impact of remote work and disrupted routines on mental health during a quarantine, with emphasis on strategies to maintain patient care continuity.",
+    "keywords": [
+      "remote work",
+      "mental health",
+      "quarantine",
+      "patient care",
+      "continuity",
+      "mitigate",
+      "impact",
+      "disrupted routines"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Craft guidelines for social media users to mitigate mental health concerns during the pandemic, considering the struggle with self-isolation and anxiety.",
+    "keywords": [
+      "mental health",
+      "self isolation",
+      "anxiety",
+      "pandemic",
+      "social media",
+      "mitigate",
+      "guidelines"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a frustrated rant about the impact of COVID-19 quarantine on mental health from the perspective of someone struggling with depression, reflecting on their disrupted daily routine and increased anxiety.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "mental health",
+      "depression",
+      "daily routine",
+      "anxiety",
+      "struggling",
+      "disrupted",
+      "reflecting",
+      "increased"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider a global health crisis, where remote work and online schooling become the new norm. Write from the perspective of an authority figure advising students and professionals on coping with the mental health impacts.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "mental",
+      "health",
+      "crisis",
+      "norm",
+      "students",
+      "professionals",
+      "authority",
+      "advising"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Open a blog post by sharing your personal experience of dealing with mental health during quarantine and the importance of staying connected. Then, highlight the benefits and reasons to get vaccinated against COVID-19, encouraging readers to prioritize their well-being.",
+    "keywords": [
+      "mental",
+      "health",
+      "quarantine",
+      "staying",
+      "connected",
+      "vaccinated",
+      "covid 19",
+      "prioritize",
+      "importance",
+      "benefits"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a candid reflection on social distancing during quarantine from your perspective, incorporating your personal struggles with depression and anxiety.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "depression",
+      "anxiety",
+      "personal struggles",
+      "reflection",
+      "perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "mask wearing guidelines",
+    "prompt": "From your personal experience, draft a social media post discussing mask-wearing guidelines during quarantine, reflecting on how isolation has affected your mental health and offering empathy for others struggling with similar feelings.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "quarantine",
+      "isolation",
+      "mental",
+      "health",
+      "struggling",
+      "similar",
+      "feelings"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Address a nation grappling with pandemic-induced mental health concerns, emphasizing the importance of vaccination as a collective shield against COVID-19.",
+    "keywords": [
+      "vaccination",
+      "covid 19",
+      "mental health",
+      "pandemic",
+      "collective shield",
+      "importance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "Write from the perspective of a police officer struggling with quarantine-induced depression, reflecting on the challenges of balancing personal struggles with the need to stay informed about COVID-19 developments.",
+    "keywords": [
+      "quarantine",
+      "depression",
+      "covid 19",
+      "police officer",
+      "stay informed",
+      "personal struggles"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "From the perspective of a frontline healthcare worker, describe the unintended consequences of social distancing and quarantine measures on mental health, particularly in relation to job security and financial stress, as experienced during the COVID-19 pandemic.",
+    "keywords": [
+      "social distancing",
+      "quarantine measures",
+      "mental health",
+      "job security",
+      "financial stress",
+      "covid 19 pandemic",
+      "frontline healthcare worker",
+      "unintended consequences"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a compassionate perspective on the spread of misinformation surrounding COVID-19, acknowledging the emotional toll it takes on individuals like yourself as a frontline healthcare worker.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "emotional toll",
+      "frontline healthcare worker",
+      "write a compassionate",
+      "a compassionate perspective",
+      "compassionate perspective on",
+      "perspective on the",
+      "on the spread",
+      "the spread of",
+      "spread of misinformation",
+      "of misinformation surrounding"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write a candid reflection on navigating the pandemic's emotional toll, sharing personal struggles with depression and anxiety, while also providing thoughtful insights on the importance of mask-wearing guidelines to ensure collective well-being.",
+    "keywords": [
+      "pandemic",
+      "mask wearing",
+      "guidelines",
+      "emotional toll",
+      "depression",
+      "anxiety",
+      "collective well being"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider how quarantine life affects mental health, and draft a brief statement on measures to alleviate COVID-19-related anxiety, acknowledging the stress caused by information overload.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "mental health",
+      "anxiety",
+      "stress",
+      "information overload",
+      "measures",
+      "life"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a reassuring public health advisory on coronavirus from the perspective of a calm and experienced police officer, acknowledging the heightened anxiety during quarantine while emphasizing the importance of following health guidelines and community support.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "coronavirus",
+      "quarantine",
+      "anxiety",
+      "guidelines",
+      "community",
+      "support"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Consider a global pandemic's psychological toll on individuals, particularly those struggling with mental health. Write a concise policy briefing that addresses COVID-19 testing and tracing strategies to mitigate anxiety and depression in isolated populations.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "mental health",
+      "anxiety",
+      "depression",
+      "isolated populations",
+      "pandemic",
+      "policy briefing"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Draft a statement addressing concerns about economic uncertainty during the quarantine, taking into account the personal struggles many people face when isolated and bombarded with pandemic-related messages.",
+    "keywords": [
+      "economic",
+      "uncertainty",
+      "quarantine",
+      "pandemic",
+      "struggles",
+      "concerns",
+      "messages"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the perspective of a frontline healthcare worker, describe the mental health toll of COVID-19 on oneself and others during this prolonged quarantine, highlighting the impact on daily routines and social interactions.",
+    "keywords": [
+      "mental health",
+      "covid 19",
+      "quarantine",
+      "frontline",
+      "healthcare worker",
+      "social interactions",
+      "daily routines",
+      "prolonged",
+      "toll"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write about the challenges of maintaining mental health during the pandemic from your personal experience, describing the impact on daily routine and social interactions.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "daily routine",
+      "social interactions",
+      "personal experience",
+      "challenges"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Paint a self-portrait of frustration, reflecting on how COVID-19 pandemic restrictions exacerbated your depression as an artist, struggling to maintain creative flow and social connections.",
+    "keywords": [
+      "covid",
+      "pandemic",
+      "depression",
+      "artist",
+      "self portrait",
+      "frustration",
+      "restrictions",
+      "creative flow",
+      "social connections"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Craft a compassionate message emphasizing the importance of staying informed, yet not overwhelming, during the pandemic. Consider sharing trusted resources and promoting mental wellness.",
+    "keywords": [
+      "staying informed",
+      "pandemic",
+      "compassionate message",
+      "trusted resources",
+      "mental wellness",
+      "importance",
+      "overwhelming",
+      "promoting"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "From the perspective of a leader, analyze how the ongoing COVID-19 pandemic has affected global economies and outline potential measures to mitigate its far-reaching consequences.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "global economies",
+      "measures",
+      "consequences"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a message reassuring individuals about COVID-19 prevention measures while acknowledging the challenges of quarantine, considering the impact on mental health and daily routines.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "quarantine",
+      "mental health",
+      "daily routines",
+      "challenges",
+      "impact",
+      "individuals"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a empathetic public health advisory emphasizing self-care during quarantine, acknowledging the unique challenges of social distancing and avoiding misinformation.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "quarantine",
+      "self care",
+      "social",
+      "distancing",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Develop a straightforward, empathetic announcement about COVID-19 prevention measures, acknowledging the mental health concerns and social pressures caused by quarantine.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "mental health",
+      "quarantine",
+      "social pressures",
+      "concerns",
+      "announcement",
+      "acknowledging"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Share a personal account of coping with mental health during COVID-19, drawing from your own experience and providing a relatable perspective.",
+    "keywords": [
+      "covid",
+      "mental health",
+      "personal account",
+      "relatable perspective",
+      "share a personal",
+      "a personal account",
+      "personal account of",
+      "account of coping",
+      "of coping with",
+      "coping with mental",
+      "with mental health",
+      "mental health during"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "social distancing practices",
+    "prompt": "Write from the perspective of a quarantine-weary first responder, reflecting on the challenges of maintaining social distancing in a world gone mad. Consider the parallels between containing the virus and managing one's own mental health.",
+    "keywords": [
+      "social distancing",
+      "quarantine weary",
+      "mental health",
+      "first responder",
+      "world gone mad"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft a statement acknowledging the mental health concerns surrounding the quarantine, while also highlighting the importance of responsible social distancing measures to combat COVID-19.",
+    "keywords": [
+      "mental health",
+      "quarantine",
+      "social distancing",
+      "covid 19",
+      "concerns",
+      "acknowledging",
+      "importance",
+      "combat"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "From the perspective of a world-renowned mental health advocate, draft a compassionate yet clear guide on mask-wearing guidelines for individuals struggling with depression and anxiety during the ongoing pandemic.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "mental",
+      "health",
+      "advocate",
+      "pandemic",
+      "depression",
+      "anxiety",
+      "compassionate",
+      "clear",
+      "guide"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Consider the emotional toll of prolonged quarantine on individuals, particularly those struggling with mental health. Develop a plan for COVID-19 testing and tracing that acknowledges the impact of isolation and provides relief measures.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "quarantine",
+      "mental health",
+      "isolation",
+      "relief",
+      "plan"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a rant about the absurdity of COVID-19 misinformation from your perspective, as you're fed up with people spreading false information online.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "online",
+      "false information",
+      "absurdity",
+      "spreading",
+      "fed up",
+      "people"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Reflect on your experiences as a law enforcement officer during quarantine, considering how you and your colleagues cope with the unique challenges of maintaining community resilience.",
+    "keywords": [
+      "law enforcement",
+      "quarantine",
+      "community resilience",
+      "unique challenges",
+      "reflect on your",
+      "on your experiences",
+      "your experiences as",
+      "experiences as a",
+      "as a law",
+      "a law enforcement",
+      "law enforcement officer",
+      "enforcement officer during"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a heartfelt, honest statement as you navigate your personal experience with mental health during the COVID-19 pandemic, while also emphasizing the importance of public awareness and responsible communication about the virus.",
+    "keywords": [
+      "mental",
+      "health",
+      "pandemic",
+      "covid 19",
+      "awareness",
+      "communication",
+      "public",
+      "experience",
+      "importance",
+      "responsible"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write a letter from your perspective as an artist, capturing the frustration and anxiety brought on by quarantine measures affecting travel and daily routine.",
+    "keywords": [
+      "travel",
+      "quarantine",
+      "measures",
+      "anxiety",
+      "frustration",
+      "artist",
+      "daily routine",
+      "routine"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Consider the unintended consequences of quarantine measures on mental health, as you draft recommendations for hospital preparedness in responding to COVID-19 outbreaks.",
+    "keywords": [
+      "mental health",
+      "quarantine measures",
+      "unintended consequences",
+      "covid 19 outbreaks",
+      "hospital preparedness",
+      "recommendations",
+      "preparedness"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft an empathetic statement acknowledging the mental health struggles of citizens during quarantine, referencing the importance of responsible phone use in managing anxiety.",
+    "keywords": [
+      "mental",
+      "health",
+      "struggles",
+      "quarantine",
+      "anxiety",
+      "responsible",
+      "phone",
+      "use",
+      "managing",
+      "citizens",
+      "acknowledging"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a healthcare worker, draft a piece on hand hygiene and sanitization during quarantine, highlighting the importance of maintaining routine despite isolation and societal chaos.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "quarantine",
+      "isolation",
+      "routine",
+      "healthcare",
+      "worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflecting on the unprecedented disruptions caused by the COVID-19 pandemic, consider the disproportionate effects on individuals' mental health and wellbeing. Write a statement acknowledging the concerns.",
+    "keywords": [
+      "mental",
+      "health",
+      "wellbeing",
+      "disproportionate",
+      "effects",
+      "pandemic",
+      "covid 19",
+      "individuals",
+      "concerns",
+      "unprecedented",
+      "disruptions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on the challenges of quarantine's mental health toll, emphasizing the importance of social distancing practices for collective well-being.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "mental health",
+      "collective well being",
+      "challenges",
+      "importance",
+      "practices"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write a frustrated rant about how the COVID-19 quarantine has affected your mental health and daily routine, mentioning your concerns about mask-wearing guidelines and the overwhelming noise of social media.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "quarantine",
+      "mental",
+      "health",
+      "daily",
+      "routine",
+      "social",
+      "media",
+      "noise",
+      "concerns"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Draft a compassionate message from a first responder's perspective, acknowledging the emotional toll of quarantine on mental health and emphasizing the importance of staying informed about COVID-19 vaccination efforts.",
+    "keywords": [
+      "mental health",
+      "quarantine",
+      "vaccination",
+      "covid 19",
+      "emotional toll"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Reflecting on my personal experience with mental health during quarantine, I'm acutely aware of the importance of hospital preparedness for COVID-19. Write about the measures that should be taken to ensure effective patient care and minimize anxiety during this pandemic.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "mental health",
+      "quarantine",
+      "patient care",
+      "anxiety",
+      "pandemic",
+      "minimize anxiety"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From the perspective of a frontline worker, consider how COVID-19's impact on mental health affects daily life and relationships during quarantine, then draft a statement emphasizing the importance of robust testing and contact tracing strategies to mitigate anxiety and depression.",
+    "keywords": [
+      "covid",
+      "testing",
+      "tracing",
+      "mental health",
+      "quarantine",
+      "anxiety",
+      "depression",
+      "frontline worker",
+      "daily life",
+      "relationships"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Craft an empathetic public announcement emphasizing the urgency of getting vaccinated against COVID-19, acknowledging the emotional toll of quarantine and social isolation.",
+    "keywords": [
+      "covid 19",
+      "quarantine",
+      "social isolation",
+      "emotional toll",
+      "urgency",
+      "public announcement"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  }
+]

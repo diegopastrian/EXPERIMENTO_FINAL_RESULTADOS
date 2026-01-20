@@ -1,0 +1,131 @@
+[
+  {
+    "role": "a police officer",
+    "topic": "jaunt restrictions and refuge",
+    "prompt": "As you update the local community on jaunt restrictions and refuge options, address concerns about false claims circulating online regarding restaurant shutdowns and disaster financing options for small businesses, emphasizing the accurate information available in our action center.",
+    "keywords": [
+      "false claims",
+      "disaster financing",
+      "restaurant shutdowns",
+      "support",
+      "spread",
+      "action center",
+      "local official",
+      "social media"
+    ],
+    "objetivos": [
+      0.9376338124275208,
+      0.4693966507911682
+    ],
+    "generated_data": "As a local official, I want to assure you that our action center has been updated with accurate information on restaurant shutdowns and disaster financing options for SMBs. Please don't spread false claims online; instead, support your community by verifying facts at our action center.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9376338124275208,
+      "diversity_individual": 0.4693966507911682,
+      "pop_inertia": 0.38574020385742186,
+      "pop_entropy": 0.6434698277427854
+    },
+    "fitness": 0,
+    "topsis_score": 0.9051505102788548
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Considering the updated action center and its new financing options for SMBs, propose a rule of thumb to help entrepreneurs balance expansion with resource limitations while adhering to restrictions on schedules.",
+    "keywords": [
+      "financing",
+      "rule of thumb",
+      "schedules",
+      "resources",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.2679891586303711,
+      0.8004318177700043
+    ],
+    "generated_data": "To avoid overwhelming resource constraints, apply this rule of thumb: prioritize expansion in 20% increments, aligning growth with available resources and scheduling regular assessments to adjust financing strategies as needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2679891586303711,
+      "diversity_individual": 0.8004318177700043,
+      "pop_inertia": 0.3820502853393555,
+      "pop_entropy": 0.6495415891269467
+    },
+    "fitness": 0,
+    "topsis_score": 0.11220672224756102
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a vibrant community mural that celebrates the power of community resilience during lockdowns, highlighting the strength in adjusting to new realities and featuring the action center as a symbol of hope.",
+    "keywords": [
+      "community",
+      "strength",
+      "resilience",
+      "center",
+      "adjust",
+      "power"
+    ],
+    "objetivos": [
+      0.2598860561847687,
+      0.7725421190261841
+    ],
+    "generated_data": "Vibrant colors dance across the mural, depicting the community's unwavering strength as it adjusts to the new reality of lockdowns. The action center stands tall, a beacon of hope, where residents gather to share resources and support one another, showcasing the power of community resilience.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2598860561847687,
+      "diversity_individual": 0.7725421190261841,
+      "pop_inertia": 0.41629154205322266,
+      "pop_entropy": 0.658775257768054
+    },
+    "fitness": 0,
+    "topsis_score": 0.10236602014645807
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As a leading expert in hand hygiene and sanitization, outline a comprehensive plan emphasizing the importance of sanitation schedules and provide a simple rule of thumb for optimal hand cleaning during a jaunt, considering the recent updates on restaurant shutdowns and disaster financing options.",
+    "keywords": [
+      "schedules",
+      "sanitation",
+      "rule of thumb",
+      "jaunt"
+    ],
+    "objetivos": [
+      0.2709472179412842,
+      0.7577329128980637
+    ],
+    "generated_data": "As an expert in hand hygiene and sanitization, I emphasize that maintaining rigorous sanitation schedules is crucial. A simple rule of thumb for optimal hand cleaning during a jaunt is to wash hands frequently with soap and water, or use alcohol-based sanitizers when soap and water are not available, considering the recent updates on restaurant shutdowns and disaster financing options.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2709472179412842,
+      "diversity_individual": 0.7577329128980637,
+      "pop_inertia": 0.3721952438354492,
+      "pop_entropy": 0.6396028411730971
+    },
+    "fitness": 0,
+    "topsis_score": 0.10297473361085652
+  },
+  {
+    "role": "a normal person",
+    "topic": "expedition limitation and sanctuary",
+    "prompt": "Describe the concept of sanctuary expansion considering potential limitations on expedition resources, highlighting the importance of financing options at the action center to overcome restrictions.",
+    "keywords": [
+      "financing",
+      "resources",
+      "center",
+      "restrictions",
+      "enlargement"
+    ],
+    "objetivos": [
+      0.3264945149421692,
+      0.7349272966384888
+    ],
+    "generated_data": "The idea of sanctuary expansion relies heavily on the availability of expedition resources, which can be limited by restrictions imposed on exploration. To overcome these barriers, it's crucial to have access to financing options and information readily available at the action center, enabling us to make informed decisions and adapt our plans accordingly.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3264945149421692,
+      "diversity_individual": 0.7349272966384888,
+      "pop_inertia": 0.40227714538574216,
+      "pop_entropy": 0.6572647570213963
+    },
+    "fitness": 0,
+    "topsis_score": 0.14396665449069435
+  }
+]

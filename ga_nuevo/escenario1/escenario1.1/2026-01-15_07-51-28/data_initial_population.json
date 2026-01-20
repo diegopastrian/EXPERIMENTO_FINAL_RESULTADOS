@@ -1,0 +1,2068 @@
+[
+  {
+    "role": "a politician",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a nationwide public health advisory regarding the rapid spread of coronavirus, addressing concerns about Italy's situation and emphasizing the need for immediate action to mitigate the crisis, from the perspective of a concerned politician.",
+    "keywords": [
+      "coronavirus",
+      "public health advisory",
+      "rapid spread",
+      "italy's situation",
+      "immediate action",
+      "concerned politician"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Consider the devastating impact of the pandemic in Italy, where cases surged unexpectedly. Draft a statement highlighting the urgent need for improved hospital preparedness and resource allocation in South East Asia, drawing on lessons learned from global responses.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "pandemic",
+      "italy",
+      "south east asia",
+      "resource allocation",
+      "global responses"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "remote work and online schooling",
+    "prompt": "Considering Italy's recent struggle with COVID-19, outline the measures to mitigate the impact of corona virus cases on remote work and online schooling in our country.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "covid 19",
+      "italy",
+      "mitigate",
+      "impact",
+      "cases",
+      "corona virus"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Envision a vibrant, expressive canvas, with bold brushstrokes capturing the urgency and despair of Italy's top spot on the death list. Draw parallels between medical facility shortcomings in South East Asia and global neighbors' dire conditions, emphasizing the imperative for governments to take swift action.",
+    "keywords": [
+      "italy",
+      "death list",
+      "south east asia",
+      "global neighbors",
+      "swift action"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Craft a warning message from the perspective of a policymaker, emphasizing the importance of swift action to address Italy's surging COVID-19 cases and advising neighboring countries in Southeast Asia to bolster their medical facilities and preparedness.",
+    "keywords": [
+      "swift",
+      "action",
+      "italy",
+      "covid 19",
+      "cases",
+      "medical",
+      "facilities",
+      "preparedness",
+      "bolster",
+      "warning",
+      "message"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Consider the rapid spread of COVID-19 in Italy and the strain on medical facilities, advising a community on crucial steps to ensure resilience during lockdowns.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "medical facilities",
+      "lockdowns",
+      "strain",
+      "rapid spread",
+      "crucial steps",
+      "ensure resilience"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a first responder in South East Asia, draft an alert emphasizing the importance of proper hand hygiene and sanitization to prevent the rapid spread of Corona virus cases like Italy's, highlighting the inadequate medical facilities in the region.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "corona",
+      "virus",
+      "italy",
+      "medical",
+      "facilities",
+      "south",
+      "east",
+      "asia"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Draft a statement addressing concerns about Italy's COVID-19 situation, warning neighboring countries of the rapidly worsening outbreak and urging governments to prioritize medical preparedness.",
+    "keywords": [
+      "covid 19",
+      "medical preparedness",
+      "outbreak",
+      "situation",
+      "italy",
+      "neighboring countries",
+      "governments",
+      "preparedness"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Imagine you're speaking directly to your followers about the importance of hand hygiene during the pandemic. Write a post that highlights Italy's rapid rise in COVID-19 cases, emphasizing the critical role good hand hygiene plays in slowing the spread.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "pandemic",
+      "covid 19",
+      "italy",
+      "cases",
+      "spread",
+      "importance",
+      "good"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Analyze the Italian COVID-19 crisis, consider the rapid spread of cases, inadequate medical facilities, and neighboring countries' poor conditions, then outline a comprehensive vaccination campaign strategy to combat the pandemic.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "campaign",
+      "italian",
+      "pandemic",
+      "spread",
+      "cases",
+      "medical",
+      "facilities",
+      "neighboring",
+      "countries",
+      "strategy"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "As a social media influencer, create an urgent post about the alarming rise of COVID-19 cases in Italy, warning others to prioritize vaccination and sharing my own concerns about medical facility preparedness.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "italy",
+      "cases",
+      "rise",
+      "alarming",
+      "prioritize",
+      "preparedness",
+      "social media",
+      "influencer"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Consider Italy's rapidly escalating COVID-19 crisis, where a sharp increase in cases has pushed it to the top of the death list. Write a statement urging immediate action to strengthen medical facilities and tracing efforts.",
+    "keywords": [
+      "covid 19",
+      "tracing",
+      "italy",
+      "medical",
+      "facilities",
+      "action",
+      "crisis",
+      "cases",
+      "death"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Draft a stern warning about the rapid spread of misinformation on COVID-19, emphasizing the gravity of the situation from my perspective as a government official.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "rapid spread",
+      "gravity",
+      "situation",
+      "government official",
+      "warning",
+      "spread"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "mental health during the pandemic",
+    "prompt": "Draft a report highlighting the urgent need for mental health support in South East Asia, considering Italy's rapid escalation as a cautionary tale, from the perspective of a regional policymaker.",
+    "keywords": [
+      "mental",
+      "health",
+      "support",
+      "south",
+      "east",
+      "asia",
+      "italy",
+      "escalation",
+      "cautionary",
+      "tale",
+      "report",
+      "policy"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Consider the rapid spread of COVID-19 cases in Italy, particularly among its aging population. Draft an urgent policy brief assessing the immediate economic implications and recommending measures to mitigate the crisis.",
+    "keywords": [
+      "economic",
+      "covid 19",
+      "italy",
+      "aging population",
+      "policy brief",
+      "mitigate",
+      "crisis",
+      "urgent"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a personal reflection on the risks of misinformation about COVID-19, considering Italy's recent surge and the struggles in South East Asia, from the perspective of someone concerned for their neighbor's well-being.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "italy",
+      "south east asia",
+      "neighbor's well being",
+      "personal reflection",
+      "risks",
+      "struggles"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a concise public health advisory outlining Italy's current COVID-19 situation, considering its rapid surge in cases and overwhelmed medical facilities, from the perspective of an expert advising government officials.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "cases",
+      "surge",
+      "medical facilities",
+      "overwhelmed",
+      "public health advisory",
+      "government officials"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Depict a world where COVID-19 spread rapidly, as seen from the perspective of an artist grappling with the consequences, highlighting the struggle for medical resources and international cooperation in combating the pandemic.",
+    "keywords": [
+      "covid 19",
+      "pandemic",
+      "medical resources",
+      "international cooperation",
+      "spread rapidly",
+      "struggle"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Analyze Italy's COVID-19 response and consider the challenges of neighboring countries, advising on measures to enhance hospital preparedness.",
+    "keywords": [
+      "covid 19",
+      "hospital preparedness",
+      "italy",
+      "response",
+      "neighboring countries",
+      "measures",
+      "enhance",
+      "challenges"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Describe how to effectively implement quarantine and isolation protocols in a rapidly spreading virus scenario, drawing from personal experiences and concerns about Italy's rapid rise on the death list.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "rapidly spreading",
+      "virus scenario",
+      "personal experiences",
+      "italy's rapid rise",
+      "death list"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "social distancing practices",
+    "prompt": "Write a warning about social distancing, drawing parallels between Italy's COVID-19 struggles and the vulnerabilities of neighboring countries.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "italy",
+      "vulnerabilities",
+      "neighboring countries",
+      "struggles",
+      "warning"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a statement on hospital preparedness for COVID-19, prioritizing crisis management and considering Italy's recent surge in cases.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "crisis",
+      "management",
+      "italy",
+      "cases",
+      "statement",
+      "surge"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "mental health during the pandemic",
+    "prompt": "Imagine you're a mental health advocate, sharing thoughts on Instagram. Write a post exploring how the rapid spread of COVID-19 in Italy affects mental well-being, while also considering neighboring countries' conditions and government responses.",
+    "keywords": [
+      "mental",
+      "health",
+      "covid 19",
+      "italy",
+      "well being",
+      "government",
+      "responses",
+      "neighboring",
+      "countries",
+      "spread",
+      "rapid",
+      "advocate"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "remote work and online schooling",
+    "prompt": "Write a cautionary message to my followers about the potential risks of spreading COVID-19, using recent cases in Italy as a warning example, and highlighting the importance of being proactive in maintaining good health while working remotely or learning online.",
+    "keywords": [
+      "covid",
+      "spreading",
+      "risks",
+      "recent cases",
+      "italy",
+      "proactive",
+      "good health",
+      "maintaining",
+      "warning example"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Imagine a world where art imitates life. Write a song lyrics poem that reveals the devastating consequences of spreading misinformation, as witnessed through your eyes in Italy's current struggle against COVID-19, where medical facilities are overwhelmed and death tolls skyrocket.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "italy",
+      "medical facilities",
+      "death tolls",
+      "consequences",
+      "spreading",
+      "devastating",
+      "overwhelmed",
+      "struggle"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a set of revised mask-wearing guidelines considering Italy's rapid rise on the COVID-19 death list, taking into account South East Asia's strained medical facilities and poor neighboring country conditions, offering advice to governments.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "italy",
+      "south east asia",
+      "medical facilities",
+      "poor neighboring country conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a statement outlining strict mask-wearing guidelines to mitigate the spread of COVID-19, considering Italy's dire situation as a cautionary tale.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "mitigate",
+      "spread",
+      "italy",
+      "situation",
+      "cautionary",
+      "statement",
+      "draft"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a comprehensive plan to mitigate the rapid spread of COVID-19 in Italy, considering the country's recent surge in cases and limited medical resources, with a focus on prevention measures and international cooperation.",
+    "keywords": [
+      "covid 19",
+      "prevention measures",
+      "mitigate",
+      "rapid spread",
+      "italy",
+      "surge",
+      "limited medical resources",
+      "international cooperation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Analyze Italy's swift rise to the top of the COVID-19 death list and draft a critical evaluation on hospital preparedness measures, considering inadequate medical facilities in South East Asia and neighboring worst-case scenarios, emphasizing the importance of cautious government response.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "italy",
+      "death",
+      "list",
+      "medical",
+      "facilities",
+      "south east asia",
+      "government",
+      "response"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Paint a vivid portrait of a vaccination campaign against COVID-19, set in Italy's current crisis, reflecting the brother's urgent warning about the rapid spread of cases and dire medical conditions.",
+    "keywords": [
+      "vaccination",
+      "covid 19",
+      "italy",
+      "campaign",
+      "rapid spread",
+      "dire medical conditions",
+      "urgent warning",
+      "portrait",
+      "crisis"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a warning message to Italian authorities about the rapid spread of COVID-19, emphasizing the need for immediate action from the perspective of a frontline emergency worker.",
+    "keywords": [
+      "covid 19",
+      "rapid spread",
+      "immediate action",
+      "frontline emergency",
+      "italian authorities",
+      "warning message"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Draft a stern warning to South East Asian governments about the alarming spread of COVID-19, highlighting Italy's rapid rise to the death list as a cautionary tale.",
+    "keywords": [
+      "covid 19",
+      "south east asian",
+      "alarming spread",
+      "cautionary tale",
+      "rapid rise",
+      "death list",
+      "stern warning"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "mental health during the pandemic",
+    "prompt": "From the perspective of an experienced police officer, draft a reflection on the mental health implications for first responders dealing with unprecedented case surges like Italy's, and offer guidance on how to prioritize self-care in the face of escalating stress and uncertainty.",
+    "keywords": [
+      "mental",
+      "health",
+      "first",
+      "responders",
+      "self",
+      "care",
+      "stress",
+      "uncertainty",
+      "case",
+      "surges"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "remote work and online schooling",
+    "prompt": "Consider a global health crisis from the perspective of a top-tier governing body, addressing concerns about remote work and online education, weighing Italy's devastating COVID-19 experience against regional disparities in medical infrastructure.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "education",
+      "governing",
+      "body",
+      "health",
+      "crisis",
+      "covid 19",
+      "medical",
+      "infrastructure"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a concerned law enforcement official, draft an urgent public service announcement emphasizing the importance of proper hand hygiene and sanitization in preventing the spread of COVID-19, citing Italy's recent surge in cases.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "covid 19",
+      "proper",
+      "preventing",
+      "spread",
+      "cases",
+      "official",
+      "public service announcement",
+      "urgent"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Consider the alarming rate of COVID-19 cases in Italy, where just a few days ago it was on the top death list. Write a reflection on the role of misinformation and fake news in perpetuating this crisis from the perspective of a healthcare worker",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "fake news",
+      "italy",
+      "cases",
+      "death list",
+      "healthcare worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From a personal perspective, describe why proper hand hygiene and sanitization are crucial to combat the rapid spread of COVID-19 cases, especially in regions with overburdened medical facilities like Italy.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "sanitization",
+      "covid 19",
+      "spread",
+      "combat",
+      "regions",
+      "italy"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "From the perspective of a healthcare worker, describe the current challenges in implementing effective quarantine and isolation protocols amidst the rapid spread of COVID-19 cases in Italy and neighboring countries with poor medical infrastructure.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "covid 19",
+      "italy",
+      "medical infrastructure",
+      "rapid spread",
+      "healthcare worker",
+      "challenges",
+      "protocols"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Draft a heartfelt appeal to my followers, sharing lessons learned from Italy's coronavirus struggle, highlighting the importance of community resilience during lockdowns and urging governments to prioritize medical infrastructure.",
+    "keywords": [
+      "community resilience",
+      "lockdowns",
+      "coronavirus",
+      "medical infrastructure",
+      "prioritize",
+      "heartfelt appeal",
+      "followers",
+      "lessons learned"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a personal plea to global leaders urging caution and swift action on the COVID-19 vaccination campaign, sharing concerns about Italy's rapid rise in death toll and poor medical infrastructure in South East Asia.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "campaign",
+      "caution",
+      "swift",
+      "action",
+      "italy",
+      "death",
+      "toll",
+      "medical",
+      "infrastructure",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Envision a world where creativity knows no bounds, and the weight of uncertainty lifts. Write a reflection piece from the perspective of an artist grappling with the psychological toll of the pandemic's escalating death list, echoing the words 'very fast' and 'worst conditions' in a poignant exploration of mental health during these trying times.",
+    "keywords": [
+      "mental health",
+      "pandemic",
+      "creativity",
+      "uncertainty",
+      "death list",
+      "trying times",
+      "psychological toll"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "mental health during the pandemic",
+    "prompt": "Consider the global impact of COVID-19 on mental health, particularly in Italy where cases are rising rapidly. Provide guidance.",
+    "keywords": [
+      "mental health",
+      "covid 19",
+      "italy",
+      "cases",
+      "guidance"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "travel restrictions and safety",
+    "prompt": "Consider the recent surge in COVID-19 cases in Italy, particularly in South East Asia. From the perspective of a seasoned police officer, draft a cautionary message advising travelers about necessary precautions to ensure their safety.",
+    "keywords": [
+      "travel",
+      "covid 19",
+      "italy",
+      "safety",
+      "precautions",
+      "asia",
+      "cases"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Analyze and debunk the prevalent misinformation surrounding COVID-19, focusing on Italy's recent surge in cases, from the perspective of a concerned policymaker considering global responses.",
+    "keywords": [
+      "covid 19",
+      "misinformation",
+      "italy",
+      "cases",
+      "policymaker",
+      "global responses",
+      "surge",
+      "perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the alarming spread of COVID-19 in Italy and its potential devastating economic consequences, considering the country's medical facility limitations and regional neighbors' precarious conditions.",
+    "keywords": [
+      "economic",
+      "consequences",
+      "covid 19",
+      "italy",
+      "spread",
+      "medical",
+      "regional",
+      "neighbors",
+      "precarious",
+      "conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Reflect on the rapidly worsening COVID-19 situation in Italy and its neighboring countries, urging governments to prioritize medical facility expansion and improve case tracking.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "case tracking",
+      "government",
+      "expansion",
+      "situation",
+      "neighboring countries"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Craft a heartfelt appeal to the nation on the urgent need for robust quarantine and isolation protocols, acknowledging the alarming surge of COVID-19 cases in Italy and neighboring countries, while emphasizing the importance of a proactive approach by governments.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "covid 19",
+      "cases",
+      "italy",
+      "neighboring",
+      "governments",
+      "approach",
+      "proactive",
+      "urgent",
+      "need"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Imagine being at the frontline of a pandemic, brother. Describe how the community is coping with Italy's dire situation, where medical facilities are strained and cases are skyrocketing, especially in South East Asia, where conditions are even more challenging.",
+    "keywords": [
+      "pandemic",
+      "frontline",
+      "medical facilities",
+      "south east asia",
+      "imagine being at",
+      "at the frontline",
+      "the frontline of",
+      "frontline of a",
+      "of a pandemic",
+      "a pandemic brother",
+      "pandemic brother describe",
+      "brother describe how"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "social distancing practices",
+    "prompt": "Consider the recent surge of COVID-19 cases in Italy, where brother, we must rethink our social distancing strategies to save lives. Write a stern warning to citizens about the gravity of this situation and urge them to take immediate action.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "cases",
+      "italy",
+      "strategies",
+      "lives",
+      "gravity",
+      "action",
+      "citizens",
+      "warning",
+      "situation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Draft a heartfelt appeal to the global community, urging swift action on a unified vaccination campaign against COVID-19 from the perspective of someone who has witnessed the devastating impact firsthand.",
+    "keywords": [
+      "unified",
+      "vaccination",
+      "campaign",
+      "covid 19",
+      "swift",
+      "action",
+      "devastating",
+      "impact",
+      "global",
+      "community",
+      "witnessed"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Urge governments worldwide to prioritize COVID-19 testing and tracing, considering Italy's recent surge and global neighbors' struggling healthcare systems.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "governments",
+      "prioritize",
+      "italy",
+      "surge",
+      "healthcare",
+      "systems"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a personal account about the challenges of dealing with COVID-19 in Italy, focusing on the rapid spread of cases and inadequate medical facilities, while drawing parallels to neighboring countries' struggles.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "rapid spread",
+      "inadequate medical facilities",
+      "neighboring countries",
+      "challenges",
+      "medical facilities",
+      "cases"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As COVID-19 cases surge globally, reflect on the devastating economic consequences for local communities. Consider the challenges faced by Italy, which has seen a significant spike in recent days.",
+    "keywords": [
+      "covid",
+      "economic",
+      "consequences",
+      "local",
+      "communities",
+      "italy",
+      "cases",
+      "surge",
+      "challenges"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a public health advisory emphasizing urgent measures to contain the spread of COVID-19, considering Italy's surge in cases and overwhelmed medical facilities.",
+    "keywords": [
+      "public",
+      "health",
+      "advisory",
+      "covid 19",
+      "contain",
+      "spread",
+      "italy",
+      "cases",
+      "medical",
+      "facilities",
+      "urgent",
+      "measures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Consider a pandemic-stricken Italy's healthcare crisis from the perspective of a concerned police officer. Write a report on the challenges faced in COVID-19 testing and tracing, emphasizing the need for effective strategies to mitigate the spread.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "pandemic",
+      "italy",
+      "healthcare",
+      "crisis",
+      "spread",
+      "mitigate",
+      "strategies"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "social distancing practices",
+    "prompt": "Report from a first responder's perspective on the importance of social distancing practices, drawing parallels between Italy's COVID-19 crisis and South East Asia's dire conditions.",
+    "keywords": [
+      "social distancing",
+      "covid 19",
+      "first responder",
+      "italy",
+      "south east asia",
+      "importance",
+      "parallel",
+      "crisis",
+      "conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Draft an urgent appeal to South East Asian governments regarding the escalating Corona virus pandemic, drawing parallels with Italy's tragic situation.",
+    "keywords": [
+      "corona",
+      "pandemic",
+      "south east asian",
+      "governments",
+      "italy",
+      "situation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider the worsening situation in Italy and South East Asia, where medical facilities are struggling to cope. Write a message to the public emphasizing the need for vigilant COVID-19 prevention measures.",
+    "keywords": [
+      "covid 19",
+      "prevention measures",
+      "medical facilities",
+      "italy",
+      "south east asia",
+      "vigilant"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Consider the rapid spread of COVID-19 cases in Italy, particularly the critical situation unfolding, and draft an urgent message to address concerns about the economic implications of this crisis.",
+    "keywords": [
+      "economic",
+      "covid 19",
+      "italy",
+      "crisis",
+      "situation",
+      "concerns",
+      "message",
+      "urgent"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a message to international leaders urging immediate action on COVID-19, sharing concerns about Italy's rapid deterioration and underscoring the need for enhanced medical facilities in South East Asia.",
+    "keywords": [
+      "covid 19",
+      "immediate action",
+      "medical facilities",
+      "south east asia",
+      "draft a message",
+      "a message to",
+      "message to international",
+      "to international leaders",
+      "international leaders urging",
+      "leaders urging immediate",
+      "urging immediate action",
+      "immediate action on"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the global economic fallout from the rapid spread of COVID-19, highlighting key factors such as supply chain disruptions, market volatility, and trade restrictions, in a concise yet informative report.",
+    "keywords": [
+      "covid 19",
+      "supply chain",
+      "market volatility",
+      "trade restrictions",
+      "global economic fallout"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a viral social media post warning friends and followers about the alarming rise of COVID-19 cases in Italy, highlighting the inadequate medical infrastructure in South East Asia and urging governments to take swift action to prevent further spread.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "medical infrastructure",
+      "south east asia",
+      "swift action"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write a report from the perspective of a first responder, detailing concerns about hospital preparedness for COVID-19 in South East Asia amid the rapid spread of cases and poor medical facility conditions.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "south east asia",
+      "rapid spread",
+      "medical facility conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Consider South East Asia's alarming surge in COVID-19 cases, particularly Italy's rapid rise to the top of the death list. From my perspective as a healthcare worker, draft a plan outlining effective prevention measures that can be implemented.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "measures",
+      "asia",
+      "italy",
+      "plan",
+      "healthcare",
+      "worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Draft a plan to prevent COVID-19 spread in South East Asia considering Italy's rapid rise on the death list, highlighting measures for medical facilities and neighboring countries with poor conditions.",
+    "keywords": [
+      "covid 19",
+      "south east asia",
+      "italy",
+      "medical facilities",
+      "neighboring countries",
+      "poor conditions",
+      "spread",
+      "plan",
+      "measures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "From the perspective of a concerned police officer, write a public service announcement about the importance of hand hygiene in light of Italy's recent COVID-19 surge.",
+    "keywords": [
+      "hand",
+      "hygiene",
+      "covid",
+      "officer",
+      "public",
+      "service",
+      "announcement",
+      "importance",
+      "surge"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "travel restrictions and safety",
+    "prompt": "Draft a warning statement to international travelers about Italy's concerning COVID-19 situation, highlighting the rapid rise in cases and inadequate medical facilities.",
+    "keywords": [
+      "travel",
+      "warning",
+      "italy",
+      "covid 19",
+      "cases",
+      "medical facilities",
+      "rapid rise",
+      "international travelers"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the worsening COVID-19 situation in Italy, consider its global implications, and advise on measures to mitigate economic shockwaves.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "economic",
+      "mitigate",
+      "shockwaves",
+      "global",
+      "situation",
+      "worsening",
+      "measures",
+      "analyze"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an authority figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "Consider the rapid spread of Corona virus cases in Italy and the strain on medical facilities. Draft a set of immediate mask-wearing guidelines for South East Asia, taking into account the dire neighboring conditions, to prevent a similar crisis.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "corona",
+      "virus",
+      "italy",
+      "medical",
+      "facilities",
+      "south east asia",
+      "crisis",
+      "prevent",
+      "similar"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a comprehensive mask-wearing guideline for Italy, considering the recent surge in COVID-19 cases and the country's critical medical infrastructure limitations.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guideline",
+      "italy",
+      "covid 19",
+      "cases",
+      "infrastructure",
+      "limitations"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a urgent public health advisory to rapidly escalating COVID-19 situation in Italy, considering the alarming death toll and overwhelmed medical facilities.",
+    "keywords": [
+      "covid 19",
+      "public health advisory",
+      "italy",
+      "death toll",
+      "medical facilities",
+      "rapidly escalating",
+      "urgent",
+      "overwhelmed"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Reflecting on Italy's surge in COVID-19 cases, draft a pressing warning to my fellow world leaders about the urgency of strengthening quarantine and isolation protocols to prevent global spread.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "protocols",
+      "covid 19",
+      "cases",
+      "spread",
+      "strengthening",
+      "urgency",
+      "global",
+      "leaders"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Consider the current pandemic situation in Italy, where cases are rising rapidly. Write a reflective piece on what we can learn from this crisis to boost community resilience during lockdowns.",
+    "keywords": [
+      "pandemic",
+      "community resilience",
+      "lockdowns",
+      "italy",
+      "crisis",
+      "boost",
+      "reflective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an artist",
+    "topic": "mental health during the pandemic",
+    "prompt": "Craft a personal reflection on the emotional toll of the pandemic, drawing from your artistic perspective. Weigh the struggles faced by Italy's medical facilities against the broader global context of neighbor countries' poor conditions.",
+    "keywords": [
+      "pandemic",
+      "emotional toll",
+      "artistic perspective",
+      "medical facilities",
+      "global context",
+      "neighbor countries",
+      "poor conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an organization",
+    "topic": "travel restrictions and safety",
+    "prompt": "Draft a travel advisory to address the surge of COVID-19 cases in Italy, emphasizing the need for caution and vigilance.",
+    "keywords": [
+      "travel",
+      "advisory",
+      "covid 19",
+      "italy",
+      "caution",
+      "vigilance",
+      "cases",
+      "surge"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft a personal account of the challenges faced by healthcare workers during Italy's COVID-19 crisis, emphasizing the need for stricter quarantine and isolation protocols in South East Asia.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "covid 19",
+      "healthcare",
+      "workers",
+      "italy",
+      "protocols",
+      "south",
+      "east",
+      "asia"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a passionate plea to governments worldwide, from the perspective of someone who has witnessed firsthand the devastating impact of COVID-19 in Italy and Southeast Asia, urging immediate action on vaccine distribution and prioritizing healthcare infrastructure.",
+    "keywords": [
+      "covid",
+      "italy",
+      "southeast asia",
+      "devastating impact",
+      "immediate action",
+      "vaccine distribution",
+      "prioritizing healthcare infrastructure"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a policymaker",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Draft a policy brief considering Italy's recent rapid increase in COVID-19 cases, highlighting the importance of strengthening medical facilities and emergency preparedness measures to bolster community resilience during lockdowns.",
+    "keywords": [
+      "covid 19",
+      "community resilience",
+      "lockdowns",
+      "medical facilities",
+      "emergency preparedness",
+      "italy"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Craft a concise warning to a fellow expert about the dire situation in Italy, highlighting its rapid rise on the death list due to corona virus cases, and emphasize the importance of preparedness for neighboring countries with worse conditions.",
+    "keywords": [
+      "corona",
+      "virus",
+      "italy",
+      "preparedness",
+      "neighboring",
+      "countries",
+      "worse",
+      "conditions"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "From the perspective of a frontline healthcare worker, consider the rapid spread of COVID-19 cases in Italy and neighboring countries with inadequate medical facilities. Draft a concise report on effective quarantine and isolation protocols to mitigate the crisis.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "covid 19",
+      "rapid spread",
+      "inadequate medical facilities",
+      "frontline healthcare worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "travel restrictions and safety",
+    "prompt": "Consider the recent surge of COVID-19 cases in Italy, particularly after January 31st. Write a warning for travelers about the risk of visiting this region during such a critical period.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "travel",
+      "warning",
+      "risk",
+      "cases",
+      "january",
+      "surge",
+      "visit",
+      "region"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "Consider the recent surge in COVID-19 cases globally, particularly in Italy, where the situation has quickly become critical. Draft guidelines for widespread mask-wearing to mitigate the spread of the virus, taking into account the limitations of medical facilities in South East Asia and the poor conditions of neighboring countries.",
+    "keywords": [
+      "mask wearing",
+      "covid 19",
+      "guidelines",
+      "italy",
+      "south east asia",
+      "medical facilities",
+      "neighboring countries"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a heartfelt appeal to my government, warning them about the rapidly spreading COVID-19 cases in Italy and South East Asia's dire medical conditions.",
+    "keywords": [
+      "covid 19",
+      "rapidly spreading",
+      "italy",
+      "south east asia",
+      "medical conditions",
+      "government",
+      "appeal",
+      "warning",
+      "dire"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an influencer",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Highlight a critical issue in COVID-19 prevention, warning about the rapid spread of cases in Italy and emphasizing the need for governments to take immediate action.",
+    "keywords": [
+      "covid 19",
+      "prevention",
+      "rapid spread",
+      "italy",
+      "highlight a critical",
+      "a critical issue",
+      "critical issue in",
+      "issue in covid",
+      "in covid 19",
+      "covid 19 prevention",
+      "19 prevention warning",
+      "prevention warning about"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "From a law enforcement perspective, describe the challenges in Italy's COVID-19 response and propose measures for effective testing and tracing.",
+    "keywords": [
+      "covid 19",
+      "testing",
+      "tracing",
+      "italy",
+      "response",
+      "law enforcement",
+      "measures",
+      "effective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Caution citizens: address the alarming spread of misinformation surrounding COVID-19. Dispel myths and highlight facts from my perspective as a respected public figure.",
+    "keywords": [
+      "misinformation",
+      "covid 19",
+      "public figure",
+      "myths",
+      "facts",
+      "spread",
+      "alarming",
+      "address",
+      "dispel",
+      "perspective"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "vaccination campaign for COVID-19",
+    "prompt": "Write a situation report on the rapid spread of COVID-19 cases in Italy, highlighting the urgency for effective vaccination efforts, from the perspective of a frontline police officer.",
+    "keywords": [
+      "covid 19",
+      "vaccination",
+      "italy",
+      "rapid spread",
+      "frontline",
+      "police officer",
+      "situation report",
+      "efforts",
+      "cases"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Draft a memo on quarantine and isolation protocols from the perspective of a police officer responding to an unexpected surge in COVID-19 cases in Italy, citing concerns about medical facility capacity and neighbor countries' poor conditions.",
+    "keywords": [
+      "quarantine",
+      "isolation",
+      "covid 19",
+      "italy",
+      "capacity",
+      "neighbor countries",
+      "surge",
+      "protocols"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a politician",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a statement addressing hospital preparedness for COVID-19, considering the rapid spread of cases in Italy and neighboring countries with poor medical infrastructure.",
+    "keywords": [
+      "hospital preparedness",
+      "covid 19",
+      "rapid spread",
+      "italy",
+      "neighboring countries",
+      "poor medical infrastructure",
+      "medical infrastructure"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "first responder",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Describe a hypothetical hospital's response to the rapid surge in COVID-19 cases, drawing from your experience as a first responder in Southeast Asia where medical facilities are already strained.",
+    "keywords": [
+      "covid 19",
+      "medical facilities",
+      "southeast asia",
+      "rapid surge",
+      "describe a hypothetical",
+      "a hypothetical hospital's",
+      "hypothetical hospital's response",
+      "hospital's response to",
+      "response to the",
+      "to the rapid",
+      "the rapid surge",
+      "rapid surge in"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft a report on revised mask-wearing guidelines for high-risk countries, considering the rapid spread of COVID-19 cases in Italy and similar areas with inadequate medical facilities.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "high risk",
+      "countries",
+      "covid 19",
+      "italy",
+      "medical",
+      "facilities",
+      "rapid",
+      "spread"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "social distancing practices",
+    "prompt": "Draft a memo on the importance of social distancing practices to prevent the spread of Corona virus, drawing parallels with the current crisis in Italy and cautioning against complacency in our own region's neighbor countries.",
+    "keywords": [
+      "social distancing",
+      "corona virus",
+      "italy",
+      "complacency",
+      "neighbor countries"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "mask wearing guidelines",
+    "prompt": "As I reflect on the rapid spread of COVID-19 in Italy, I urge citizens to adhere to strict mask-wearing guidelines.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "covid 19",
+      "italy",
+      "spread",
+      "adhere",
+      "strict"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a police officer",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a statement clarifying the truth behind the rapid spread of COVID-19 cases in Italy, dispelling rumors and misconceptions from the perspective of a law enforcement official.",
+    "keywords": [
+      "covid 19",
+      "italy",
+      "cases",
+      "rumors",
+      "misconceptions",
+      "spread",
+      "truth",
+      "law enforcement",
+      "official"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a public figure",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Draft a statement emphasizing the urgency of hospital preparedness for COVID-19, from my perspective as a concerned public figure, highlighting Italy's recent experience and the need for governments to prioritize medical facility upgrades.",
+    "keywords": [
+      "hospital",
+      "preparedness",
+      "covid 19",
+      "italy",
+      "experience",
+      "governments",
+      "prioritize",
+      "medical",
+      "upgrades",
+      "urgency",
+      "concerned",
+      "public"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write from the perspective of a weary healthcare worker, reflecting on the rapid spread of COVID-19 cases in Italy and its devastating impact on mental health.",
+    "keywords": [
+      "mental",
+      "health",
+      "covid 19",
+      "italy",
+      "cases",
+      "impact",
+      "weary",
+      "worker"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "mask wearing guidelines",
+    "prompt": "Draft guidelines for mask-wearing considering Italy's rapid rise on the death list and the challenges faced by neighboring countries with poor medical facilities, emphasizing caution in light of our own country's vulnerable conditions.",
+    "keywords": [
+      "mask",
+      "wearing",
+      "guidelines",
+      "italy",
+      "death",
+      "list",
+      "medical",
+      "facilities",
+      "caution",
+      "vulnerable"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "an expert",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Analyze the alarming spread of COVID-19 in Italy, highlighting its devastating economic consequences and recommending measures for mitigation, as an expert concerned with the global pandemic's rapid growth.",
+    "keywords": [
+      "covid 19",
+      "economic consequences",
+      "italy",
+      "pandemic",
+      "mitigation",
+      "spread",
+      "devastating",
+      "growth",
+      "consequences",
+      "rapid",
+      "global"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write about the emotional toll of the pandemic on you, reflecting on Italy's devastating experience as a cautionary tale, considering the strain on medical facilities and the urgency for governments to take proactive measures.",
+    "keywords": [
+      "pandemic",
+      "emotional toll",
+      "italy",
+      "cautionary tale",
+      "medical facilities",
+      "proactive measures"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Write from the perspective of a frontline healthcare worker, outlining crucial COVID-19 prevention measures for Italy's worsening situation, considering the country's medical facility limitations and regional comparisons with Southeast Asia.",
+    "keywords": [
+      "covid 19",
+      "prevention measures",
+      "italy",
+      "southeast asia",
+      "regional comparisons",
+      "frontline healthcare worker",
+      "worsening situation"
+    ],
+    "objetivos": [
+      0.0,
+      0.0
+    ],
+    "generated_data": ""
+  }
+]

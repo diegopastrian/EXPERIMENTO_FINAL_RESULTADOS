@@ -1,0 +1,92 @@
+nohup: ignoring input
+===================================================
+ 🔥 EXPERIMENTO FINAL - ESTRUCTURA CORREGIDA 🔥
+===================================================
+
+🎬 --- ESCENARIO1 ---
+
+🚀 [BASELINE] Iniciando escenario1 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario1/escenario1.1
+    📄 Ref: brother just look italy case f...
+✅ [BASELINE] escenario1.1 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario1 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario1/escenario1.1
+    📄 Ref: brother just look italy case f...
+✅ [MO-EVOLMD] escenario1.1 TERMINADO.
+
+🚀 [BASELINE] Iniciando escenario1 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario1/escenario1.2
+    📄 Ref: brother just look italy case f...
+✅ [BASELINE] escenario1.2 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario1 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario1/escenario1.2
+    📄 Ref: brother just look italy case f...
+✅ [MO-EVOLMD] escenario1.2 TERMINADO.
+
+🎬 --- ESCENARIO2 ---
+
+🚀 [BASELINE] Iniciando escenario2 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario2/escenario2.1
+    📄 Ref: this quarantine has kicked my ...
+✅ [BASELINE] escenario2.1 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario2 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.1
+    📄 Ref: this quarantine has kicked my ...
+✅ [MO-EVOLMD] escenario2.1 TERMINADO.
+
+🚀 [BASELINE] Iniciando escenario2 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario2/escenario2.2
+    📄 Ref: this quarantine has kicked my ...
+✅ [BASELINE] escenario2.2 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario2 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.2
+    📄 Ref: this quarantine has kicked my ...
+✅ [MO-EVOLMD] escenario2.2 TERMINADO.
+
+🎬 --- ESCENARIO3 ---
+
+🚀 [BASELINE] Iniciando escenario3 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario3/escenario3.1
+    📄 Ref: update our action center has b...
+✅ [BASELINE] escenario3.1 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario3 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario3/escenario3.1
+    📄 Ref: update our action center has b...
+✅ [MO-EVOLMD] escenario3.1 TERMINADO.
+
+🚀 [BASELINE] Iniciando escenario3 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario3/escenario3.2
+    📄 Ref: update our action center has b...
+✅ [BASELINE] escenario3.2 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario3 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario3/escenario3.2
+    📄 Ref: update our action center has b...
+✅ [MO-EVOLMD] escenario3.2 TERMINADO.
+
+🎬 --- ESCENARIO4 ---
+
+🚀 [BASELINE] Iniciando escenario4 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario4/escenario4.1
+    📄 Ref: why dont youwake me up when co...
+✅ [BASELINE] escenario4.1 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario4 | Run 1
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario4/escenario4.1
+    📄 Ref: why dont youwake me up when co...
+✅ [MO-EVOLMD] escenario4.1 TERMINADO.
+
+🚀 [BASELINE] Iniciando escenario4 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_original/escenario4/escenario4.2
+    📄 Ref: why dont youwake me up when co...
+✅ [BASELINE] escenario4.2 TERMINADO.
+
+🚀 [MO-EVOLMD] Iniciando escenario4 | Run 2
+    📂 Salida: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario4/escenario4.2
+    📄 Ref: why dont youwake me up when co...
+✅ [MO-EVOLMD] escenario4.2 TERMINADO.

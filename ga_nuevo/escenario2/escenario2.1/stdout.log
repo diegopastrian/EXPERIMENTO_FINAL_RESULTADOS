@@ -1,0 +1,535 @@
+⚡ Cargando modelos de métricas (SBERT y Spacy)...
+✅ Modelos cargados correctamente.
+1/5 Preparando directorio del experimento...
+   → Todos los archivos se guardarán en: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.1/2026-01-16_13-38-13
+2/5 Generando población inicial de 100 individuos...
+Generando la población inicial...
+Población de 100 individuos generada.
+3/5 Generando data para la población inicial...
+4/5 Evaluando fitness inicial (SBERT + Diversidad)...
+5/5 Iniciando evolución NSGA-II...
+📊 Evaluando población inicial (Multiobjetivo)...
+
+🌀 Generación 1/100
+   → Max Fid: 0.8139 | Max Div Ind: 0.7176
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 250.67s
+
+🌀 Generación 2/100
+   → Max Fid: 0.8560 | Max Div Ind: 0.7176
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 249.81s
+
+🌀 Generación 3/100
+   → Max Fid: 0.8560 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 253.89s
+
+🌀 Generación 4/100
+   → Max Fid: 0.8766 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 258.85s
+
+🌀 Generación 5/100
+   → Max Fid: 0.8766 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 253.80s
+
+🌀 Generación 6/100
+   → Max Fid: 0.8898 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 272.89s
+
+🌀 Generación 7/100
+   → Max Fid: 0.8898 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 250.62s
+
+🌀 Generación 8/100
+   → Max Fid: 0.8898 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 270.49s
+
+🌀 Generación 9/100
+   → Max Fid: 0.8898 | Max Div Ind: 0.7599
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 273.06s
+
+🌀 Generación 10/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7832
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 254.87s
+
+🌀 Generación 11/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7832
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 253.78s
+
+🌀 Generación 12/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7873
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 259.20s
+
+🌀 Generación 13/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7873
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 265.76s
+
+🌀 Generación 14/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7873
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 253.23s
+
+🌀 Generación 15/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7873
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 272.62s
+
+🌀 Generación 16/100
+   → Max Fid: 0.8910 | Max Div Ind: 0.7887
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 248.58s
+
+🌀 Generación 17/100
+   → Max Fid: 0.9016 | Max Div Ind: 0.7887
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 253.00s
+
+🌀 Generación 18/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.7947
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 267.49s
+
+🌀 Generación 19/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.7947
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 268.75s
+
+🌀 Generación 20/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3481 | Entropía: 0.6609
+   → Tiempo Gen: 265.10s
+
+🌀 Generación 21/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 269.99s
+
+🌀 Generación 22/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 265.56s
+
+🌀 Generación 23/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 266.01s
+
+🌀 Generación 24/100
+   → Max Fid: 0.9031 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 271.21s
+
+🌀 Generación 25/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 258.92s
+
+🌀 Generación 26/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 278.83s
+
+🌀 Generación 27/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 281.01s
+
+🌀 Generación 28/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 280.57s
+
+🌀 Generación 29/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 285.00s
+
+🌀 Generación 30/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 275.31s
+
+🌀 Generación 31/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 288.27s
+
+🌀 Generación 32/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 269.15s
+
+🌀 Generación 33/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8098
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 265.48s
+
+🌀 Generación 34/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 259.57s
+
+🌀 Generación 35/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 255.46s
+
+🌀 Generación 36/100
+   → Max Fid: 0.9164 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 265.06s
+
+🌀 Generación 37/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 279.86s
+
+🌀 Generación 38/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 264.64s
+
+🌀 Generación 39/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8250
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 250.99s
+
+🌀 Generación 40/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 270.03s
+
+🌀 Generación 41/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 268.32s
+
+🌀 Generación 42/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 257.81s
+
+🌀 Generación 43/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 263.86s
+
+🌀 Generación 44/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 254.72s
+
+🌀 Generación 45/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 277.71s
+
+🌀 Generación 46/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 262.91s
+
+🌀 Generación 47/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 273.43s
+
+🌀 Generación 48/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 280.56s
+
+🌀 Generación 49/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 275.19s
+
+🌀 Generación 50/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 249.73s
+
+🌀 Generación 51/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8434
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 280.45s
+
+🌀 Generación 52/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 280.96s
+
+🌀 Generación 53/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 279.89s
+
+🌀 Generación 54/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3575 | Entropía: 0.6861
+   → Tiempo Gen: 274.65s
+
+🌀 Generación 55/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 270.72s
+
+🌀 Generación 56/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 281.34s
+
+🌀 Generación 57/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 284.93s
+
+🌀 Generación 58/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 287.54s
+
+🌀 Generación 59/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 275.40s
+
+🌀 Generación 60/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 285.05s
+
+🌀 Generación 61/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 276.85s
+
+🌀 Generación 62/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 277.94s
+
+🌀 Generación 63/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 272.39s
+
+🌀 Generación 64/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 284.79s
+
+🌀 Generación 65/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 266.17s
+
+🌀 Generación 66/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 276.41s
+
+🌀 Generación 67/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 274.85s
+
+🌀 Generación 68/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8451
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 291.75s
+
+🌀 Generación 69/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8507
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 284.25s
+
+🌀 Generación 70/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8507
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 291.91s
+
+🌀 Generación 71/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8507
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 291.05s
+
+🌀 Generación 72/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8507
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 277.61s
+
+🌀 Generación 73/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 286.30s
+
+🌀 Generación 74/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 277.84s
+
+🌀 Generación 75/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 281.50s
+
+🌀 Generación 76/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 282.84s
+
+🌀 Generación 77/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 267.32s
+
+🌀 Generación 78/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 272.63s
+
+🌀 Generación 79/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 271.23s
+
+🌀 Generación 80/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 268.89s
+
+🌀 Generación 81/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 271.74s
+
+🌀 Generación 82/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 285.16s
+
+🌀 Generación 83/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 273.64s
+
+🌀 Generación 84/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 272.58s
+
+🌀 Generación 85/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 255.40s
+
+🌀 Generación 86/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 269.81s
+
+🌀 Generación 87/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 276.24s
+
+🌀 Generación 88/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 279.34s
+
+🌀 Generación 89/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 257.99s
+
+🌀 Generación 90/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 276.41s
+
+🌀 Generación 91/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 274.71s
+
+🌀 Generación 92/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 266.67s
+
+🌀 Generación 93/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 272.70s
+
+🌀 Generación 94/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 273.10s
+
+🌀 Generación 95/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 275.95s
+
+🌀 Generación 96/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 283.57s
+
+🌀 Generación 97/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 283.41s
+
+🌀 Generación 98/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 273.65s
+
+🌀 Generación 99/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 276.08s
+
+🌀 Generación 100/100
+   → Max Fid: 0.9452 | Max Div Ind: 0.8672
+   → Inercia Global: 0.3581 | Entropía: 0.6815
+   → Tiempo Gen: 281.37s
+📈 Historial guardado en: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.1/2026-01-16_13-38-13/evolucion_metricas.csv
+💾 Guardando Frente de Pareto final...
+
+6/6 Ejecutando análisis automático (TOPSIS + MMR)...
+
+🧠 Iniciando Análisis Post-Hoc en: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.1/2026-01-16_13-38-13
+ Análisis MCDM (TOPSIS + MMR)...
+ Candidatos viables: 91 (Filtrados: 9)
+  Pesos Entropy: Fidelidad=0.770 | Diversidad=0.230
+
+ TOP 5 SELECCIÓN:
+ #1 [Score:0.850] Role: a normal person | Fid:0.92/Div:0.44
+     Preview: "Quarantine has made my depression worse, thanks to the void in my work and routi..."
+ #2 [Score:0.174] Role: an artist | Fid:0.28/Div:0.78
+     Preview: "Stay sane, folks! Amidst this lockdown chaos, let's not get lost in a sea of mis..."
+ #3 [Score:0.176] Role: an artist | Fid:0.29/Div:0.75
+     Preview: "A somber cityscape, shrouded in mist, serves as the backdrop for a bold, red 'X'..."
+ #4 [Score:0.156] Role: a healthcare worker | Fid:0.22/Div:0.80
+     Preview: "As a healthcare worker on the frontlines, I've witnessed firsthand the devastati..."
+ #5 [Score:0.162] Role: a patrol officer | Fid:0.23/Div:0.81
+     Preview: "Newsflash: Corona is still here and we're all going to make it through this... i..."
+✅ Selección guardada en: final_selection_hybrid.json
+
+✅ Proceso completado. Resultados guardados en: /home/colossus/LLM/EXPERIMENTO_FINAL/ga_nuevo/escenario2/escenario2.1/2026-01-16_13-38-13

@@ -1,0 +1,132 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on how social distancing and quarantine measures have impacted your mental health during this time, incorporating your personal experiences with anxiety and isolation.",
+    "keywords": [
+      "social distancing",
+      "quarantine measures",
+      "mental health",
+      "isolation",
+      "anxiety",
+      "personal perspective",
+      "reflection"
+    ],
+    "objetivos": [
+      0.9109864234924316,
+      0.4340076446533203
+    ],
+    "generated_data": "Quarantine has amplified my depression's impact, thanks to the void in my work and routine. I'm now avoiding my phone due to the constant corona-related updates, which only fuels my anxiety and drives me crazy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9109864234924316,
+      "diversity_individual": 0.4340076446533203,
+      "pop_inertia": 0.32816829681396487,
+      "pop_entropy": 0.6658246834255296
+    },
+    "topsis_score": 0.8940851814100206
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about the challenges of navigating mask eroding guidelines during quarantine, expressing your frustration and feeling stuck while trying to keep up with ever-changing rules and fearing you'll be perpetually foiling testing by not following protocols at home.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "foiling",
+      "testing",
+      "home",
+      "perplex"
+    ],
+    "objetivos": [
+      0.2437433898448944,
+      0.7562997192144394
+    ],
+    "generated_data": "I'm so done with these mask eroding guidelines! They're driving me crazy, especially since I've been stuck at home for weeks. Every time I think I've got the hang of it, a new rule comes along and I'm back to square one. And don't even get me started on testing - I'm terrified I'll perpetually foil their efforts by not following protocols to the letter. It's like they're intentionally trying to make my life harder.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2437433898448944,
+      "diversity_individual": 0.7562997192144394,
+      "pop_inertia": 0.3579496765136719,
+      "pop_entropy": 0.6766109805280308
+    },
+    "fitness": 0,
+    "topsis_score": 0.11121620264079579
+  },
+  {
+    "role": "an artist",
+    "topic": "distant study and online cultivate",
+    "prompt": "As a struggling artist during confinement, write about how you're using distant study and online cultivation to break free from feelings of being stuck and perplexed by the constant influx of information, and find creative ways to express your emotions.",
+    "keywords": [
+      "stuck",
+      "perplex",
+      "confinement",
+      "creative"
+    ],
+    "objetivos": [
+      0.22107315063476562,
+      0.7770184576511383
+    ],
+    "generated_data": "As an artist confined to my own space, I've found myself stuck in a cycle of anxiety and creativity. Distant study and online cultivation have become my lifeline, helping me break free from the overwhelming influx of information. By exploring new digital tools and online courses, I'm learning to harness my emotions and find creative outlets for expression – be it through digital art, music, or writing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.22107315063476562,
+      "diversity_individual": 0.7770184576511383,
+      "pop_inertia": 0.3474829864501953,
+      "pop_entropy": 0.668209121662853
+    },
+    "fitness": 0,
+    "topsis_score": 0.11005454276737298
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Imagine being a skilled hunter, feeling stuck and frustrated due to quarantine restrictions, as you discuss the importance of paw hygiene and sanitization techniques with friends who are adept at adapting to new situations.",
+    "keywords": [
+      "hunting",
+      "frustration",
+      "stuck",
+      "worked up",
+      "adept",
+      "is",
+      "perplex"
+    ],
+    "objetivos": [
+      0.31390607357025146,
+      0.7076527774333954
+    ],
+    "generated_data": "I'm so worked up about this hunting trip being put on hold due to quarantine! I'm a skilled hunter, but feeling stuck and frustrated doesn't help my paw hygiene game. It's crucial we're all adept at sanitizing our paws regularly, especially when we are out hunting. Is it really that hard to keep those paws clean?!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.31390607357025146,
+      "diversity_individual": 0.7076527774333954,
+      "pop_inertia": 0.34367591857910157,
+      "pop_entropy": 0.6684026677728597
+    },
+    "fitness": 0,
+    "topsis_score": 0.16053744555587446
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As the world becomes stuck in a cycle of false information during this pandemic, create a policy brief that outlines strategies to palliate the spread of misinformation on social media and verify credible sources to protect people's abodes from the chaos.",
+    "keywords": [
+      "fake news",
+      "abode",
+      "stuck",
+      "verifying information",
+      "social media",
+      "quarantine",
+      "palliate"
+    ],
+    "objetivos": [
+      0.30216184258461,
+      0.7563623785972595
+    ],
+    "generated_data": "As policymakers, it's crucial we address the surge in fake news amidst the quarantine chaos. To palliate the situation, we propose a multi-pronged approach: verifying credible sources through reputable fact-checking platforms and increasing transparency on social media by promoting trusted information hubs. By doing so, we can safeguard people's abodes from misinformation, reducing anxiety and promoting a safer online environment.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.30216184258461,
+      "diversity_individual": 0.7563623785972595,
+      "pop_inertia": 0.3436835098266602,
+      "pop_entropy": 0.6699809216312628
+    },
+    "fitness": 0,
+    "topsis_score": 0.15657931218481927
+  }
+]

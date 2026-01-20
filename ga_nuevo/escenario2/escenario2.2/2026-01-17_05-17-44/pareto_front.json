@@ -1,0 +1,2514 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on how social distancing and quarantine measures have impacted your mental health during this time, incorporating your personal experiences with anxiety and isolation.",
+    "keywords": [
+      "social distancing",
+      "quarantine measures",
+      "mental health",
+      "isolation",
+      "anxiety",
+      "personal perspective",
+      "reflection"
+    ],
+    "objetivos": [
+      0.9109864234924316,
+      0.4340076446533203
+    ],
+    "generated_data": "Quarantine has amplified my depression's impact, thanks to the void in my work and routine. I'm now avoiding my phone due to the constant corona-related updates, which only fuels my anxiety and drives me crazy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9109864234924316,
+      "diversity_individual": 0.4340076446533203,
+      "pop_inertia": 0.32816829681396487,
+      "pop_entropy": 0.6658246834255296
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on your experiences during the quarantine and how it's affecting your mental health, mentioning specific struggles with depression and the disruption to your daily routine. Incorporate personal anecdotes about testing and coping mechanisms.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "emotional reflection on",
+      "struggles",
+      "depression",
+      "routine",
+      "testing",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.9231730699539185,
+      0.422901451587677
+    ],
+    "generated_data": "Quarantine's got me feeling stuck in a rut – my depression's taken a hit since my work and routine are MIA now. I'm avoiding my phone, too, 'cause everyone's going crazy sending Corona stuff... don't blame them, but jeez, the anxiety's got me climbing the walls",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9231730699539185,
+      "diversity_individual": 0.422901451587677,
+      "pop_inertia": 0.3416315460205078,
+      "pop_entropy": 0.6724237046195076
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist, create a poem that explores the emotional struggles of adjusting to life during the pandemic, highlighting the themes of depression, challenges, and feeling stuck, while incorporating vivid colors that represent resilience.",
+    "keywords": [
+      "adjusting",
+      "depression",
+      "challenges",
+      "stuck",
+      "colors"
+    ],
+    "objetivos": [
+      0.21113529801368713,
+      0.7846658825874329
+    ],
+    "generated_data": "In hues of indigo, my soul is stuck, / Depression's heavy shroud, my heart does pluck. / The pandemic's dark veil, it's hard to adjust, / Colors muted, like my mood, in perpetual distrust. / But still I search for rays of hope and light, / Amidst the chaos, a glimmer takes flight. / In scarlet red, I find courage bold, / A fire that fuels my spirit, young and old.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.21113529801368713,
+      "diversity_individual": 0.7846658825874329,
+      "pop_inertia": 0.32905208587646484,
+      "pop_entropy": 0.6666939011295887
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Share your honest thoughts on how social distancing measures have personally affected you during this quarantine, highlighting any specific challenges with maintaining mental well-being and coping strategies to promote positive changes.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "confinement",
+      "personal experiences",
+      "anxiety",
+      "depression",
+      "distancing measures",
+      "effects",
+      "promote"
+    ],
+    "objetivos": [
+      0.8956438302993774,
+      0.45790553092956543
+    ],
+    "generated_data": "Quarantine has amplified my depression symptoms, and the lack of routine is making things worse. I've stopped checking my phone due to overwhelming anxiety from constant Corona-related updates.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8956438302993774,
+      "diversity_individual": 0.45790553092956543,
+      "pop_inertia": 0.34972419738769533,
+      "pop_entropy": 0.6749508936968387
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a personal reflection on how you're adjusting to life under social distancing restrictions during this long quarantine, highlighting your struggles with mental health and the need for creative ways to cope with feelings of being stuck at home.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.7820781469345093,
+      0.5139411091804504
+    ],
+    "generated_data": "Quarantine's got me feeling stuck and anxious, and I'm struggling to adjust to these new restrictions. It's hard not to get caught up in the constant stream of corona updates on my phone, but sometimes I just need a break from it all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7820781469345093,
+      "diversity_individual": 0.5139411091804504,
+      "pop_inertia": 0.3509235000610352,
+      "pop_entropy": 0.6720169642315537
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on your personal struggles with depression during quarantine, and explore how social distancing practices can be maintained while working remotely or continuing online schooling, highlighting the importance of finding healthy coping mechanisms.",
+    "keywords": [
+      "remote work",
+      "online schooling",
+      "quarantine",
+      "isolation",
+      "depression",
+      "police officer",
+      "struggling",
+      "reflecting"
+    ],
+    "objetivos": [
+      0.7241150140762329,
+      0.5141299366950989
+    ],
+    "generated_data": "Quarantine has been a struggle for me, especially since my work routine got disrupted. I'm trying to stay connected through remote work, but it's hard when everyone around me is going crazy with corona updates. It's like they're suffocating me from the outside in.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7241150140762329,
+      "diversity_individual": 0.5141299366950989,
+      "pop_inertia": 0.3564483261108398,
+      "pop_entropy": 0.6702675259056134
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write about your personal experience with hand hygiene during the quarantine, focusing on the emotional frustration of feeling stuck at home and the importance of washing hands frequently to combat anxiety.",
+    "keywords": [
+      "frustration",
+      "emotional",
+      "constant",
+      "home",
+      "is",
+      "quarantine",
+      "during",
+      "why",
+      "frustrations",
+      "stuck",
+      "testing",
+      "hand",
+      "hygiene",
+      "perplex"
+    ],
+    "objetivos": [
+      0.6286097168922424,
+      0.5474253594875336
+    ],
+    "generated_data": "I'm stuck at home during this quarantine and it's driving me crazy! I feel like my frustrations are constant and all-consuming. Why do I have to test negative every day, but still be trapped here? Hand hygiene has become a ritual for me, an attempt to regain control over something. Washing my hands frequently is the only thing that calms my anxious mind, reminding me that there's still something I can do to stay safe.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6286097168922424,
+      "diversity_individual": 0.5474253594875336,
+      "pop_inertia": 0.345622673034668,
+      "pop_entropy": 0.6758354212965232
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write about the challenges of sticking to social distancing practices during this quarantine and how you're adapting to the new daily routine despite feeling restricted.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.35605692863464355,
+      0.7072017192840576
+    ],
+    "generated_data": "I'm still trying to adjust to these new restrictions and it's been tough. I feel like I'm stuck in a rut, constantly worrying about what I can and can't do.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35605692863464355,
+      "diversity_individual": 0.7072017192840576,
+      "pop_inertia": 0.327752685546875,
+      "pop_entropy": 0.6687457779005846
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "distant study and online cultivate",
+    "prompt": "Write about your struggles with distant studying at home during quarantine, mentioning specific frustrations like anxiety and feeling stuck, emphasizing how it affects your daily routine.",
+    "keywords": [
+      "frustrations",
+      "anxiety",
+      "stuck",
+      "home",
+      "perplex"
+    ],
+    "objetivos": [
+      0.691328763961792,
+      0.5265266597270966
+    ],
+    "generated_data": "I'm stuck in a rut, feeling frustrated and anxious as I try to study from home during this quarantine. The constant influx of corona-related news is driving me up the wall, making me feel even more trapped and unable to focus on my online coursework.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.691328763961792,
+      "diversity_individual": 0.5265266597270966,
+      "pop_inertia": 0.35395713806152346,
+      "pop_entropy": 0.6799222531717047
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Generate a post discussing common struggles during quarantine and how people can effectively adjust to new social distancing norms while coping with stress and anxiety.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.7873378396034241,
+      0.48866480588912964
+    ],
+    "generated_data": "Quarantine's got me feeling stuck! Restrictions are in place, but that doesn't mean my mind is easy. It's tough adjusting to this new norm, but I'm trying to find ways to cope with the stress and anxiety. Anyone else struggling? Let's help each other out.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7873378396034241,
+      "diversity_individual": 0.48866480588912964,
+      "pop_inertia": 0.35395713806152346,
+      "pop_entropy": 0.6799222531717047
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Reflect on why hand hygiene is crucial during this quarantine, is it really making a difference in our daily lives?",
+    "keywords": [
+      "is",
+      "quarantine",
+      "why",
+      "during",
+      "reflection",
+      "crucial",
+      "hygiene",
+      "hand"
+    ],
+    "objetivos": [
+      0.6609271764755249,
+      0.5298324823379517
+    ],
+    "generated_data": "Quarantine has made me realize the importance of hand hygiene more than ever. During this time, I've noticed that taking extra precautions with hand sanitizer and soap can make all the difference. It's not just about preventing the spread of Corona; it's also about maintaining our mental sanity. With everyone going crazy over corona updates on their phones, it's crucial to prioritize personal hygiene to avoid getting caught up in the anxiety.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6609271764755249,
+      "diversity_individual": 0.5298324823379517,
+      "pop_inertia": 0.33815677642822267,
+      "pop_entropy": 0.678146212857876
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about your feelings of being stuck during this quarantine and how the constantly changing mask eroding guidelines are driving you up the wall with frustration, feeling like nothing works out as it should be.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "good",
+      "worked up",
+      "is",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.6268618106842041,
+      0.5543957054615021
+    ],
+    "generated_data": "I'm stuck in this quarantine quagmire, where every little thing sets me off. The mask eroding guidelines have got me worked up - they're constantly changing, and I feel like I'm walking on eggshells, trying to keep up. Nothing seems to be going right, and the frustration is building up inside me like a pressure cooker about to blow.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6268618106842041,
+      "diversity_individual": 0.5543957054615021,
+      "pop_inertia": 0.33815677642822267,
+      "pop_entropy": 0.678146212857876
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about struggling to adjust to new COVID-19 restrictions during quarantine, feeling stuck and anxious, and the importance of effective testing and tracing in this situation.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.7169672250747681,
+      0.5226849913597107
+    ],
+    "generated_data": "I'm still trying to adjust to these new restrictions during quarantine. Feeling stuck at home with no end in sight is driving me crazy and my anxiety levels are through the roof. I just wish they could figure out a way to test and trace effectively so we can get back to normal already.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7169672250747681,
+      "diversity_individual": 0.5226849913597107,
+      "pop_inertia": 0.3454022216796875,
+      "pop_entropy": 0.675315616142911
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Share your thoughts on the emotional impact of social distancing measures on mental health, highlighting how personal experiences with restriction and quarantine have affected you.",
+    "keywords": [
+      "personal experiences",
+      "social distancing",
+      "restricton",
+      "mental health",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.8098424077033997,
+      0.4768282175064087
+    ],
+    "generated_data": "I've felt a significant spike in my depression since this quarantine started, mostly due to the lack of structure and routine in my daily life. The constant stream of corona-related updates from friends and family has only amplified my anxiety, making it hard for me to cope with the restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8098424077033997,
+      "diversity_individual": 0.4768282175064087,
+      "pop_inertia": 0.3473048782348633,
+      "pop_entropy": 0.6792308121758354
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a thought-provoking art piece that illustrates the impact of misinformation about COVID-19, emphasizing the importance of verifying information and highlighting how false news can spread like a virus, while also capturing the constant anxiety it causes, with grandness echoing through your creative vision.",
+    "keywords": [
+      "covid 19",
+      "constant",
+      "grandness",
+      "echoing",
+      "verifying information",
+      "spreading",
+      "anxiety",
+      "stuck"
+    ],
+    "objetivos": [
+      0.17286638915538788,
+      0.8189181387424469
+    ],
+    "generated_data": "A kaleidoscope of distorted faces swirls in a vortex, their mouths agape as if screaming in unison. The once-clear sky is now a perpetual storm cloud, with lightning bolts of misinformation striking at random, spreading chaos and anxiety throughout the landscape. In the distance, a lone figure stands, shielded from the tempest by a magnifying glass, meticulously verifying information to cut through the constant din. As the grandness of this echoing chaos subsides, the faces begin to fade, replaced by the gentle glow of truth, illuminating a path forward.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17286638915538788,
+      "diversity_individual": 0.8189181387424469,
+      "pop_inertia": 0.3322336196899414,
+      "pop_entropy": 0.6751212524440886
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on how the COVID-19 pandemic has affected your daily life and mental health, specifically discussing how tracing efforts and overwhelming news have influenced your usage of the phone and coping mechanisms to manage anxiety.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.8039500713348389,
+      0.4854850769042969
+    ],
+    "generated_data": "This quarantine has been a nightmare for my mental health - the constant phone notifications from contact tracing apps and breaking coronavirus news are driving me crazy! I'm trying to cope with anxiety by limiting my screen time, but it's hard when every notification feels like a ticking time bomb",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8039500713348389,
+      "diversity_individual": 0.4854850769042969,
+      "pop_inertia": 0.3585799026489258,
+      "pop_entropy": 0.6709445262884475
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about the frustration of navigating ever-changing mask eroding guidelines during quarantine, where you feel stuck and good intentions are undermined, resulting in a sense of being worked up and perplexed.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "good",
+      "worked up",
+      "is",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.6489311456680298,
+      0.5346243381500244
+    ],
+    "generated_data": "Quarantine's got me feeling like I'm stuck in a never-ending loop with mask eroding guidelines constantly changing on me. It's like they're intentionally trying to make my head spin - every good intention I have is thwarted, leaving me worked up and perplexed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6489311456680298,
+      "diversity_individual": 0.5346243381500244,
+      "pop_inertia": 0.33690902709960935,
+      "pop_entropy": 0.6755544502242378
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "distant study and online cultivate",
+    "prompt": "Write about how COVID-19 has affected your online learning experience and share your concerns about verifying information during this pandemic era when you feel stuck in a routine.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.311353862285614,
+      0.7199168801307678
+    ],
+    "generated_data": "COVID-19 has really put the brakes on my online learning, making me feel stuck in a rut. I'm worried about verifying information, especially with all the misinformation floating around - it's like trying to find a needle in a haystack!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.311353862285614,
+      "diversity_individual": 0.7199168801307678,
+      "pop_inertia": 0.36723617553710936,
+      "pop_entropy": 0.6624753890042598
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As the world becomes stuck in a cycle of false information during this pandemic, create a policy brief that outlines strategies to palliate the spread of misinformation on social media and verify credible sources to protect people's abodes from the chaos.",
+    "keywords": [
+      "fake news",
+      "abode",
+      "stuck",
+      "verifying information",
+      "social media",
+      "quarantine",
+      "palliate"
+    ],
+    "objetivos": [
+      0.30216184258461,
+      0.7563623785972595
+    ],
+    "generated_data": "As policymakers, it's crucial we address the surge in fake news amidst the quarantine chaos. To palliate the situation, we propose a multi-pronged approach: verifying credible sources through reputable fact-checking platforms and increasing transparency on social media by promoting trusted information hubs. By doing so, we can safeguard people's abodes from misinformation, reducing anxiety and promoting a safer online environment.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.30216184258461,
+      "diversity_individual": 0.7563623785972595,
+      "pop_inertia": 0.3436835098266602,
+      "pop_entropy": 0.6699809216312628
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on your current state and describe how the economic impact of the coronavirus pandemic is affecting you personally, highlighting the overwhelming feelings of anxiety when trying to stay informed through phone updates, while also grappling with uncertainty surrounding contact tracing measures.",
+    "keywords": [
+      "phone",
+      "overwhelmed",
+      "tracing",
+      "anxiety",
+      "coronavirus",
+      "uncertainty",
+      "statement",
+      "perplex"
+    ],
+    "objetivos": [
+      0.431124210357666,
+      0.6766597032546997
+    ],
+    "generated_data": "I'm overwhelmed by the constant stream of coronavirus updates on my phone, it's like a never-ending nightmare. The economic impact is taking its toll on me personally, leaving me feeling anxious and uncertain about what's to come. I'm struggling to make sense of the contact tracing measures and their effectiveness in slowing down the spread, it's all so perplexing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.431124210357666,
+      "diversity_individual": 0.6766597032546997,
+      "pop_inertia": 0.35362476348876953,
+      "pop_entropy": 0.6643571899763835
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about your experience with verifying COVID-19 test results during quarantine, focusing on the importance of staying informed without getting stuck in anxiety-inducing news cycles.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.5584983825683594,
+      0.6069804131984711
+    ],
+    "generated_data": "Verifying my COVID-19 test results has been a necessary evil during this quarantine. I've fallen into the trap of constantly checking for updates, only to get stuck in an endless cycle of fear-mongering headlines and misinformation. It's hard not to feel overwhelmed when everyone around me is sharing their own grand claims about testing and tracing, but I'm trying to stay informed without getting lost in the chaos.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5584983825683594,
+      "diversity_individual": 0.6069804131984711,
+      "pop_inertia": 0.35993400573730466,
+      "pop_entropy": 0.6683731170851331
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Describe your experience with tracking and tracing during quarantine, focusing on the inadequacies and frustrations that come with inconsistent mask eroding guidelines.",
+    "keywords": [
+      "tracing",
+      "frustration",
+      "worked up",
+      "inadequate",
+      "perplex"
+    ],
+    "objetivos": [
+      0.13991041481494904,
+      0.8372063636779785
+    ],
+    "generated_data": "I'm worked up about the tracing process being a total joke - it's like they're not even trying to contain this thing! The mask eroding guidelines are all over the place, leaving me feeling frustrated and perplexed. It's like they expect us to just magically adapt to these new rules every other day.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.13991041481494904,
+      "diversity_individual": 0.8372063636779785,
+      "pop_inertia": 0.3620769500732422,
+      "pop_entropy": 0.6684091294083461
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a convention individual",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "As you're stuck in quarantine, reflect on the importance of paw hygiene and sanitization, considering how restrictions are affecting your daily routine and the anxiety it brings.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.5891962051391602,
+      0.5962066948413849
+    ],
+    "generated_data": "I never thought I'd be so stuck on paw hygiene during this quarantine, but it's actually been a lifesaver. With everyone going crazy online about corona stuff, I'm adjusting my routine to minimize contact and maximize cleanliness – it's helped calm my nerves and keep me from feeling completely anxious.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5891962051391602,
+      "diversity_individual": 0.5962066948413849,
+      "pop_inertia": 0.36724159240722654,
+      "pop_entropy": 0.6743506307102097
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Write a concise public health advisory about coronavirus, addressing feelings of frustration and being stuck in quarantine, highlighting the importance of following guidelines to stay safe and 'good' despite feeling 'worked up'.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "good",
+      "worked up",
+      "is",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.8098211288452148,
+      0.48463380336761475
+    ],
+    "generated_data": "Stuck in quarantine? Feeling frustrated and worked up? Stay safe, not sorry! Follow these simple guidelines to keep yourself and others protected from coronavirus. Don't let anxiety drive you crazy - take control of your situation and do what's good for you.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8098211288452148,
+      "diversity_individual": 0.48463380336761475,
+      "pop_inertia": 0.36975345611572263,
+      "pop_entropy": 0.67779736549827
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a convention individual",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Reflecting on your recent quarantine experience, describe how maintaining good paw hygiene during times of social distancing can positively impact mental health and reduce feelings of anxiety and depression while in confinement.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "confinement",
+      "personal experiences",
+      "anxiety",
+      "depression",
+      "distancing measures",
+      "effects",
+      "promote"
+    ],
+    "objetivos": [
+      0.4832976460456848,
+      0.6474700272083282
+    ],
+    "generated_data": "Reflecting on my recent quarantine experience, I realized that maintaining good paw hygiene was a game-changer for my mental health. By keeping my paws clean and sanitized, I felt more grounded and centered, which significantly reduced my anxiety and depression symptoms. It's amazing how something as simple as washing your paws regularly can have such a profound impact on one's mood when stuck in confinement.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4832976460456848,
+      "diversity_individual": 0.6474700272083282,
+      "pop_inertia": 0.3615458679199219,
+      "pop_entropy": 0.6667489821165132
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hand hygienics and sanitation",
+    "prompt": "As a leading expert in public health, explain why hand hygienics is essential during quarantine, mentioning the beneficial effects of washing with soap and water, and how it can help foil the spread of unwanted diseases. Represent this crucial information in a way that is representative of the paw-some habits people should adopt.",
+    "keywords": [
+      "during",
+      "quarantine",
+      "beneficial",
+      "paw",
+      "foiling",
+      "incessant",
+      "represent",
+      "why",
+      "essential",
+      "hygienics"
+    ],
+    "objetivos": [
+      0.38973569869995117,
+      0.6979510188102722
+    ],
+    "generated_data": "As your trusted authority on public health, I'm here to emphasize why hand hygienics are essential during quarantine. Washing your hands with soap and water can be beneficial in foiling the spread of unwanted diseases. It's crucial to represent this habit as a paw-some routine that you should adopt during this challenging time, ensuring that you're not just surviving but thriving.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.38973569869995117,
+      "diversity_individual": 0.6979510188102722,
+      "pop_inertia": 0.3566143035888672,
+      "pop_entropy": 0.6622283874525369
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As an artist, describe a mural that illustrates the importance of hospital preparedness for COVID-19, incorporating vivid imagery and colors to convey the concept of verifying information and not getting stuck in anxiety, with a hint of grandness, while subtly referencing the pandemic's impact on mental health.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.2455686330795288,
+      0.762040913105011
+    ],
+    "generated_data": "In my mural, 'Vigilant Vigils,' I depict a majestic tree, its trunk adorned with glowing orbs representing verified facts and trusted sources, as if illuminating the path forward. Amidst the branches, swirling clouds of anxiety take shape, yet they're anchored by sturdy roots symbolizing resilience. The colors – soothing blues, calming greens, and radiant yellows – evoke hope and clarity, reminding us to stay grounded amidst the chaos.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2455686330795288,
+      "diversity_individual": 0.762040913105011,
+      "pop_inertia": 0.3566143035888672,
+      "pop_entropy": 0.6622283874525369
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a vivid painting of a quarantined life, capturing the emotional state of being stuck at home amidst COVID-19's turbulent testing and tracing process. Explore the feelings of frustration and inadequacy through bold colors on your canvas.",
+    "keywords": [
+      "quarantine",
+      "stuck",
+      "home",
+      "emotional",
+      "state",
+      "frustrations",
+      "inadequate",
+      "testing",
+      "tracing",
+      "turbulent",
+      "colors",
+      "canvas"
+    ],
+    "objetivos": [
+      0.4176529049873352,
+      0.6898122727870941
+    ],
+    "generated_data": "Vibrant hues of anxiety swirl on my canvas as I paint the quarantine blues - a kaleidoscope of emotions, with turquoise representing the turbulence of testing and tracing, amber symbolizing the warmth of longing for freedom, and crimson depicting the frustration of being stuck at home. The colors bleed into each other, mirroring the emotional state of being trapped, yet yearning to break free from this turbulent cycle.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4176529049873352,
+      "diversity_individual": 0.6898122727870941,
+      "pop_inertia": 0.3566143035888672,
+      "pop_entropy": 0.6622283874525369
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a creative individual, craft a piece that captures the feeling of frustration and anxiety when bombarded with misinformation on social media, focusing on the perils of spreading fake news through your phone and how it can echo negatively throughout society.",
+    "keywords": [
+      "phone",
+      "spreading",
+      "frustration",
+      "echoing",
+      "social media",
+      "perplex"
+    ],
+    "objetivos": [
+      0.1838446706533432,
+      0.8135321289300919
+    ],
+    "generated_data": "As an artist, I'm constantly perplexed by the sea of misinformation on my phone. It's like a toxic echo chamber where half-truths and fabrications spread like wildfire, driving me to frustration and anxiety. The thought of perpetuating fake news through social media is a heavy burden that weighs on my creative soul.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1838446706533432,
+      "diversity_individual": 0.8135321289300919,
+      "pop_inertia": 0.355140380859375,
+      "pop_entropy": 0.6731121846998765
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write about overcoming the challenges of social distancing while dealing with depression, focusing on personal experiences and struggles with adjusting to new routines.",
+    "keywords": [
+      "stuck",
+      "adjusting",
+      "depression",
+      "challenges",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.3035247325897217,
+      0.733881950378418
+    ],
+    "generated_data": "I'm stuck in a rut, struggling to adjust to this new normal where I'm forced to distance myself from everyone. It's like my depression is thriving off these restrictions, making it hard for me to find motivation and purpose.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3035247325897217,
+      "diversity_individual": 0.733881950378418,
+      "pop_inertia": 0.3748204803466797,
+      "pop_entropy": 0.6752423492160393
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public health advisory poster about maintaining personal hygiene during quarantine, focusing on the importance of cleanliness to reduce anxiety and uncertainty, incorporating the question 'Why is it crucial to avoid touching your face during this time?' with visuals that demonstrate phone-free habits for better mental health.",
+    "keywords": [
+      "phone",
+      "why",
+      "during",
+      "uncertainty",
+      "quarantine",
+      "hygiene",
+      "perplex"
+    ],
+    "objetivos": [
+      0.6488208770751953,
+      0.5365866422653198
+    ],
+    "generated_data": "Maintain Personal Hygiene During Quarantine: Stay Clean, Reduce Anxiety! Why is it crucial to avoid touching your face? It's not just about germs, but also about calmness. Uncertainty can drive anxiety up the wall, but by staying phone-free and focused on hygiene habits, you'll breathe a sigh of relief. Practice good handwashing techniques, keep surfaces clean, and resist the temptation to touch your face. Your mental health (and those around you) will thank you. Stay safe, stay sane!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6488208770751953,
+      "diversity_individual": 0.5365866422653198,
+      "pop_inertia": 0.3748204803466797,
+      "pop_entropy": 0.6752423492160393
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflecting on the economic impact of the coronavirus pandemic, describe your daily struggles with tracing and frustration due to inadequate systems, highlighting how it's left you feeling worked up and perplexed.",
+    "keywords": [
+      "tracing",
+      "frustration",
+      "worked up",
+      "inadequate",
+      "perplex"
+    ],
+    "objetivos": [
+      0.11184699088335037,
+      0.8495698124170303
+    ],
+    "generated_data": "I'm still trying to wrap my head around this whole tracing thing, but honestly, it's just so frustrating. The lack of adequate systems has got me worked up and perplexed - I feel like I'm stuck in some kind of never-ending loop where every step forward is met with another hurdle. It's like they're speaking a different language or something...",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11184699088335037,
+      "diversity_individual": 0.8495698124170303,
+      "pop_inertia": 0.36892478942871093,
+      "pop_entropy": 0.6775567387189073
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Imagine being a skilled hunter, feeling stuck and frustrated due to quarantine restrictions, as you discuss the importance of paw hygiene and sanitization techniques with friends who are adept at adapting to new situations.",
+    "keywords": [
+      "hunting",
+      "frustration",
+      "stuck",
+      "worked up",
+      "adept",
+      "is",
+      "perplex"
+    ],
+    "objetivos": [
+      0.31390607357025146,
+      0.7076527774333954
+    ],
+    "generated_data": "I'm so worked up about this hunting trip being put on hold due to quarantine! I'm a skilled hunter, but feeling stuck and frustrated doesn't help my paw hygiene game. It's crucial we're all adept at sanitizing our paws regularly, especially when we are out hunting. Is it really that hard to keep those paws clean?!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.31390607357025146,
+      "diversity_individual": 0.7076527774333954,
+      "pop_inertia": 0.34367591857910157,
+      "pop_entropy": 0.6684026677728597
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "distant study and online cultivate",
+    "prompt": "As a struggling artist during confinement, write about how you're using distant study and online cultivation to break free from feelings of being stuck and perplexed by the constant influx of information, and find creative ways to express your emotions.",
+    "keywords": [
+      "stuck",
+      "perplex",
+      "confinement",
+      "creative"
+    ],
+    "objetivos": [
+      0.22107315063476562,
+      0.7770184576511383
+    ],
+    "generated_data": "As an artist confined to my own space, I've found myself stuck in a cycle of anxiety and creativity. Distant study and online cultivation have become my lifeline, helping me break free from the overwhelming influx of information. By exploring new digital tools and online courses, I'm learning to harness my emotions and find creative outlets for expression – be it through digital art, music, or writing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.22107315063476562,
+      "diversity_individual": 0.7770184576511383,
+      "pop_inertia": 0.3474829864501953,
+      "pop_entropy": 0.668209121662853
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write about why good hand hygiene is crucial during confinement, explaining what's crucial about washing hands with soap and water, and how it can help combat anxiety and depression like yours.",
+    "keywords": [
+      "crucial",
+      "is",
+      "hygiene",
+      "during",
+      "why",
+      "confinement",
+      "hand"
+    ],
+    "objetivos": [
+      0.36110958456993103,
+      0.7032685577869415
+    ],
+    "generated_data": "During this quarantine, I've come to realize the crucial importance of good hand hygiene. Why? Because when we're confined indoors, our minds are already racing with worries about our health and the world outside. But washing hands with soap and water is more than just a habit - it's a vital defense against anxiety and depression. It's a simple act that can help calm my nerves and give me a sense of control in these uncertain times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.36110958456993103,
+      "diversity_individual": 0.7032685577869415,
+      "pop_inertia": 0.3941175079345703,
+      "pop_entropy": 0.6669249113815663
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Explore the psychological impact of social distancing on individuals like yourself who are struggling with anxiety and depression, highlighting the personal adjustments and challenges that come with it.",
+    "keywords": [
+      "anxiety",
+      "depression",
+      "adjusting",
+      "challenges",
+      "social distancing",
+      "psychological impact"
+    ],
+    "objetivos": [
+      0.5457866787910461,
+      0.628272533416748
+    ],
+    "generated_data": "Social distancing has amplified my anxiety and depression, making it hard to adjust to this new normal. Constantly avoiding my phone due to overwhelming corona updates is taking a toll on my mental health.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5457866787910461,
+      "diversity_individual": 0.628272533416748,
+      "pop_inertia": 0.36163230895996096,
+      "pop_entropy": 0.6697109700860512
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Write about your concerns with hospital preparedness for Covid-19, mentioning instances where you felt stuck verifying information and dealing with grand expectations versus reality, highlighting the importance of accuracy and staying informed during this pandemic.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.3126123249530792,
+      0.7127556800842285
+    ],
+    "generated_data": "I'm worried about hospital preparedness for COVID-19 as I've seen firsthand how easily misinformation can spread. Feeling stuck verifying facts is frustrating when grand claims are made but not backed up. It's crucial to stay informed, not just relying on sensationalized headlines.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3126123249530792,
+      "diversity_individual": 0.7127556800842285,
+      "pop_inertia": 0.3554969787597656,
+      "pop_entropy": 0.6675087869864279
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflecting on your personal experiences during the quarantine, write about how it has affected your mental health and daily routine, highlighting the struggles you've faced with depression and anxiety.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "emotional reflection on",
+      "struggles",
+      "depression",
+      "routine",
+      "testing",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.8448241949081421,
+      0.4661029577255249
+    ],
+    "generated_data": "Quarantine's uncertainty has amplified my depression, as my usual routine crumbles. Avoiding my phone is a coping mechanism to escape the relentless anxiety-inducing Corona updates.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8448241949081421,
+      "diversity_individual": 0.4661029577255249,
+      "pop_inertia": 0.3815373229980469,
+      "pop_entropy": 0.675053370786849
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As I'm stuck in quarantine, I'm struggling to verify the grandness of my local hospital's preparedness for Covid-19, wondering if they're truly equipped to handle the pandemic's surge.",
+    "keywords": [
+      "covid 19",
+      "stuck",
+      "verifying information",
+      "grandness",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.4755992889404297,
+      0.6621280312538147
+    ],
+    "generated_data": "I'm stuck in quarantine and freaking out about verifying my local hospital's preparedness for Covid-19. It's hard to get a clear picture with all the misinformation circulating - I just want to know if they're truly ready for the surge.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4755992889404297,
+      "diversity_individual": 0.6621280312538147,
+      "pop_inertia": 0.3815373229980469,
+      "pop_entropy": 0.675053370786849
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on how the economic impact of the coronavirus pandemic has affected your daily routine and mental well-being, considering the role of phone usage and contact tracing in exacerbating feelings of anxiety and being overwhelmed.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.6239817142486572,
+      0.5887195467948914
+    ],
+    "generated_data": "this quarantine has taken a toll on my mental health, feeling anxious and overwhelmed by the constant stream of coronavirus updates on my phone. contact tracing apps are always asking for permission to access my location, making me feel like I'm under surveillance",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6239817142486572,
+      "diversity_individual": 0.5887195467948914,
+      "pop_inertia": 0.3694213104248047,
+      "pop_entropy": 0.6684184072976014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Craft a candid statement discussing your concerns with COVID-19 misinformation on social media, focusing on the overwhelming experience of navigating uncertain reports and perpetuating panic, while emphasizing the importance of fact-based tracing to curb the spread of anxiety.",
+    "keywords": [
+      "phone",
+      "overwhelmed",
+      "tracing",
+      "anxiety",
+      "coronavirus",
+      "uncertainty",
+      "statement",
+      "perplex"
+    ],
+    "objetivos": [
+      0.49177998304367065,
+      0.6357830464839935
+    ],
+    "generated_data": "I'm overwhelmed by the sheer amount of misinformation about coronavirus on my phone - it's like everyone's trying to outdo each other with doomsday statements. I just want some facts already! The uncertainty is driving me crazy, and I'm getting anxious just thinking about all the tracing apps popping up left and right. It's enough to make you go insane.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.49177998304367065,
+      "diversity_individual": 0.6357830464839935,
+      "pop_inertia": 0.3694213104248047,
+      "pop_entropy": 0.6684184072976014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Imagine you're stuck in quarantine, struggling with depression and anxiety caused by the economic impact of the coronavirus pandemic. Write about your emotions and fears as you navigate this difficult time.",
+    "keywords": [
+      "anxiety",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.44500455260276794,
+      0.6708696186542511
+    ],
+    "generated_data": "this lockdown has me on edge, my depression is suffocating me and every news update just fuels my anxiety - I'm terrified that our economy will never recover from this blow",
+    "metrics_detail": {
+      "fidelity_sbert": 0.44500455260276794,
+      "diversity_individual": 0.6708696186542511,
+      "pop_inertia": 0.3694213104248047,
+      "pop_entropy": 0.6684184072976014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Describe how the COVID-19 pandemic's economic impact affects your mental health and daily routine, focusing on feelings of anxiety.",
+    "keywords": [
+      "anxiety",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.3045683801174164,
+      0.7323815226554871
+    ],
+    "generated_data": "The constant stream of financial news has me on edge, wondering if I'll be able to make ends meet as my savings dwindle. The uncertainty is suffocating, fueling a sense of anxiety that's hard to shake",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3045683801174164,
+      "diversity_individual": 0.7323815226554871,
+      "pop_inertia": 0.35797714233398437,
+      "pop_entropy": 0.6668947000110504
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Generate a personal statement discussing how you feel overwhelmed by false information about COVID-19 on your phone, exacerbating your anxiety and uncertainty about the pandemic's tracing process.",
+    "keywords": [
+      "phone",
+      "overwhelmed",
+      "tracing",
+      "anxiety",
+      "coronavirus",
+      "uncertainty",
+      "statement",
+      "perplex"
+    ],
+    "objetivos": [
+      0.5148387551307678,
+      0.6352514326572418
+    ],
+    "generated_data": "I'm feeling utterly overwhelmed by the constant stream of misinformation about coronavirus on my phone. It's like everyone's got an 'expert' opinion, and I'm left trying to make sense of it all. The anxiety is driving me up the wall, making me question everything - including the tracing process. It's a perplexing situation, and I just want some clarity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5148387551307678,
+      "diversity_individual": 0.6352514326572418,
+      "pop_inertia": 0.35797714233398437,
+      "pop_entropy": 0.6668947000110504
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about your experience with COVID-19 testing and tracing, emphasizing the importance of verifying information to avoid feeling stuck in this pandemic era.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.3711243271827698,
+      0.699473112821579
+    ],
+    "generated_data": "Verifying information has been my lifeline during this COVID-19 pandemic era. I've learned to be cautious, avoiding spreading misinformation by sticking to trusted sources. Last time I got tested, I was relieved when the result matched what I had verified online, no grandness or drama needed – just peace of mind.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3711243271827698,
+      "diversity_individual": 0.699473112821579,
+      "pop_inertia": 0.3587691879272461,
+      "pop_entropy": 0.6656097145093346
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on your experience with quarantine-induced confinement, highlighting how social distancing measures affected your mental health and personal experiences, specifically exploring the impact of stuck situations on your daily life.",
+    "keywords": [
+      "social distancing",
+      "is",
+      "confinement",
+      "personal experiences",
+      "mental health",
+      "anxiety",
+      "stuck",
+      "reflection",
+      "isolation"
+    ],
+    "objetivos": [
+      0.9208773374557495,
+      0.40851229429244995
+    ],
+    "generated_data": "Quarantine has amplified my depression due to the void in my work and routine, making me stuck and avoiding my phone as people go nuts about Corona updates. It's like being trapped, struggling with anxiety that's driving me crazy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9208773374557495,
+      "diversity_individual": 0.40851229429244995,
+      "pop_inertia": 0.3566817855834961,
+      "pop_entropy": 0.6723754838098553
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Write about the mask-wearing guidelines that have you feeling frustrated and stuck, like a hunter searching for answers in the wilderness. Highlight your perception of the rules being perplexing and how it's left you worked up.",
+    "keywords": [
+      "hunting",
+      "frustration",
+      "stuck",
+      "worked up",
+      "adept",
+      "is",
+      "perplex"
+    ],
+    "objetivos": [
+      0.07530581951141357,
+      0.8473697304725647
+    ],
+    "generated_data": "I'm feeling like I'm on the hunt for answers, but these mask-wearing guidelines are leaving me frustrated and stuck. It's like trying to decipher a cryptic map - every step seems to lead to more questions. The rules keep shifting, and I find myself worked up over the perplexity of it all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07530581951141357,
+      "diversity_individual": 0.8473697304725647,
+      "pop_inertia": 0.37602474212646486,
+      "pop_entropy": 0.6743364840721682
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine being confined to a small space with only your thoughts for company - how do you perch yourself creatively in this stuck situation, allowing the confinement to be the catalyst for new artistic expression?",
+    "keywords": [
+      "stuck",
+      "perplex",
+      "confinement",
+      "creative"
+    ],
+    "objetivos": [
+      0.11137907207012177,
+      0.8219029456377029
+    ],
+    "generated_data": "As an artist, I've found myself perplexed by the confinement of remote work and online schooling. This stuck situation has forced me to dig deep into my creative reserves, using the confines of my space as a canvas for self-expression.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11137907207012177,
+      "diversity_individual": 0.8219029456377029,
+      "pop_inertia": 0.32587825775146484,
+      "pop_entropy": 0.6624291525485976
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As an artist stuck at home, write a piece about hand hygiene and sanitization that highlights the importance of washing hands with soap and water, incorporating colorful imagery to convey why this habit can't be ignored even during difficult times.",
+    "keywords": [
+      "stuck",
+      "colors",
+      "is",
+      "during",
+      "why",
+      "hand"
+    ],
+    "objetivos": [
+      0.1404504030942917,
+      0.8042774349451065
+    ],
+    "generated_data": "As I sit here, surrounded by colors that normally bring me joy, I'm stuck in a rut, questioning why hand hygiene has become an afterthought for many. During this challenging time, it's easy to forget the importance of washing our hands with soap and water. But let's not ignore the reality – even when life feels bleak, a simple habit like proper hand hygiene can be the difference between feeling stuck and moving forward.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1404504030942917,
+      "diversity_individual": 0.8042774349451065,
+      "pop_inertia": 0.35750900268554686,
+      "pop_entropy": 0.6646535642146961
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist struggling with emotions during this quarantine, describe the vibrant colors on your canvas that represent the turbulent states of frustration, anxiety, and inadequacy caused by COVID-19 testing and tracing, highlighting the emotional state of being stuck at home.",
+    "keywords": [
+      "quarantine",
+      "stuck",
+      "home",
+      "emotional",
+      "state",
+      "frustrations",
+      "inadequate",
+      "testing",
+      "tracing",
+      "turbulent",
+      "colors",
+      "canvas"
+    ],
+    "objetivos": [
+      0.38162535429000854,
+      0.6856006681919098
+    ],
+    "generated_data": "On my canvas, a swirl of burnt oranges and fiery yellows represents the frustration of being stuck at home during this quarantine. The turquoise hues evoke the anxiety that comes with inadequate COVID-19 testing and tracing measures. A deep indigo symbolizes the emotional state of feeling trapped, while bursts of vibrant greens and blues remind me to hold onto hope as I navigate these turbulent times.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.38162535429000854,
+      "diversity_individual": 0.6856006681919098,
+      "pop_inertia": 0.3248331069946289,
+      "pop_entropy": 0.6678904192389237
+    }
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Imagine yourself stuck in quarantine with a disrupted routine and feel your frustration building up as you think about the economic impact of the coronavirus pandemic, which makes sense given the restrictions imposed. Write a passage that captures your emotions and is.",
+    "keywords": [
+      "frustration",
+      "worked up",
+      "is",
+      "quarantine",
+      "stuck",
+      "routine",
+      "perplex",
+      "a raw emotional",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.5875115394592285,
+      0.5892709195613861
+    ],
+    "generated_data": "I'm worked up just thinking about it - this quarantine has me stuck in a rut, my routine gone haywire, and I'm perplexed by how the economic impact of corona is going to affect us all. It's like a raw emotional rollercoaster ride, with frustration building up at every turn.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5875115394592285,
+      "diversity_individual": 0.5892709195613861,
+      "pop_inertia": 0.3694213104248047,
+      "pop_entropy": 0.6684184072976014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write about social distancing practices that can help alleviate feelings of concern and overwhelm during the COVID-19 quarantine, mentioning ways to manage anxiety and stay connected with others while avoiding the temptation of excessive phone use.",
+    "keywords": [
+      "phone",
+      "concerned",
+      "overwhelmed",
+      "confinement",
+      "economic impact",
+      "covid",
+      "anxiety",
+      "stuck",
+      "depression",
+      "avoiding",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.35639023780822754,
+      0.6980644464492798
+    ],
+    "generated_data": "Staying connected with loved ones through video calls and online hangouts has been a lifesaver during this confinement period. It helps alleviate feelings of loneliness and isolation that can exacerbate depression and anxiety. I've also found solace in journaling, meditation, and creative pursuits, which allow me to express myself without getting stuck on the phone.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.35639023780822754,
+      "diversity_individual": 0.6980644464492798,
+      "pop_inertia": 0.3748204803466797,
+      "pop_entropy": 0.6752423492160393
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Describe how the economic impact of the coronavirus pandemic has affected your daily life, mentioning specifically how you're feeling about the constant stream of information on your phone and concerns over contact tracing.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.6213258504867554,
+      0.5405519306659698
+    ],
+    "generated_data": "The coronavirus pandemic's economic impact has me feeling anxious and overwhelmed. With everyone sending corona updates non-stop on my phone, I'm avoiding it altogether. Contact tracing is another concern - it's like they're watching us all the time. My depression is taking a hit too, thanks to the constant uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6213258504867554,
+      "diversity_individual": 0.5405519306659698,
+      "pop_inertia": 0.36975345611572263,
+      "pop_entropy": 0.67779736549827
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about the challenges of navigating mask eroding guidelines during quarantine, expressing your frustration and feeling stuck while trying to keep up with ever-changing rules and fearing you'll be perpetually foiling testing by not following protocols at home.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "foiling",
+      "testing",
+      "home",
+      "perplex"
+    ],
+    "objetivos": [
+      0.2437433898448944,
+      0.7562997192144394
+    ],
+    "generated_data": "I'm so done with these mask eroding guidelines! They're driving me crazy, especially since I've been stuck at home for weeks. Every time I think I've got the hang of it, a new rule comes along and I'm back to square one. And don't even get me started on testing - I'm terrified I'll perpetually foil their efforts by not following protocols to the letter. It's like they're intentionally trying to make my life harder.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2437433898448944,
+      "diversity_individual": 0.7562997192144394,
+      "pop_inertia": 0.3579496765136719,
+      "pop_entropy": 0.6766109805280308
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine you're trying to navigate the new reality of COVID-19 tracing while struggling with overwhelming anxiety, describe your experience and thoughts on avoiding phone updates about the pandemic.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.44836097955703735,
+      0.6502382755279541
+    ],
+    "generated_data": "I'm at my wit's end with all these corona updates flooding my phone - it's like they're deliberately trying to drive me insane! Tracing contacts is a nightmare when you're already feeling overwhelmed by anxiety, and now I'm stuck in this vicious cycle of constant checking and rechecking. It's like the world has gone crazy!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.44836097955703735,
+      "diversity_individual": 0.6502382755279541,
+      "pop_inertia": 0.3941175079345703,
+      "pop_entropy": 0.6669249113815663
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on your experience with quarantine and write about how you're adapting to social distancing measures while managing the anxiety of confinement",
+    "keywords": [
+      "anxiety",
+      "personal perspective",
+      "confinement",
+      "social distancing",
+      "reflection",
+      "personal experiences",
+      "isolation",
+      "mental health"
+    ],
+    "objetivos": [
+      0.8933833837509155,
+      0.4284362196922302
+    ],
+    "generated_data": "Quarantine's got me reeling – my depression's spiked big time since work and routine went up in smoke. I've been avoiding my phone like the plague, just trying to escape the constant noise about corona stuff. Don't blame others for freaking out, but jeez, the anxiety's suffocating. It's hard to keep perspective when you're stuck inside, wondering if you'll ever break free from this isolation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8933833837509155,
+      "diversity_individual": 0.4284362196922302,
+      "pop_inertia": 0.3304560470581055,
+      "pop_entropy": 0.6801081636576346
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on your personal experience with quarantine and write about how you're coping with anxiety and depression while practicing social distancing, highlighting the psychological impact and challenges faced.",
+    "keywords": [
+      "anxiety",
+      "depression",
+      "adjusting",
+      "challenges",
+      "social distancing",
+      "psychological impact"
+    ],
+    "objetivos": [
+      0.8891085386276245,
+      0.44502687454223633
+    ],
+    "generated_data": "Quarantine has amplified my anxiety and depression as I struggle to adjust to the void of routine and work. The constant influx of corona-related messages on my phone only adds to the chaos, making me hesitant to even check it.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8891085386276245,
+      "diversity_individual": 0.44502687454223633,
+      "pop_inertia": 0.3510344696044922,
+      "pop_entropy": 0.6654479409286379
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about your experience with mask erosion guidelines during this quarantine, expressing frustration and feeling stuck when trying to follow the rules and keep your mental health in check.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "foiling",
+      "testing",
+      "home",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.5269927978515625,
+      0.6114500761032104
+    ],
+    "generated_data": "I'm stuck in this quarantine loop, struggling to cope with the new mask erosion guidelines that seem to change daily. Frustration is building as I try to test the limits, but it's like playing a game of whack-a-mole - every time I think I've got it right, another rule pops up and I'm back to square one at home.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5269927978515625,
+      "diversity_individual": 0.6114500761032104,
+      "pop_inertia": 0.3941175079345703,
+      "pop_entropy": 0.6669249113815663
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a convention individual",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Imagine you're stuck in your daily routine during quarantine, feeling overwhelmed by coronavirus news on your phone. Write about how you'd prioritize paw hygiene and sanitization to cope with the stress, mentioning soap and water as essential tools for relaxation.",
+    "keywords": [
+      "phone",
+      "adjusting",
+      "restrictions",
+      "quarantine",
+      "overwhelmed",
+      "anxiety",
+      "stuck",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.6044554710388184,
+      0.5722151398658752
+    ],
+    "generated_data": "I'm trying to adjust to this new normal, but it's hard when every notification on my phone feels like a punch in the gut. To cope, I've started prioritizing paw hygiene – it's amazing how a good soap and water scrub can calm my nerves. I make sure to wash my hands before handling my pets, and give them a quick clean-up too. It may seem small, but these little moments of normalcy help me feel less stuck in this quarantine routine.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6044554710388184,
+      "diversity_individual": 0.5722151398658752,
+      "pop_inertia": 0.36892478942871093,
+      "pop_entropy": 0.6775567387189073
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Describe a personal experience of coping with mental health during quarantine and how it relates to social distancing practices for your own well-being.",
+    "keywords": [
+      "anxiety",
+      "depression",
+      "perspective",
+      "public health advisory",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.8662184476852417,
+      0.45285892486572266
+    ],
+    "generated_data": "I've been struggling with anxiety and depression since the quarantine started, feeling like my routine and work are non-existent now. I've taken to avoiding my phone due to the overwhelming public health advisories, which only adds to my stress levels.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8662184476852417,
+      "diversity_individual": 0.45285892486572266,
+      "pop_inertia": 0.32783782958984375,
+      "pop_entropy": 0.6642650311095446
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public health advisory on coronavirus that addresses feelings of being stuck and adjusting to new routines during quarantine, incorporating the struggles with anxiety and perception of others' reactions.",
+    "keywords": [
+      "stuck",
+      "adjusting",
+      "worked up",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.78560870885849,
+      0.4769253134727478
+    ],
+    "generated_data": "As we navigate these unprecedented times, it's normal to feel stuck and struggling to adjust to new routines during quarantine. Remember, your mental health matters! Take a deep breath and acknowledge that it's okay to not be okay. Don't let anxiety get the best of you – instead, focus on self-care and prioritize your well-being.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.78560870885849,
+      "diversity_individual": 0.4769253134727478,
+      "pop_inertia": 0.3815373229980469,
+      "pop_entropy": 0.675053370786849
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Reflecting on your recent experience with quarantine, write about the importance of proper pet hygiene during confinement, mentioning ways to maintain paw health and discussing the role of sanitization in promoting well-being amidst social distancing measures.",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "confinement",
+      "personal experiences",
+      "anxiety",
+      "depression",
+      "distancing measures",
+      "effects",
+      "promote"
+    ],
+    "objetivos": [
+      0.442608505487442,
+      0.6692896485328674
+    ],
+    "generated_data": "Quarantine has given me a newfound appreciation for paw hygienics. Avoiding my phone's corona chaos, I've noticed how easily dirt and bacteria can accumulate on our furry friends' paws. Properly cleaning their paws with soap and water, or using pet wipes, becomes crucial in maintaining overall health. Sanitizing surfaces they come into contact with also helps alleviate anxiety and depression caused by social distancing measures. It's a small step towards promoting well-being for both humans and pets during confinement.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.442608505487442,
+      "diversity_individual": 0.6692896485328674,
+      "pop_inertia": 0.3660975646972656,
+      "pop_entropy": 0.6661162691170953
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about how stuck you feel during quarantine, struggling to adjust to new restrictions, and wondering if current COVID-19 testing and tracing methods are truly adequate in containing the spread.",
+    "keywords": [
+      "stuck",
+      "adjusting",
+      "inadequate",
+      "quarantine",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.6345889568328857,
+      0.5287258923053741
+    ],
+    "generated_data": "Quarantine's got me feeling stuck, like I'm trapped in a never-ending cycle of adjusting to new restrictions every day. I'm starting to wonder if our current COVID-19 testing and tracing methods are truly doing enough to contain the spread – it feels like we're just treading water here.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6345889568328857,
+      "diversity_individual": 0.5287258923053741,
+      "pop_inertia": 0.3585799026489258,
+      "pop_entropy": 0.6709445262884475
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As a creative outlet, imagine you're painting a scene representing the emotional turmoil of navigating COVID-19 testing and tracing while stuck in quarantine. Use vivid colors to express your feelings about depression's impact on daily life, the challenges of adjusting to new routines, and the frustration of inadequate responses to the pandemic.",
+    "keywords": [
+      "stuck",
+      "colors",
+      "depression",
+      "adjusting",
+      "challenges",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.4142382740974426,
+      0.6767659783363342
+    ],
+    "generated_data": "The canvas erupts with a swirling vortex of indigo and grey, my brushstrokes heavy with the weight of depression as I'm stuck in this quarantine hellhole. The colors bleed together, reflecting the anxiety that's driving me up the wall, like trying to adjust to a new routine while feeling like we're all just treading water, waiting for adequate responses to stem the tide of this pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4142382740974426,
+      "diversity_individual": 0.6767659783363342,
+      "pop_inertia": 0.34367591857910157,
+      "pop_entropy": 0.6684026677728597
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on how the COVID-19 pandemic has affected your daily life and work routine, incorporating personal experiences with feelings of anxiety and overwhelm related to phone usage and contact tracing.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.731410026550293,
+      0.5037007629871368
+    ],
+    "generated_data": "Since the quarantine started, I've been feeling suffocated by the constant pressure to stay connected. My phone is now a source of anxiety, as every notification feels like a reminder of the world outside my bubble. The thought of contact tracing alone overwhelms me, and I'm finding myself avoiding even checking my phone out of fear.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.731410026550293,
+      "diversity_individual": 0.5037007629871368,
+      "pop_inertia": 0.33690902709960935,
+      "pop_entropy": 0.6755544502242378
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Describe the economic impact of the coronavirus pandemic on your mental health, focusing on how anxiety and depression have been affected as you navigate the voided routine and social interactions during quarantine.",
+    "keywords": [
+      "economic impact",
+      "anxiety",
+      "depression",
+      "concerned",
+      "avoiding",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.9201080799102783,
+      0.4211331009864807
+    ],
+    "generated_data": "Quarantine has amplified my depression and anxiety levels as my work and routine are non-existent now. I'm avoiding my phone due to everyone's chaos, sending corona-related stuff; it's driving me crazy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9201080799102783,
+      "diversity_individual": 0.4211331009864807,
+      "pop_inertia": 0.3694213104248047,
+      "pop_entropy": 0.6684184072976014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Reflect on how your daily routine has changed since the quarantine, highlighting challenges you face with phone use and tracing during the pandemic, and discuss ways to manage overwhelming anxiety.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.7700505256652832,
+      0.4896763563156128
+    ],
+    "generated_data": "This quarantine's been a nightmare for my mental health - being stuck at home has made me anxious about everything, including checking my phone. I've tried to avoid it as much as possible because all anyone wants to talk about is coronavirus tracing and updates. It's like the world's gone crazy! I feel overwhelmed just thinking about opening that app or scrolling through social media...",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7700505256652832,
+      "diversity_individual": 0.4896763563156128,
+      "pop_inertia": 0.35362476348876953,
+      "pop_entropy": 0.6643571899763835
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 prevention measures",
+    "prompt": "Reflect on your recent quarantine experience and describe how disrupted routines contributed to feelings of anxiety. Discuss personal measures you took to cope with the situation, focusing on maintaining control at home rather than relying on hospital visits or excessive phone usage.",
+    "keywords": [
+      "disrupted routines",
+      "measures",
+      "hospital",
+      "home",
+      "tone",
+      "control",
+      "quarantine",
+      "personal experience",
+      "covid",
+      "text"
+    ],
+    "objetivos": [
+      0.7616323828697205,
+      0.49856412410736084
+    ],
+    "generated_data": "Quarantining got me feeling like I'm losing control - my usual routine was turned upside down and I started avoiding my phone due to Corona-related chaos. To cope, I focused on taking charge of my space at home, establishing a new daily rhythm that kept me grounded.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7616323828697205,
+      "diversity_individual": 0.49856412410736084,
+      "pop_inertia": 0.3248331069946289,
+      "pop_entropy": 0.6678904192389237
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Explain how the economic uncertainty caused by the coronavirus pandemic amplifies your anxiety and feelings of isolation, highlighting personal struggles with depression.",
+    "keywords": [
+      "anxiety",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.19542960822582245,
+      0.7827962636947632
+    ],
+    "generated_data": "The constant flux in my job's financial stability has me on edge, wondering if I'll be able to make ends meet. It's like a never-ending rollercoaster ride of uncertainty, making it hard for me to sleep at night and leaving me feeling trapped.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19542960822582245,
+      "diversity_individual": 0.7827962636947632,
+      "pop_inertia": 0.3547018814086914,
+      "pop_entropy": 0.6710002091497254
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "distant study and online cultivate",
+    "prompt": "As I'm forced to navigate distant study and online cultivation during this quarantine, my frustration grows as I feel stuck and worked up over the lack of structure, describe a moment where you finally make progress and feel good about your situation.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "good",
+      "worked up",
+      "is",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.2812696695327759,
+      0.7527196109294891
+    ],
+    "generated_data": "I was getting so frustrated with my online courses feeling like I'm just stuck in a rut, but then I stumbled upon this one lecture that really clicked and suddenly it all made sense - the anxiety lifted and I felt a sense of accomplishment for once, even if it's just a small win",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2812696695327759,
+      "diversity_individual": 0.7527196109294891,
+      "pop_inertia": 0.3365525817871094,
+      "pop_entropy": 0.6669086769497988
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Reflect on how the COVID-19 pandemic has affected your daily life, highlighting concerns about being overwhelmed with information and anxiety when using your phone for tracking or tracing, considering the broader economic impact.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.5507230758666992,
+      0.599727988243103
+    ],
+    "generated_data": "The constant stream of corona updates on my phone is overwhelming me, making me anxious about getting sick. It's like I'm drowning in a sea of tracing apps, case counts, and news alerts – I just want some peace from it all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5507230758666992,
+      "diversity_individual": 0.599727988243103,
+      "pop_inertia": 0.3521603012084961,
+      "pop_entropy": 0.6712831942521411
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As a visual artist, explore the emotional landscape of COVID-19 testing and tracing through a series of vibrant colors, conveying the feelings of being stuck, struggling with depression, and adapting to new challenges while highlighting the inadequacy of current systems.",
+    "keywords": [
+      "stuck",
+      "colors",
+      "depression",
+      "adjusting",
+      "challenges",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.17940068244934082,
+      0.8029186129570007
+    ],
+    "generated_data": "As I stare into the void of my canvas, the colors swirl in a dance of despair - shades of grey for the stagnation, deep blues for the crushing weight of depression, and flashes of orange for the sparks of creativity trying to break free. Being stuck in this never-ending cycle of testing and tracing has me feeling like a brush smudged with too much pigment, leaving me unable to create something new. The challenges mount, but I'll keep adjusting my palette, hoping to find a hue that captures the frustration and inadequacy of our current systems.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.17940068244934082,
+      "diversity_individual": 0.8029186129570007,
+      "pop_inertia": 0.34263416290283205,
+      "pop_entropy": 0.6675477809875916
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Write about the daily struggle and frustration people face during this pandemic, specifically mentioning the tracing process and how it can be inadequate, making people feel worked up and anxious.",
+    "keywords": [
+      "tracing",
+      "frustration",
+      "worked up",
+      "inadequate",
+      "perplex"
+    ],
+    "objetivos": [
+      0.2866505980491638,
+      0.730388879776001
+    ],
+    "generated_data": "I'm at my wit's end with the constant tracing updates - it's like they're not even trying to get it right, leaving me feeling frustrated and worked up. Every little mistake makes me anxious, wondering if I've somehow been caught in the web of inadequate measures.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2866505980491638,
+      "diversity_individual": 0.730388879776001,
+      "pop_inertia": 0.3768553924560547,
+      "pop_entropy": 0.6762309857156628
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write about your experiences with COVID-19 testing and tracing while stuck in quarantine, highlighting feelings of frustration and perplexity as you navigate the restrictions.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "worked up",
+      "restrictions",
+      "is",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.6196497678756714,
+      0.5632843375205994
+    ],
+    "generated_data": "I'm stuck in this quarantine and it's got me worked up - the constant testing and tracing are driving me nuts! Every time I try to get back to my normal routine, there's some new restriction or rule that throws everything off.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6196497678756714,
+      "diversity_individual": 0.5632843375205994,
+      "pop_inertia": 0.3418009948730469,
+      "pop_entropy": 0.6720080724741812
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "distant study and online cultivate",
+    "prompt": "Write about your experiences with studying remotely during this pandemic and the emotional frustrations that come with it, highlighting specific moments when you felt stuck or anxious.",
+    "keywords": [
+      "frustrations",
+      "emotional",
+      "frustration",
+      "stuck",
+      "testing",
+      "home",
+      "quarantine",
+      "perplex"
+    ],
+    "objetivos": [
+      0.5577249526977539,
+      0.5966905057430267
+    ],
+    "generated_data": "Studying from home during this quarantine has been a frustrating experience, to say the least. I'm constantly feeling stuck, unsure of how to tackle my coursework without the structure of campus life. The constant testing and online cultivate assignments have left me feeling perplexed and emotionally drained.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5577249526977539,
+      "diversity_individual": 0.5966905057430267,
+      "pop_inertia": 0.32339241027832033,
+      "pop_entropy": 0.6725812899214224
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As a struggling artist stuck in quarantine, write about the emotional toll of COVID-19 on mental health, highlighting the challenges of adjusting to isolation while battling depression, and how you find solace in the colors that soothe your anxious mind.",
+    "keywords": [
+      "adjusting",
+      "depression",
+      "challenges",
+      "stuck",
+      "colors"
+    ],
+    "objetivos": [
+      0.6614015698432922,
+      0.526080995798111
+    ],
+    "generated_data": "Quarantine's suffocating grip has me stuck in a vortex of anxiety and depression. Colors are my only respite – swirling hues of blue and green calm my racing thoughts as I try to adjust to this new reality, but the weight of isolation still feels crushing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6614015698432922,
+      "diversity_individual": 0.526080995798111,
+      "pop_inertia": 0.36892478942871093,
+      "pop_entropy": 0.6775567387189073
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Anxious about social distancing and overwhelmed with coronavirus updates on my phone, write a personal account of how you're coping with routine changes during quarantine and the importance of maintaining emotional well-being.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.8404430150985718,
+      0.45583492517471313
+    ],
+    "generated_data": "this quarantine has me feeling anxious and overwhelmed as i'm constantly bombarded with coronavirus updates on my phone - tracing apps and constant notifications are driving me crazy! to cope, i've had to create a new daily routine that doesn't revolve around my phone as much...",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8404430150985718,
+      "diversity_individual": 0.45583492517471313,
+      "pop_inertia": 0.3790373992919922,
+      "pop_entropy": 0.6773508307530406
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "As I navigate this anxious time, stuck between verifying COVID-19 information and feeling overwhelmed by grandness of the situation, write about how hospitals can prepare for a potential surge in cases.",
+    "keywords": [
+      "covid 19",
+      "verifying information",
+      "stuck",
+      "grandness"
+    ],
+    "objetivos": [
+      0.33455055952072144,
+      0.704336404800415
+    ],
+    "generated_data": "As I navigate this anxious time, stuck between verifying COVID-19 information and feeling overwhelmed by the grandness of the situation, it's crucial that hospitals take proactive steps to prepare for a potential surge in cases. This includes having adequate PPE supplies, setting up triage areas, and streamlining their patient intake processes to ensure a smooth flow of patients.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33455055952072144,
+      "diversity_individual": 0.704336404800415,
+      "pop_inertia": 0.3521603012084961,
+      "pop_entropy": 0.6712831942521411
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Craft a reassuring statement addressing concerns about COVID-19 testing and tracing, acknowledging the anxieties of those feeling stuck in quarantine, emphasizing the importance of responsible phone use during this period.",
+    "keywords": [
+      "anxiety",
+      "stuck"
+    ],
+    "objetivos": [
+      0.7982397675514221,
+      0.4688107371330261
+    ],
+    "generated_data": "I understand that being confined to quarantine can be isolating and frustrating, exacerbating feelings of anxiety. It's essential to prioritize responsible phone use, not just for your mental well-being but also to ensure we're all doing our part in flattening the curve. Rest assured, our testing and tracing efforts are designed to support you during this challenging time.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7982397675514221,
+      "diversity_individual": 0.4688107371330261,
+      "pop_inertia": 0.3564483261108398,
+      "pop_entropy": 0.6702675259056134
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist struggling with depression during quarantine, create a vivid scene depicting the frustrations of stuck testing and tracing, incorporating vibrant colors to convey the emotional turmoil and inadequacy felt as one adjusts to this challenging new reality.",
+    "keywords": [
+      "stuck",
+      "colors",
+      "depression",
+      "adjusting",
+      "challenges",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.2134506106376648,
+      0.7586311250925064
+    ],
+    "generated_data": "In a kaleidoscope of frustration, I'm trapped in a whirlpool of blues and purples, struggling to adjust to this chaotic new reality. The inadequate tracing system is a never-ending nightmare, like trying to contain a storm with a broken crayon, while the testing process feels like an endless cycle of waiting, only to be stuck in limbo once again.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2134506106376648,
+      "diversity_individual": 0.7586311250925064,
+      "pop_inertia": 0.3411650848388672,
+      "pop_entropy": 0.6743079880571731
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As an artist struggling with depression during this pandemic, describe a powerful piece that captures the frustration of navigating misinformation and false COVID-19 reports while feeling stuck under quarantine, highlighting the emotional toll of restrictions on mental health.",
+    "keywords": [
+      "restrictions",
+      "stuck",
+      "adjusting",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.18306311964988708,
+      0.795820951461792
+    ],
+    "generated_data": "I'm trapped in a studio, my creative energy stifled by the cacophony of false narratives. 'Misinformation Maze' is my latest piece, a twisted labyrinth reflecting the turmoil within. The walls are adorned with torn newsprint, a tapestry of half-truths and outright lies. Amidst the chaos, a lone figure stands, overwhelmed by the weight of restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.18306311964988708,
+      "diversity_individual": 0.795820951461792,
+      "pop_inertia": 0.32587825775146484,
+      "pop_entropy": 0.6624291525485976
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Create a vivid painting that captures the feeling of being overwhelmed by the constant stream of news and updates about the coronavirus pandemic on your phone, as if the information is pouring in like a never-ending flood, and convey the anxiety it brings to people's daily lives.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.522869348526001,
+      0.6218251585960388
+    ],
+    "generated_data": "In 'Deluge of Fear', I envision a swirling vortex of screens and notifications, phones held hostage by the relentless tide of coronavirus updates, as panic and anxiety surge through the veins of the overwhelmed masses.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.522869348526001,
+      "diversity_individual": 0.6218251585960388,
+      "pop_inertia": 0.35993400573730466,
+      "pop_entropy": 0.6683731170851331
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Describe the struggles of maintaining social distancing while feeling stuck at home due to anxieties about coronavirus and the frustration it brings.",
+    "keywords": [
+      "frustrations",
+      "anxiety",
+      "stuck",
+      "home",
+      "perplex"
+    ],
+    "objetivos": [
+      0.7151916027069092,
+      0.5088711082935333
+    ],
+    "generated_data": "I'm stuck at home during this quarantine and it's driving me crazy! The constant anxiety is making me feel trapped, like I'm stuck in a never-ending loop. Every little thing makes me worried - will someone get sick? Should I go out or not? It's all just too much for my frazzled nerves.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7151916027069092,
+      "diversity_individual": 0.5088711082935333,
+      "pop_inertia": 0.34372447967529296,
+      "pop_entropy": 0.6760057872690987
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a policymaker",
+    "topic": "hospital preparedness for COVID-19",
+    "prompt": "Develop a comprehensive plan to enhance hospital preparedness for COVID-19 tracing, addressing the perplexing challenges posed by this pandemic while effectively aligning resources and personnel to optimize patient care.",
+    "keywords": [
+      "tracing",
+      "align",
+      "perplex",
+      "colors",
+      "challenges"
+    ],
+    "objetivos": [
+      0.2834611237049103,
+      0.7443546056747437
+    ],
+    "generated_data": "To address the perplexing challenges of COVID-19 tracing, our comprehensive plan will focus on enhancing hospital preparedness through efficient resource allocation and personnel alignment. Colors-coded dashboards will track tracing efforts, enabling data-driven decision making to drive patient care optimization.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2834611237049103,
+      "diversity_individual": 0.7443546056747437,
+      "pop_inertia": 0.3370780944824219,
+      "pop_entropy": 0.6660591960454411
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Reflect on your recent experiences with COVID-19 misinformation during this quarantine, exploring how being stuck at home has led to increased anxiety and the importance of verifying reliable sources of information.",
+    "keywords": [
+      "covid 19",
+      "stuck",
+      "verifying information",
+      "quarantine"
+    ],
+    "objetivos": [
+      0.7144452333450317,
+      0.5209159553050995
+    ],
+    "generated_data": "this quarantine has me stuck in a cycle of worrying about what's true and what's not, with every corona-related post on social media feeling like a punch to the gut. i'm trying to verify everything from reputable sources before sharing or believing it, but it's exhausting and only adding to my anxiety",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7144452333450317,
+      "diversity_individual": 0.5209159553050995,
+      "pop_inertia": 0.3660975646972656,
+      "pop_entropy": 0.6661162691170953
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask eroding guidelines",
+    "prompt": "Write about your experience with the ever-changing mask eroding guidelines during quarantine, highlighting your frustration and anxiousness as you navigate the rules, feeling worked up and stuck in your abode.",
+    "keywords": [
+      "frustration",
+      "worked up",
+      "abode",
+      "quarantine",
+      "foiling",
+      "anxiousness",
+      "stuck",
+      "testing",
+      "perplex"
+    ],
+    "objetivos": [
+      0.5053012371063232,
+      0.6271830797195435
+    ],
+    "generated_data": "I'm completely worked up over these ever-changing mask eroding guidelines, stuck in my abode during quarantine. It's like they're intentionally foiling any sense of normalcy I had left, leaving me feeling anxious and frustrated with every new testing requirement or perplexing rule change.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5053012371063232,
+      "diversity_individual": 0.6271830797195435,
+      "pop_inertia": 0.3598463821411133,
+      "pop_entropy": 0.6747364383248009
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Write about how to maintain good hygiene at home when feeling stuck during this quarantine period, highlighting the importance of grand gestures towards personal sanitization.",
+    "keywords": [
+      "stuck",
+      "adjusting",
+      "grandness"
+    ],
+    "objetivos": [
+      0.21019810438156128,
+      0.7772552073001862
+    ],
+    "generated_data": "I've been feeling stuck in a rut these past few weeks, but adjusting my daily routine has helped me stay on top of my paw hygienics game. It's all about making those grand gestures – like washing my hands frequently and giving my paws a good scrub after every meal – to keep myself safe and healthy at home.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.21019810438156128,
+      "diversity_individual": 0.7772552073001862,
+      "pop_inertia": 0.3815373229980469,
+      "pop_entropy": 0.675053370786849
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "Reflecting on my experience in quarantine, describe how maintaining good paw hygiene is crucial during confinement to manage anxiety and depression, highlighting the importance of regular nail trimming and paw washing with soap and water.",
+    "keywords": [
+      "confinement",
+      "anxiety",
+      "depression",
+      "testing",
+      "distancing measures",
+      "personal experiences"
+    ],
+    "objetivos": [
+      0.4738771915435791,
+      0.6451234221458435
+    ],
+    "generated_data": "Reflecting on my time in quarantine, I've come to realize that good paw hygiene is essential for managing anxiety and depression. The lack of routine and structure made me feel like I was losing control, but taking care of my paws has been a game-changer. Regular nail trimming and washing with soap and water have become my sanity-saving rituals.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4738771915435791,
+      "diversity_individual": 0.6451234221458435,
+      "pop_inertia": 0.3660975646972656,
+      "pop_entropy": 0.6661162691170953
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Reflect on your experience with COVID-19 quarantine and write about the struggles of verifying accurate information during this time, highlighting the frustration of being stuck in a cycle of uncertainty amidst grandness claims and restrictive measures.",
+    "keywords": [
+      "covid 19",
+      "stuck",
+      "verifying information",
+      "grandness",
+      "quarantine",
+      "restrictions"
+    ],
+    "objetivos": [
+      0.41806355118751526,
+      0.6699584722518921
+    ],
+    "generated_data": "I'm still trying to wrap my head around all the misinformation going around about COVID-19 testing and tracing. It's like I'm stuck in a never-ending cycle of verifying information, only to find out it's not accurate. The quarantine has been tough enough, but now with these restrictions and grand claims flying left and right, I just want some clarity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.41806355118751526,
+      "diversity_individual": 0.6699584722518921,
+      "pop_inertia": 0.3554969787597656,
+      "pop_entropy": 0.6675087869864279
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Write an honest reflection on the emotional toll of the quarantine's effects on your daily life and mental well-being, highlighting how it has exacerbated your existing depression and anxiety, while also touching on the economic impact and difficulties you've faced in finding reliable information through testing and news sources.",
+    "keywords": [
+      "quarantine",
+      "mental health",
+      "emotional reflection on",
+      "struggles",
+      "depression",
+      "routine",
+      "testing",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.8168287873268127,
+      0.4643780589103699
+    ],
+    "generated_data": "Quarantine has amplified my struggles with depression, making me feel lost and disconnected from my routine. The constant stream of corona-related news is overwhelming, fueling my anxiety and sense of helplessness. It's hard to find trustworthy info on testing and economic impact, leaving me feeling stuck and vulnerable.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8168287873268127,
+      "diversity_individual": 0.4643780589103699,
+      "pop_inertia": 0.36163230895996096,
+      "pop_entropy": 0.6697109700860512
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "As I sit amidst my art supplies, struggling to adjust to this new reality and coping with depression's weighty presence, I find myself reflecting on the importance of social distancing practices. How can I express the challenges and sense of being stuck through vibrant colors?",
+    "keywords": [
+      "adjusting",
+      "depression",
+      "challenges",
+      "stuck",
+      "colors"
+    ],
+    "objetivos": [
+      0.3126031160354614,
+      0.7083206176757812
+    ],
+    "generated_data": "As I mix colors on my palette, I'm reminded that even in isolation, vibrant hues can represent hope and resilience. My struggle to adjust to this new reality has me feeling stuck, but I'm finding solace in creative expression, using bold strokes to convey the anxiety and frustration that comes with depression's heavy weight.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3126031160354614,
+      "diversity_individual": 0.7083206176757812,
+      "pop_inertia": 0.37144775390625,
+      "pop_entropy": 0.6672798687460623
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Draft a reassuring public health advisory statement as a police officer to calm concerns about coronavirus tracing while acknowledging feelings of being overwhelmed by constant phone notifications and addressing the anxiety driving people 'up the wall'.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "statement",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.48679977655410767,
+      0.6342877447605133
+    ],
+    "generated_data": "As your trusted law enforcement partner, I want to assure you that we're committed to keeping our communities safe during this challenging time. While it's natural to feel overwhelmed with constant updates on coronavirus tracing, please know that our team is working tirelessly to ensure accurate and timely information. Don't let the noise of notifications get the best of you – stay informed, not anxious. We'll keep you updated as new developments arise.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.48679977655410767,
+      "diversity_individual": 0.6342877447605133,
+      "pop_inertia": 0.3820520782470703,
+      "pop_entropy": 0.6781955020151373
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygienics and sanitization",
+    "prompt": "As I'm stuck at home during this quarantine, my frustration with being out of touch with the great outdoors grows, making me work up a sweat while thinking about paw hygiene and sanitization - write about how to keep hunting paws clean without letting them get worked up.",
+    "keywords": [
+      "hunting",
+      "frustration",
+      "stuck",
+      "worked up",
+      "adept",
+      "is",
+      "perplex"
+    ],
+    "objetivos": [
+      0.3028857111930847,
+      0.7204167246818542
+    ],
+    "generated_data": "As I'm stuck at home during this quarantine, my frustration with being out of touch with the great outdoors grows, making me work up a sweat while thinking about paw hygiene and sanitization. When it comes to keeping hunting paws clean, I've found that frequent washing with soap and water is key, especially after handling carcasses or crossing streams. It's perplexing how some folks let their paws get worked up and dirty, but being adept at paw care has saved me from so much frustration in the field.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3028857111930847,
+      "diversity_individual": 0.7204167246818542,
+      "pop_inertia": 0.3768553924560547,
+      "pop_entropy": 0.6762309857156628
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Reflecting on your personal experience with depression and anxiety during this pandemic, write a relatable social media post about managing stress while being bombarded by information related to tracing and phone usage.",
+    "keywords": [
+      "phone",
+      "pandemic",
+      "tracing",
+      "anxiety",
+      "overwhelmed"
+    ],
+    "objetivos": [
+      0.830407977104187,
+      0.46341925859451294
+    ],
+    "generated_data": "Quarantine got me feeling anxious & overwhelmed! My work routine's gone, and I'm avoiding my phone bc the pandemic updates are driving me crazy Anyone else feeling like they're drowning in info? Let's support each other through this stressful time",
+    "metrics_detail": {
+      "fidelity_sbert": 0.830407977104187,
+      "diversity_individual": 0.46341925859451294,
+      "pop_inertia": 0.35993400573730466,
+      "pop_entropy": 0.6683731170851331
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As a visual artist, create a compelling illustration that conveys a message of hope and caution amidst the pandemic's uncertainty, incorporating vibrant colors and subtly referencing the struggle with technology represented by the word 'phone'. Your artwork should effectively convey the idea that even in chaotic times, we must stay connected to our inner selves.",
+    "keywords": [
+      "pandemic",
+      "phone",
+      "colors",
+      "uncertainty",
+      "perplex"
+    ],
+    "objetivos": [
+      0.21037264168262482,
+      0.7674463391304016
+    ],
+    "generated_data": "In my illustration, I envision a swirling vortex of uncertainly, pierced by a beam of hope - a glowing light that radiates from within. Amidst the turbulent clouds of uncertainty, a figure stands strong, phone silenced and gaze inward, surrounded by colors that burst forth like rays of sunshine. The artwork serves as a reminder to stay grounded in our inner selves, even when the world outside is perplexing and chaotic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.21037264168262482,
+      "diversity_individual": 0.7674463391304016,
+      "pop_inertia": 0.3322336196899414,
+      "pop_entropy": 0.6751212524440886
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Reflect on your experience with social distancing during this quarantine, exploring how it affects your mental health. How do you prioritize hand hygiene in times of isolation and confinement?",
+    "keywords": [
+      "social distancing",
+      "quarantine",
+      "mental health",
+      "confinement",
+      "personal experiences",
+      "anxiety",
+      "reflection",
+      "isolation",
+      "personal perspective"
+    ],
+    "objetivos": [
+      0.6848039031028748,
+      0.5253658890724182
+    ],
+    "generated_data": "Quarantine has amplified my depression as I struggle to maintain a routine. Hand hygiene becomes crucial when anxiety is driving me up the wall, so I prioritize frequent washing with soap under warm water, followed by applying hand sanitizer.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6848039031028748,
+      "diversity_individual": 0.5253658890724182,
+      "pop_inertia": 0.3768553924560547,
+      "pop_entropy": 0.6762309857156628
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Describe how the COVID-19 pandemic has affected your daily routine and stress levels since quarantine measures have been implemented, highlighting specific challenges you face in coping with overwhelming feelings when using your phone to stay informed about contact tracing efforts.",
+    "keywords": [
+      "phone",
+      "tracing",
+      "anxiety",
+      "overwhelmed",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.693568229675293,
+      0.5226447284221649
+    ],
+    "generated_data": "Quarantine's been a nightmare for my mental health – the constant stream of coronavirus updates on my phone has me feeling overwhelmed and anxious. The thought of tracing contacts is daunting, making me avoid my phone altogether.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.693568229675293,
+      "diversity_individual": 0.5226447284221649,
+      "pop_inertia": 0.36975345611572263,
+      "pop_entropy": 0.67779736549827
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mask eroding guidelines",
+    "prompt": "As a creative outlet, craft a poem that captures your emotional state of being stuck and frustrated with ever-changing mask eroding guidelines, incorporating vivid colors to reflect the challenges and darkness of dealing with depression during this quarantine.",
+    "keywords": [
+      "frustration",
+      "stuck",
+      "adjusting",
+      "depression",
+      "colors",
+      "challenges",
+      "perplex"
+    ],
+    "objetivos": [
+      0.2986150085926056,
+      0.7220421135425568
+    ],
+    "generated_data": "In hues of grey and darkness deep, my soul is trapped in endless sleep. Eroding guidelines taunt me still, a never-ending cycle of frustration's chill. Depression's heavy chains confine, as I'm stuck in this perpetual decline. Colors once bright now dulled and pale, reflect the challenges that my heart must hail. Perplexed by masks' ever-changing rules, I'm lost in labyrinth of anxiety's cruel.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2986150085926056,
+      "diversity_individual": 0.7220421135425568,
+      "pop_inertia": 0.3587691879272461,
+      "pop_entropy": 0.6656097145093346
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Write about how the economic impact of the coronavirus pandemic is affecting your daily life and mental well-being, incorporating your personal struggles with anxiety.",
+    "keywords": [
+      "anxiety",
+      "a raw emotional"
+    ],
+    "objetivos": [
+      0.48067033290863037,
+      0.6440824568271637
+    ],
+    "generated_data": "the constant stream of bad news about job losses and market crashes has my anxiety in overdrive - every notification feels like a punch to the gut - i'm trying to stay positive but it's hard when it seems like everyone around me is freaking out too",
+    "metrics_detail": {
+      "fidelity_sbert": 0.48067033290863037,
+      "diversity_individual": 0.6440824568271637,
+      "pop_inertia": 0.3480649185180664,
+      "pop_entropy": 0.6640369155672645
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "Write about how the COVID-19 pandemic's economic impact has affected your daily life and routine, incorporating your experiences with anxiety, depression, and phone avoidance during this time of concern.",
+    "keywords": [
+      "phone",
+      "concerned",
+      "overwhelmed",
+      "economic impact",
+      "covid",
+      "anxiety",
+      "depression",
+      "stuck",
+      "avoiding",
+      "coronavirus"
+    ],
+    "objetivos": [
+      0.6113992929458618,
+      0.5651895999908447
+    ],
+    "generated_data": "I'm stuck in a rut since the pandemic hit, feeling overwhelmed by the constant stream of bad news on my phone. The economic impact has been tough to cope with, as I struggle to make ends meet. My anxiety is through the roof, and depression has crept back in, making me avoid my phone altogether.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6113992929458618,
+      "diversity_individual": 0.5651895999908447,
+      "pop_inertia": 0.3436835098266602,
+      "pop_entropy": 0.6699809216312628
+    },
+    "fitness": 0
+  }
+]

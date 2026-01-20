@@ -1,0 +1,120 @@
+[
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a song lyrics as an artist, exploring the theme of misinformation and fake news about COVID-19, incorporating the phrase 'corona' and emphasizing feelings of exhaustion and being stuck in certain 'lanes', starting with the lines 'Why don't you wake me up when corona ends'.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7395715117454529,
+      0.6225616633892059
+    ],
+    "generated_data": "Why don't you wake me up when corona ends? I've been stuck in these lanes, exhausted from the misinformation's endless games. Write from the truth, before we're lost in a haze of fake news claims.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7395715117454529,
+      "diversity_individual": 0.6225616633892059,
+      "pop_inertia": 0.45396900177001953,
+      "pop_entropy": 0.7153229420224211
+    },
+    "fitness": 0,
+    "topsis_score": 0.957278495802256
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As I sit in my home studio, reflecting on the quarantine experience, write from the perspective of a concerned artist advising others to prioritize self-care during this challenging time. Consider our conversation about the impact of corona on global travel and isolation protocols.",
+    "keywords": [
+      "advising",
+      "write from the",
+      "travel",
+      "conversation",
+      "corona"
+    ],
+    "objetivos": [
+      0.7040576934814453,
+      0.5923914909362793
+    ],
+    "generated_data": "As an artist, I'm urging you to take care of yourself during these trying times. When corona ends, don't just jump back into the fast lane; use this pause to recharge and reinvigorate your creative spark.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7040576934814453,
+      "diversity_individual": 0.5923914909362793,
+      "pop_inertia": 0.4253573226928711,
+      "pop_entropy": 0.708543404638777
+    },
+    "fitness": 0,
+    "topsis_score": 0.9055631567508776
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Compose a song lyrics exploring the feelings of isolation during the Corona pandemic, focusing on themes of longing for human connection and the struggle to cope with confinement.",
+    "keywords": [
+      "isolation",
+      "travel",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.6467661261558533,
+      0.6734927296638489
+    ],
+    "generated_data": "Woke up alone in my empty space, wondering why don't you wake me up when corona ends? I'm stuck in this loop, just me and my thoughts, yearning for a gentle touch, a warm embrace, a friendly face.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6467661261558533,
+      "diversity_individual": 0.6734927296638489,
+      "pop_inertia": 0.4339942169189453,
+      "pop_entropy": 0.7021114450163164
+    },
+    "fitness": 0,
+    "topsis_score": 0.8040940421135717
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine a world where COVID-19 testing and tracing have become the new norm; write about your daily experience during this corona crisis.",
+    "keywords": [
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6286351680755615,
+      0.7214195430278778
+    ],
+    "generated_data": "I'm exhausted from the constant testing and tracing. When will Corona end so I can get some real rest?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6286351680755615,
+      "diversity_individual": 0.7214195430278778,
+      "pop_inertia": 0.46154926300048826,
+      "pop_entropy": 0.7069946655671155
+    },
+    "fitness": 0,
+    "topsis_score": 0.7703774801717368
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a song lyrics from the perspective of someone in quarantine, reflecting on what it's like to be stuck at home until the end of the pandemic era, mentioning 'waking up' when corona ends.",
+    "keywords": [
+      "write from the",
+      "end"
+    ],
+    "objetivos": [
+      0.6720354557037354,
+      0.6284229755401611
+    ],
+    "generated_data": "I'm trapped in this bubble, waiting for the day\nWhen Corona's gone and I can walk away",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6720354557037354,
+      "diversity_individual": 0.6284229755401611,
+      "pop_inertia": 0.44209999084472656,
+      "pop_entropy": 0.7020767888858989
+    },
+    "fitness": 0,
+    "topsis_score": 0.8502826724080563
+  }
+]

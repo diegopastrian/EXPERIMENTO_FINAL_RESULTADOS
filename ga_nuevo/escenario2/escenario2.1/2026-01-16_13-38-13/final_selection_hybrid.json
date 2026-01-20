@@ -1,0 +1,122 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write about personal struggles with depression and anxiety during pandemic quarantine, focusing on the impact of social isolation measures and coping strategies to alleviate symptoms.",
+    "keywords": [
+      "measures",
+      "isolation",
+      "depression",
+      "quarantine",
+      "anxiety"
+    ],
+    "objetivos": [
+      0.9161021113395691,
+      0.4394502639770508
+    ],
+    "generated_data": "Quarantine has made my depression worse, thanks to the void in my work and routine. I'm avoiding my phone because everyone's going crazy with Corona updates – don't blame them, but it's driving me nuts. The anxiety is overwhelming, making me feel like I'm losing control.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9161021113395691,
+      "diversity_individual": 0.4394502639770508,
+      "pop_inertia": 0.38606761932373046,
+      "pop_entropy": 0.6756796265843621
+    },
+    "fitness": 0,
+    "topsis_score": 0.8502850385043209
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public health advisory addressing the spread of misinformation during the lockdown period, tackling topics like testing and incorporating your signature sarcastic tone as an artist.",
+    "keywords": [
+      "lockdown",
+      "sarcastic",
+      "misinformation",
+      "testing"
+    ],
+    "objetivos": [
+      0.2770215570926666,
+      0.7833027243614197
+    ],
+    "generated_data": "Stay sane, folks! Amidst this lockdown chaos, let's not get lost in a sea of misinformation. Remember to fact-check those corona 'tips' and 'cures' – we don't want you falling prey to the latest online scams. Testing is key, so get tested and know your status. And hey, if all else fails, grab some art supplies and channel that anxiety into something beautiful",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2770215570926666,
+      "diversity_individual": 0.7833027243614197,
+      "pop_inertia": 0.35186283111572264,
+      "pop_entropy": 0.675920273946075
+    },
+    "fitness": 0,
+    "topsis_score": 0.1739437559049303
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As a visual artist, create a public health advisory illustration highlighting the importance of accurate information and responsible behavior during the COVID-19 lockdown, incorporating elements that reflect the struggle with anxiety and misinformation, while emphasizing the need for widespread testing.",
+    "keywords": [
+      "lockdown",
+      "misinformation",
+      "reflecting",
+      "testing"
+    ],
+    "objetivos": [
+      0.29323455691337585,
+      0.7525985091924667
+    ],
+    "generated_data": "A somber cityscape, shrouded in mist, serves as the backdrop for a bold, red 'X' marking a phone screen filled with misinformation and chaos. In the foreground, a delicate, hand-drawn heart beats steadily, symbolizing resilience amidst uncertainty. A tiny, masked figure stands at attention, holding a testing kit and a lantern, guiding the way through the darkness. The tagline reads: 'Reflect on facts, not fear.'",
+    "metrics_detail": {
+      "fidelity_sbert": 0.29323455691337585,
+      "diversity_individual": 0.7525985091924667,
+      "pop_inertia": 0.3503534698486328,
+      "pop_entropy": 0.673944326944748
+    },
+    "fitness": 0,
+    "topsis_score": 0.1760173063787803
+  },
+  {
+    "role": "a healthcare worker",
+    "topic": "economic impact of the coronavirus pandemic",
+    "prompt": "As I navigate the unprecedented challenges of this pandemic as a healthcare worker, I must emphasize the critical role of effective sanitation and hygiene practices in preventing the overrun of our healthcare systems. Describe the economic impact of closing off non-essential services to prioritize the well-being of our patients.",
+    "keywords": [
+      "overrun",
+      "sanitation",
+      "closing off",
+      "hygiene"
+    ],
+    "objetivos": [
+      0.22133100032806396,
+      0.7982765585184097
+    ],
+    "generated_data": "As a healthcare worker on the frontlines, I've witnessed firsthand the devastating economic impact of closing off non-essential services – it's like a domino effect. The overrun of hospitals and clinics is a real concern, and I'm seeing it happen now. We're prioritizing patient care, but the ripple effect is hitting local businesses hard, leaving them scrambling to stay afloat.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.22133100032806396,
+      "diversity_individual": 0.7982765585184097,
+      "pop_inertia": 0.3513277816772461,
+      "pop_entropy": 0.6625349822380181
+    },
+    "fitness": 0,
+    "topsis_score": 0.15623927300266433
+  },
+  {
+    "role": "a patrol officer",
+    "topic": "social distancing practices",
+    "prompt": "As you're out on patrol, write a tongue-in-cheek advisory notice about social distancing in your sarcastic tone, making sure to emphasize the importance of keeping that 6-foot distance.",
+    "keywords": [
+      "sarcastic",
+      "advising",
+      "social distancing"
+    ],
+    "objetivos": [
+      0.2328440546989441,
+      0.8087377399206161
+    ],
+    "generated_data": "Newsflash: Corona is still here and we're all going to make it through this... if we just remember to not be total idiots and keep that sweet, sweet 6 feet between us. I mean, come on, folks, it's not like I'm asking you to give up your Netflix subscription or anything (although, let's be real, you should probably cut back on those binge-watching marathons too).",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2328440546989441,
+      "diversity_individual": 0.8087377399206161,
+      "pop_inertia": 0.36986507415771486,
+      "pop_entropy": 0.6673384550870617
+    },
+    "fitness": 0,
+    "topsis_score": 0.16217544149629856
+  }
+]

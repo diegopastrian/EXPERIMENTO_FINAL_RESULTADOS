@@ -1,0 +1,2396 @@
+[
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Write a song lyric that responds to the prompt 'Why don't you wake me up when Corona ends' from the perspective of an artist struggling with remote work and online schooling, reflecting on the blurred lines between personal and professional life during the pandemic.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "pandemic",
+      "blurred",
+      "lines",
+      "personal",
+      "professional",
+      "life"
+    ],
+    "objetivos": [
+      0.2475115954875946,
+      0.84127277135849
+    ],
+    "generated_data": "I'm trapped in a loop, stuck between screens\nWaking up to deadlines, dreams are what I need",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2475115954875946,
+      "diversity_individual": 0.84127277135849,
+      "pop_inertia": 0.38484107971191406,
+      "pop_entropy": 0.6905553550917302
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Imagine you're an artist stuck in isolation during the pandemic, reflecting on the toll it's taking on your creativity. Write a poem that explores the frustration of being disconnected from the world, with lyrics inspired by the phrase 'Why don't you wake me up when corona ends'.",
+    "keywords": [
+      "corona",
+      "isolation",
+      "pandemic",
+      "stuck",
+      "disconnected",
+      "creativity",
+      "frustration"
+    ],
+    "objetivos": [
+      0.6301096677780151,
+      0.7626341581344604
+    ],
+    "generated_data": "In isolation's quiet haze, I'm stuck in this creative daze, where corona's grasp holds tight, and my brush feels like it's lost its light. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6301096677780151,
+      "diversity_individual": 0.7626341581344604,
+      "pop_inertia": 0.38484107971191406,
+      "pop_entropy": 0.6905553550917302
+    }
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a song lyrics that reflect on the impact of corona on human connection, incorporating themes of isolation, travel restrictions, and longing for social interaction when the pandemic ends.",
+    "keywords": [
+      "isolation",
+      "travel",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.4278337359428406,
+      0.817597359418869
+    ],
+    "generated_data": "I'm trapped in this bubble, lost without a clue / Isolation's my home, where love can't break through / But I dream of the day we'll be free to roam / When corona ends, and human touch is back at home",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4278337359428406,
+      "diversity_individual": 0.817597359418869,
+      "pop_inertia": 0.36395511627197263,
+      "pop_entropy": 0.6857437353686793
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As the pandemic's grip on society tightens, write from the perspective of a frontliner exhausted from navigating corona's lanes, reflecting on the toll of relentless COVID-19 testing and tracing.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7113575339317322,
+      0.6784118115901947
+    ],
+    "generated_data": "I'm stuck in these endless corona lanes, where exhaustion is my constant companion. When will it end? Why don't you wake me up when Corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7113575339317322,
+      "diversity_individual": 0.6784118115901947,
+      "pop_inertia": 0.41453060150146487,
+      "pop_entropy": 0.6994226562257032
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Write a candid conversation between a concerned friend and an influencer about the importance of practicing social distancing during the corona pandemic, highlighting their respective fears and expertise to convey a relatable message to the average person.",
+    "keywords": [
+      "personal",
+      "friend",
+      "influencer",
+      "fears",
+      "candid",
+      "expert",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.10218730568885803,
+      0.8727546632289886
+    ],
+    "generated_data": "I'm scared, dude. What if I catch it from my friend's kid? They're always coughing,",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10218730568885803,
+      "diversity_individual": 0.8727546632289886,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a song lyrics as an artist expressing the frustration of feeling stuck and disconnected from accurate information amidst the spread of false narratives about COVID-19. Use the theme of waking up when 'corona ends' to convey the desire for truth and clarity.",
+    "keywords": [
+      "frustration",
+      "scattered",
+      "stuck",
+      "disconnected",
+      "corona"
+    ],
+    "objetivos": [
+      0.6326910853385925,
+      0.6862167119979858
+    ],
+    "generated_data": "Woke up to scattered lies, stuck in a world that's gone awry, corona's reign, but I'm still asleep, waiting for the truth to seep. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6326910853385925,
+      "diversity_individual": 0.6862167119979858,
+      "pop_inertia": 0.416505241394043,
+      "pop_entropy": 0.7077011390370672
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As an artist, write from the perspective of a person stuck in the corona lanes, reflecting on exhaustion and the struggle for normalcy once the pandemic ends.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7470238208770752,
+      0.5895507633686066
+    ],
+    "generated_data": "I'm stuck in these corona lanes, writing from the trenches of exhaustion. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7470238208770752,
+      "diversity_individual": 0.5895507633686066,
+      "pop_inertia": 0.41618751525878905,
+      "pop_entropy": 0.7037798648246184
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an system",
+    "topic": "social distancing practices",
+    "prompt": "Design a comprehensive plan for a school system to implement effective social distancing measures during the pandemic, emphasizing strategies for pupils, incorporating 'digital' alternatives for travel and outlining specific guidelines for designated 'lanes' in educational settings; consider the challenges of 'lockdown' restrictions on work and daily life.",
+    "keywords": [
+      "pupil",
+      "travel",
+      "digital",
+      "lanes",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.04603123664855957,
+      0.8736814707517624
+    ],
+    "generated_data": "As an integral part of the comprehensive plan, our school system will prioritize social distancing measures to ensure a safe learning environment for pupils. By incorporating digital alternatives for travel, we will minimize physical interactions while maintaining academic continuity. Designated 'lanes' in educational settings will be established to maintain proper spacing and reduce congestion, ensuring pupils can move safely throughout the campus.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.04603123664855957,
+      "diversity_individual": 0.8736814707517624,
+      "pop_inertia": 0.41689849853515626,
+      "pop_entropy": 0.7041253063988155
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a song lyrics as an artist, exploring the theme of misinformation and fake news about COVID-19, incorporating the phrase 'corona' and emphasizing feelings of exhaustion and being stuck in certain 'lanes', starting with the lines 'Why don't you wake me up when corona ends'.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7395715117454529,
+      0.6225616633892059
+    ],
+    "generated_data": "Why don't you wake me up when corona ends? I've been stuck in these lanes, exhausted from the misinformation's endless games. Write from the truth, before we're lost in a haze of fake news claims.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7395715117454529,
+      "diversity_individual": 0.6225616633892059,
+      "pop_inertia": 0.45396900177001953,
+      "pop_entropy": 0.7153229420224211
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "In a conversation with the public about maintaining good hand hygiene during the pandemic, describe how daily life habits can be adapted to ensure proper sanitization as an expert's memo, considering the impact of Corona virus on our lives.",
+    "keywords": [
+      "daily life",
+      "expert",
+      "conversation",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      0.038061581552028656,
+      0.8744996637105942
+    ],
+    "generated_data": "As we navigate daily life amidst the pandemic, it's crucial to adapt our habits to prioritize hand hygiene. As an expert in this field, I urge you to establish a consistent routine that includes frequent handwashing with soap and water for at least 20 seconds, especially after using the restroom, before eating, and after blowing your nose, coughing or sneezing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.038061581552028656,
+      "diversity_individual": 0.8744996637105942,
+      "pop_inertia": 0.4660108184814453,
+      "pop_entropy": 0.7185697407715482
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Write a memo to colleagues on the importance of balancing hand hygiene practices in daily life during the pandemic, advising them to prioritize soap and water usage for effective sanitization as an expert in the field.",
+    "keywords": [
+      "balancing",
+      "advising",
+      "daily life",
+      "expert",
+      "colleagues",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      -0.017153389751911163,
+      0.9004726782441139
+    ],
+    "generated_data": "As we navigate this pandemic, it's crucial to balance hand hygiene practices with daily life. As experts, I advise you to prioritize soap and water usage for effective sanitization. Remember, a simple rinse can save a life.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.017153389751911163,
+      "diversity_individual": 0.9004726782441139,
+      "pop_inertia": 0.4522799301147461,
+      "pop_entropy": 0.7143629311858842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As a hand hygiene expert, write a memo to your colleagues about balancing personal habits during the pandemic, advising them on how to incorporate good practices into their daily life without compromising soap and water usage.",
+    "keywords": [
+      "balancing",
+      "advising",
+      "daily life",
+      "expert",
+      "colleagues",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      -0.03641793504357338,
+      0.9082038402557373
+    ],
+    "generated_data": "As we navigate the ongoing pandemic, it's essential to strike a balance between maintaining good hand hygiene and avoiding excessive sanitization. In my expert opinion, it's crucial to prioritize using soap and water for thorough cleansing while also incorporating quick-drying sanitizers as needed.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.03641793504357338,
+      "diversity_individual": 0.9082038402557373,
+      "pop_inertia": 0.4522799301147461,
+      "pop_entropy": 0.7143629311858842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As an expert in hand hygiene and sanitization, advise on how to maintain proper hand cleaning habits throughout daily life, considering the impact of COVID-19, ensuring you highlight the significance of soap and water usage, like separate lanes for dirty hands.",
+    "keywords": [
+      "advising",
+      "daily life",
+      "lanes",
+      "expert",
+      "colleagues"
+    ],
+    "objetivos": [
+      0.005775391589850187,
+      0.8872047364711761
+    ],
+    "generated_data": "As an expert, I advise maintaining proper hand cleaning habits by making it a habit in daily life. During this pandemic era, it's crucial to emphasize the importance of soap and water usage, treating each hand as if it's a dirty lane, ensuring thorough cleansing before moving on to the next 'lane'.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.005775391589850187,
+      "diversity_individual": 0.8872047364711761,
+      "pop_inertia": 0.44362998962402345,
+      "pop_entropy": 0.7052924737589739
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write from the perspective of a quarantined artist reflecting on the end of the pandemic era.",
+    "keywords": [
+      "write from the",
+      "end"
+    ],
+    "objetivos": [
+      0.14811569452285767,
+      0.8266627043485641
+    ],
+    "generated_data": "As I lay in my studio, surrounded by half-finished canvases and dusty easels, I find myself wondering: when will we write from the end? Will it be with a flourish of color, or a stroke of black ink? Will our art be a reflection of the isolation that defined this era, or a celebration of the freedom to create once more?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14811569452285767,
+      "diversity_individual": 0.8266627043485641,
+      "pop_inertia": 0.4375168991088867,
+      "pop_entropy": 0.7008803287644374
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Imagine a world where COVID-19 testing and tracing have become the new norm; write about your daily experience during this corona crisis.",
+    "keywords": [
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6286351680755615,
+      0.7214195430278778
+    ],
+    "generated_data": "I'm exhausted from the constant testing and tracing. When will Corona end so I can get some real rest?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6286351680755615,
+      "diversity_individual": 0.7214195430278778,
+      "pop_inertia": 0.46154926300048826,
+      "pop_entropy": 0.7069946655671155
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a poem from the perspective of an artist expressing frustration towards misinformation spread during the pandemic, incorporating the quote 'why don't you wake me up when corona ends' and highlighting the significance of fact-checking through the eyes of a renowned economist.",
+    "keywords": [
+      "frustration",
+      "renowned economist",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.5051404237747192,
+      0.7585755884647369
+    ],
+    "generated_data": "In slumber, I remain, worn out by the lies\nWhy don't you wake me up when corona ends, and truth reigns",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5051404237747192,
+      "diversity_individual": 0.7585755884647369,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an system",
+    "topic": "social distancing practices",
+    "prompt": "Develop a digital solution to educate pupils on effective social distancing practices during the lockdown period, ensuring the message is clear and concise, while also providing a hopeful outlook when 'corona ends'.",
+    "keywords": [
+      "digital",
+      "pupil",
+      "lockdown",
+      "solutions",
+      "work"
+    ],
+    "objetivos": [
+      0.2965678572654724,
+      0.8024099171161652
+    ],
+    "generated_data": "Wake Up!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2965678572654724,
+      "diversity_individual": 0.8024099171161652,
+      "pop_inertia": 0.4433831787109375,
+      "pop_entropy": 0.7092333116618963
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the perspective of a friend having a conversation with someone who is planning to travel during the Corona pandemic. Offer advice on the importance of getting tested and provide guidance on contact tracing.",
+    "keywords": [
+      "advising",
+      "write from the",
+      "travel",
+      "conversation",
+      "corona"
+    ],
+    "objetivos": [
+      0.3171909749507904,
+      0.7673244327306747
+    ],
+    "generated_data": "Hey, I totally get it - you're excited about your trip! But before you book those flights or grab your suitcase, can we talk about Corona? With cases still rising, it's crucial to prioritize your safety and the safety of others. Why don't I advise you on getting tested before travel? It's a simple precaution that'll give you peace of mind. And if you do get infected, make sure to cooperate with contact tracing - it's key to containing the spread.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3171909749507904,
+      "diversity_individual": 0.7673244327306747,
+      "pop_inertia": 0.46897274017333984,
+      "pop_entropy": 0.7082589946674233
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As the corona pandemic lingers, design a mural that captures the struggle of living in quarantine, highlighting the impact on travelers and first responders who risk being misled about the risks.",
+    "keywords": [
+      "covid 19",
+      "travel",
+      "responders",
+      "corona",
+      "misled"
+    ],
+    "objetivos": [
+      0.186161071062088,
+      0.8061168938875198
+    ],
+    "generated_data": "A cityscape in shades of gray, with chains locked around the gates, symbolizing the isolation brought by Corona's grasp. In the foreground, a figure clad in hazmat gear, carrying a suitcase, represents the traveler stuck in limbo, while a responder's shield and badge adorn the wall, highlighting their selfless efforts to combat the misled.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.186161071062088,
+      "diversity_individual": 0.8061168938875198,
+      "pop_inertia": 0.4351041030883789,
+      "pop_entropy": 0.7052336212971542
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "social distancing practices",
+    "prompt": "Have an open and candid conversation with your close friend about the personal struggles and fears surrounding social distancing practices during the pandemic, sharing your honest thoughts on how you're coping with the isolation.",
+    "keywords": [
+      "personal",
+      "struggles",
+      "fears",
+      "pandemic",
+      "candid",
+      "conversation",
+      "friend"
+    ],
+    "objetivos": [
+      0.6709446907043457,
+      0.6740761995315552
+    ],
+    "generated_data": "I'm exhausted from being trapped in this bubble. I just wish someone would wake me up when corona ends so we can hug again without fear.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6709446907043457,
+      "diversity_individual": 0.6740761995315552,
+      "pop_inertia": 0.39237613677978517,
+      "pop_entropy": 0.6841299611324835
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Candidly share your experiences and thoughts on staying positive during a lockdown, mentioning how it's impacting the community.",
+    "keywords": [
+      "candid",
+      "lockdown",
+      "personal"
+    ],
+    "objetivos": [
+      0.6883355379104614,
+      0.6422043740749359
+    ],
+    "generated_data": "Honestly, I'm still trying to wrap my head around this crazy situation – waking up every morning feeling like I'm stuck in some sort of bizarre dream. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6883355379104614,
+      "diversity_individual": 0.6422043740749359,
+      "pop_inertia": 0.4284928512573242,
+      "pop_entropy": 0.7000285483835544
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine a world where the pandemic's blurred lines between personal and professional life are amplified by remote work and online schooling. Write a song lyrics exploring this reality through the eyes of an artist stuck in a perpetual state of 'why dont you wake me up when corona ends'.",
+    "keywords": [
+      "remote",
+      "work",
+      "online",
+      "schooling",
+      "pandemic",
+      "blurred",
+      "lines",
+      "personal",
+      "professional",
+      "life"
+    ],
+    "objetivos": [
+      0.6902270913124084,
+      0.6276146471500397
+    ],
+    "generated_data": "In this virtual haze, I'm lost in time \r\nWhy don't you wake me up when Corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6902270913124084,
+      "diversity_individual": 0.6276146471500397,
+      "pop_inertia": 0.42882617950439456,
+      "pop_entropy": 0.697400213088054
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the perspective of a normal person struggling to cope with exhaustion during the COVID-19 crisis, mentioning the challenges of navigating crowded test and trace lanes.",
+    "keywords": [
+      "write from the",
+      "crisis",
+      "lanes",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.6514500975608826,
+      0.6761440634727478
+    ],
+    "generated_data": "I'm at my wit's end trying to navigate these exhausting test and trace lanes. When will corona finally end so I can get some rest?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6514500975608826,
+      "diversity_individual": 0.6761440634727478,
+      "pop_inertia": 0.46897274017333984,
+      "pop_entropy": 0.7082589946674233
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a digital artwork that highlights the impact of misinformation on students during the COVID-19 pandemic, featuring solutions to counteract lockdown-induced distractions and promote fact-based learning.",
+    "keywords": [
+      "digital",
+      "solutions",
+      "students",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.08291877806186676,
+      0.8690429478883743
+    ],
+    "generated_data": "An artist's plea against fake news: a digital collage depicting students trapped in a web of misinformation, with solutions shining through like beacons of truth. Let's rise above the noise and empower students to work together towards a fact-based future.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.08291877806186676,
+      "diversity_individual": 0.8690429478883743,
+      "pop_inertia": 0.416505241394043,
+      "pop_entropy": 0.7077011390370672
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Create a powerful song lyrics as an artist advising the public on the importance of hand hygiene during the Corona crisis, emphasizing exhaustion and fatigue, while mentioning soap and water.",
+    "keywords": [
+      "advising",
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7093607187271118,
+      0.6202814877033234
+    ],
+    "generated_data": "Wake me up when corona ends, but till then I'll be by your side, reminding you to wash those hands with soap and water, let's ride this wave together",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7093607187271118,
+      "diversity_individual": 0.6202814877033234,
+      "pop_inertia": 0.4284835433959961,
+      "pop_entropy": 0.7041525406103579
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the trenches of COVID-19 testing and tracing, reflecting on the exhaustion that comes with navigating corona's chaotic lanes, as if responding to the plea 'why don't you wake me up when corona ends'",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7336609363555908,
+      0.6074559390544891
+    ],
+    "generated_data": "I'm stuck in these corona lanes, forever circling, searching for a glimmer of hope. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7336609363555908,
+      "diversity_individual": 0.6074559390544891,
+      "pop_inertia": 0.43597633361816407,
+      "pop_entropy": 0.7057106795761483
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a candid poem conversing with someone who spreads misinformation about COVID-19, focusing on the struggles of living through the pandemic's lockdowns and emphasizing the importance of accurate information.",
+    "keywords": [
+      "covid 19",
+      "poem",
+      "candid",
+      "conversation",
+      "corona",
+      "lockdown"
+    ],
+    "objetivos": [
+      0.7342501282691956,
+      0.49618804454803467
+    ],
+    "generated_data": "Why don't you wake me up when Corona ends? I'm tired of living in this endless haze, where fake news spreads like wildfire's blaze. We're stuck in lockdown, trapped in a maze of misinformation's grasp.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7342501282691956,
+      "diversity_individual": 0.49618804454803467,
+      "pop_inertia": 0.4324855422973633,
+      "pop_entropy": 0.7021034721717744
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Develop a report on the organization's digital solutions for remote learning during lockdown, highlighting how it supports students' education and employees' work.",
+    "keywords": [
+      "digital",
+      "solutions",
+      "students",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      -0.0385282002389431,
+      0.8862007707357407
+    ],
+    "generated_data": "To mitigate the impact of lockdowns on education, we've developed innovative digital solutions that enable seamless remote learning. Our platform provides students with access to engaging educational content, while our tools empower educators to deliver high-quality lessons from anywhere.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.0385282002389431,
+      "diversity_individual": 0.8862007707357407,
+      "pop_inertia": 0.42614547729492186,
+      "pop_entropy": 0.7060560915404805
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "hand hygiene and sanitation",
+    "prompt": "Develop a concise advisory guide on the importance of hand hygiene in daily life, especially during remote work, highlighting the role of soap and water, and emphasizing its significance for professionals and personal lines.",
+    "keywords": [
+      "personal",
+      "lines",
+      "digital",
+      "remote",
+      "advising",
+      "daily life",
+      "online",
+      "professional",
+      "work"
+    ],
+    "objetivos": [
+      -0.024036403745412827,
+      0.8853516355156898
+    ],
+    "generated_data": "As you continue to thrive in your digital workspace, remember that hand hygiene is crucial for both personal and professional lines. Soap and water are your best defense against germs, ensuring a healthy daily life, even when working remotely. Stay vigilant and wash those hands!",
+    "metrics_detail": {
+      "fidelity_sbert": -0.024036403745412827,
+      "diversity_individual": 0.8853516355156898,
+      "pop_inertia": 0.4776625061035156,
+      "pop_entropy": 0.7195143960889113
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As the world grapples with the pandemic's misinformation storm, advise on how to stay informed while not getting stuck in a sea of disinformation, balancing fact-checking with creative expression as an artist.",
+    "keywords": [
+      "advising",
+      "stuck",
+      "balancing"
+    ],
+    "objetivos": [
+      0.10509239137172699,
+      0.8180428743362427
+    ],
+    "generated_data": "As artists, we're often torn between staying informed and avoiding the pitfalls of misinformation. My advice: don't get stuck in the whirlpool of fake news – instead, take small steps to stay afloat by verifying sources and fact-checking crucial info. Your creative expression will flourish if you balance your curiosity with critical thinking.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10509239137172699,
+      "diversity_individual": 0.8180428743362427,
+      "pop_inertia": 0.44941421508789064,
+      "pop_entropy": 0.7127044833687958
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Imagine a world where responders creatively capture the emotions of those in quarantine. Write a poem about the mental toll of pandemic isolation, incorporating themes of travel restrictions and the longing for freedom.",
+    "keywords": [
+      "travel",
+      "responders",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.1174372062087059,
+      0.8162728697061539
+    ],
+    "generated_data": "In isolated halls, we wander lost\nLonging to break free from walls that frost",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1174372062087059,
+      "diversity_individual": 0.8162728697061539,
+      "pop_inertia": 0.4375168991088867,
+      "pop_entropy": 0.7008803287644374
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a poem from your personal perspective on the struggles of isolation during the pandemic, weaving in the mystique of St. Elmo's fire to convey the emotional turmoil, concluding with a message of hope for when 'corona ends'.",
+    "keywords": [
+      "personal",
+      "write from the",
+      "St. Elmo's fire",
+      "pandemic",
+      "conclusion"
+    ],
+    "objetivos": [
+      0.14437590539455414,
+      0.8101125806570053
+    ],
+    "generated_data": "In quarantine's dark, I search for light\nSt. Elmo's fire within me burns, a beacon through the night",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14437590539455414,
+      "diversity_individual": 0.8101125806570053,
+      "pop_inertia": 0.44209999084472656,
+      "pop_entropy": 0.7020767888858989
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a poem about the emotional toll of living through the COVID-19 crisis, capturing the feeling of being stuck in a state of exhaustion as cases remain scattered and corona's grip persists.",
+    "keywords": [
+      "crisis",
+      "scattered",
+      "stuck",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.6030720472335815,
+      0.7062664926052094
+    ],
+    "generated_data": "In this scattered world, I'm stuck in time, exhausted by the weight of every line, why don't you wake me up when corona ends its rhyme?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6030720472335815,
+      "diversity_individual": 0.7062664926052094,
+      "pop_inertia": 0.4117229461669922,
+      "pop_entropy": 0.7000682916159704
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As the world grapples with the ongoing pandemic, create a song lyrics that reflect on the psychological toll of quarantine and isolation, referencing the importance of staying connected during times of lockdown, in the style of a renowned economist's commentary.",
+    "keywords": [
+      "renowned economist",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.5373603701591492,
+      0.7131706774234772
+    ],
+    "generated_data": "In this endless night, where shadows play / We're searching for a glimmer, to break the quarantine sway / Why don't you wake me up when Corona ends? / I'll rise again, with a heart that mends",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5373603701591492,
+      "diversity_individual": 0.7131706774234772,
+      "pop_inertia": 0.41013267517089846,
+      "pop_entropy": 0.6945358435186347
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the perspective of someone stuck in coronavirus testing and tracing lanes, exhausted by the ongoing process and wondering when it will all end.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6222612857818604,
+      0.6862033903598785
+    ],
+    "generated_data": "I'm stuck in this never-ending cycle of corona tests and tracing lanes. When do I get to write 'corona ends'? From 12 hours of queuing, my exhaustion screams, 'Write from the frustration of these corona lanes!'",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6222612857818604,
+      "diversity_individual": 0.6862033903598785,
+      "pop_inertia": 0.40866512298583985,
+      "pop_entropy": 0.6994737210305201
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the perspective of someone experiencing exhaustion due to COVID-19 testing and tracing measures, mentioning 'corona' and the feeling of being stuck in 'lanes', expressing their frustration with wanting to know when it will all end.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6035416126251221,
+      0.6921719014644623
+    ],
+    "generated_data": "I'm exhausted from navigating endless corona test lanes, only to be stuck in an infinite loop. When do we get to write from the finish line, not just wait for corona to finally end?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6035416126251221,
+      "diversity_individual": 0.6921719014644623,
+      "pop_inertia": 0.42192787170410156,
+      "pop_entropy": 0.7052565119026004
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "From the depths of my isolation, write a song that captures the frustration and longing to break free from the constraints of quarantine protocols, echoing the sentiment 'why don't you wake me up when corona ends'.",
+    "keywords": [
+      "write from the",
+      "end"
+    ],
+    "objetivos": [
+      0.4938795864582062,
+      0.7178188562393188
+    ],
+    "generated_data": "From the shadows of my room, I'm counting down the days until freedom's call. Why can't they hear our cries, till Corona's final fall?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4938795864582062,
+      "diversity_individual": 0.7178188562393188,
+      "pop_inertia": 0.435867919921875,
+      "pop_entropy": 0.7061901487194185
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitation",
+    "prompt": "Advising on the importance of hand hygiene during the Corona crisis, describe how often we should wash our hands with soap and water to stay safe.",
+    "keywords": [
+      "advising",
+      "crisis",
+      "corona"
+    ],
+    "objetivos": [
+      0.4275214374065399,
+      0.7388547360897064
+    ],
+    "generated_data": "Don't wait until Corona ends; advise yourself to wash your hands frequently with soap and water! In this crisis, it's crucial to maintain good hand hygiene: wash those hands every 30 minutes, especially after using the bathroom or before eating.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4275214374065399,
+      "diversity_individual": 0.7388547360897064,
+      "pop_inertia": 0.4430242156982422,
+      "pop_entropy": 0.7033883663226513
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the global health crisis unfolds, advise the public on maintaining optimal hand hygiene practices during the pandemic era, emphasizing the significance of soap and water in combating the spread of Corona.",
+    "keywords": [
+      "advising",
+      "crisis",
+      "corona"
+    ],
+    "objetivos": [
+      0.3471607267856598,
+      0.746396392583847
+    ],
+    "generated_data": "As we navigate this global health crisis, it is crucial to maintain optimal hand hygiene practices to combat the spread of Corona. Remember, washing your hands with soap and water is a simple yet effective way to protect yourself and others - let's make sure to prioritize this habit until Corona ends.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3471607267856598,
+      "diversity_individual": 0.746396392583847,
+      "pop_inertia": 0.4513208770751953,
+      "pop_entropy": 0.7103441655224216
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitation",
+    "prompt": "In a casual conversation with a friend, advise them on the importance of maintaining good hand hygiene in daily life, emphasizing the significance of washing hands with soap and water to prevent the spread of corona; please make your plea for proper hand sanitizing relatable and memorable.",
+    "keywords": [
+      "advising",
+      "daily life",
+      "plea",
+      "conversation",
+      "memo"
+    ],
+    "objetivos": [
+      0.3377405107021332,
+      0.7499736547470093
+    ],
+    "generated_data": "Dude, please don't wait till Corona ends to start practicing good hand hygiene! In our daily lives, washing those hands with soap and water is key to preventing the spread - it's not just about avoiding germs, but also keeping ourselves healthy. So, make it a habit to sanitize those hands regularly, trust me, your future self will thank you!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3377405107021332,
+      "diversity_individual": 0.7499736547470093,
+      "pop_inertia": 0.42065021514892575,
+      "pop_entropy": 0.7008551114433469
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine a world where the pandemic is over; write a poem about the liberation of remote work and online learning, highlighting the relief and joy felt by responders who've battled through the crisis.",
+    "keywords": [
+      "panic",
+      "responders",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.23009836673736572,
+      0.7947897166013718
+    ],
+    "generated_data": "The shackles broken, freedom's sweet refrain, as responders shed their masks, and panic's grip relaxes in vain. With corona's end, our virtual halls echo with glee, as we dance out of isolation, wild and carefree.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.23009836673736572,
+      "diversity_individual": 0.7947897166013718,
+      "pop_inertia": 0.46193267822265627,
+      "pop_entropy": 0.7042042988751815
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Create a song lyrics that captures the essence of hope and plea for the end of social distancing measures, incorporating metaphors of light and emphasizing the importance of social connection in a world stuck in isolation.",
+    "keywords": [
+      "hope",
+      "plea",
+      "light",
+      "end"
+    ],
+    "objetivos": [
+      0.2833144962787628,
+      0.7763392180204391
+    ],
+    "generated_data": "I'm searching for a beacon in the dark, a spark to guide me through this endless night. When will we find our way back to each other, when love's warm light shines brighter than the fight? Please, let us rise from these isolated shores and meet again, hand in hand, with hearts that beat once more.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2833144962787628,
+      "diversity_individual": 0.7763392180204391,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Craft a poignant poem about the monotony of daily life during the pandemic, highlighting the struggle to stay connected through conversation amidst ongoing isolation protocols.",
+    "keywords": [
+      "conversation",
+      "daily life",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      0.25267335772514343,
+      0.7820559293031693
+    ],
+    "generated_data": "In endless loops, I count the days apart\n From whispers sweet, my heart remains scarred",
+    "metrics_detail": {
+      "fidelity_sbert": 0.25267335772514343,
+      "diversity_individual": 0.7820559293031693,
+      "pop_inertia": 0.4353673553466797,
+      "pop_entropy": 0.6983634244609068
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a candid poem reflecting your frustrations with friends who spread misinformation about Corona; focus on their fears and the importance of truthful conversations during the pandemic.",
+    "keywords": [
+      "frustration",
+      "friend",
+      "fears",
+      "poem",
+      "candid",
+      "conversation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.19518588483333588,
+      0.801490306854248
+    ],
+    "generated_data": "In candid verse, I pour my heart's frustration\nAs friends spread falsehoods, our truthful conversation in desolation",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19518588483333588,
+      "diversity_individual": 0.801490306854248,
+      "pop_inertia": 0.4284062957763672,
+      "pop_entropy": 0.7010171631261042
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Imagine a scenario where the pandemic is over; describe a conversation with a friend about travel restrictions during the quarantine era, highlighting the importance of isolation protocols in preventing the spread of Corona.",
+    "keywords": [
+      "travel",
+      "isolation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.2944662570953369,
+      0.7520698755979538
+    ],
+    "generated_data": "I'm so down to finally take that dream vacation when corona ends! But honestly, I'm still getting used to not having to explain why we can't visit grandma yet. Remember when travel restrictions were a thing? I mean, it's crazy how quickly isolation protocols became the new norm. If only we could have followed those rules back in the day...",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2944662570953369,
+      "diversity_individual": 0.7520698755979538,
+      "pop_inertia": 0.462708625793457,
+      "pop_entropy": 0.7085581695168625
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a powerful poem about the emotional toll of living through the COVID-19 pandemic's testing and tracing crisis, capturing your frustration, exhaustion, and candid thoughts on the candidly overwhelming experience.",
+    "keywords": [
+      "frustration",
+      "crisis",
+      "exhaustion",
+      "candid",
+      "corona"
+    ],
+    "objetivos": [
+      0.6646298170089722,
+      0.6483613550662994
+    ],
+    "generated_data": "In this endless test of time, I'm trapped in a cycle of fatigue and pain, as corona's grip refuses to unwind. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6646298170089722,
+      "diversity_individual": 0.6483613550662994,
+      "pop_inertia": 0.4462390899658203,
+      "pop_entropy": 0.7105368693822424
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write from the perspective of a normal person during the COVID-19 pandemic crisis, discussing the exhaustion and frustration with being stuck in corona-testing lanes, awaiting news when you'll finally be able to wake up again when the pandemic ends.",
+    "keywords": [
+      "write from the",
+      "crisis",
+      "lanes",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.6779974102973938,
+      0.6372850835323334
+    ],
+    "generated_data": "I'm trapped in this endless cycle of testing and tracing, stuck in corona-lanes where time stands still. When will it end? I'm exhausted from the wait, wondering why don't they just wake me up when Corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6779974102973938,
+      "diversity_individual": 0.6372850835323334,
+      "pop_inertia": 0.45655643463134765,
+      "pop_entropy": 0.7127834307849389
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Compose a song lyrics exploring the feelings of isolation during the Corona pandemic, focusing on themes of longing for human connection and the struggle to cope with confinement.",
+    "keywords": [
+      "isolation",
+      "travel",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.6467661261558533,
+      0.6734927296638489
+    ],
+    "generated_data": "Woke up alone in my empty space, wondering why don't you wake me up when corona ends? I'm stuck in this loop, just me and my thoughts, yearning for a gentle touch, a warm embrace, a friendly face.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6467661261558533,
+      "diversity_individual": 0.6734927296638489,
+      "pop_inertia": 0.4339942169189453,
+      "pop_entropy": 0.7021114450163164
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the world navigates the ongoing pandemic, advise your colleagues on the importance of balancing hand hygiene practices in their daily lives, considering the role of soap and water in ensuring a thorough sanitization, making a clear distinction between crucial moments to prioritize handwashing.",
+    "keywords": [
+      "balancing",
+      "advising",
+      "daily life",
+      "expert",
+      "colleagues",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      0.0205275509506464,
+      0.849667564034462
+    ],
+    "generated_data": "As experts in hand hygiene and sanitization, it's essential to balance our practices with daily life during the pandemic. In your memo, I advise prioritizing thorough handwashing at crucial moments like before patient care, after using PPE, or when dealing with bodily fluids, ensuring soap and water are used to sanitize hands effectively.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0205275509506464,
+      "diversity_individual": 0.849667564034462,
+      "pop_inertia": 0.42920967102050783,
+      "pop_entropy": 0.7045015495368131
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a poem about the impact of misinformation on young minds during the pandemic, referencing the struggle to separate fact from fiction as students navigate digital lanes, highlighting the importance of critical thinking and accurate news sources amidst the lockdown, while mentioning the pupil's journey through this chaotic time.",
+    "keywords": [
+      "pupil",
+      "digital",
+      "lanes",
+      "students",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.07811212539672852,
+      0.8306210190057755
+    ],
+    "generated_data": "In digital lanes, where truth is hard to find,\nA generation struggles to leave misinformation behind.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07811212539672852,
+      "diversity_individual": 0.8306210190057755,
+      "pop_inertia": 0.45396900177001953,
+      "pop_entropy": 0.7153229420224211
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an system",
+    "topic": "remote work and online schooling",
+    "prompt": "Design a digital solution for remote learning and work during the lockdown period, focusing on efficient pupil communication and virtual lane management to facilitate seamless travel-free collaboration.",
+    "keywords": [
+      "travel",
+      "pupil",
+      "digital",
+      "lanes",
+      "solutions",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.018725121393799782,
+      0.8687985986471176
+    ],
+    "generated_data": "Lanes is a digital solution that enables pupils to seamlessly collaborate with teachers and peers while staying at home. By creating dedicated virtual lanes for different subjects or projects, we ensure efficient communication and minimize the need for in-person travel during lockdown.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.018725121393799782,
+      "diversity_individual": 0.8687985986471176,
+      "pop_inertia": 0.43597633361816407,
+      "pop_entropy": 0.7057106795761483
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "As the pandemic's grip loosens, design a public installation that visualizes social distancing practices, incorporating lanes and pupils to demonstrate how individuals can safely navigate public spaces during and after corona, while also highlighting the importance of digital communication for remote work and travel.",
+    "keywords": [
+      "travel",
+      "pupil",
+      "digital",
+      "lanes",
+      "corona",
+      "work",
+      "lockdown"
+    ],
+    "objetivos": [
+      0.07795760035514832,
+      0.8485018759965897
+    ],
+    "generated_data": "Luminous Pupil Lanes: A Public Installation to Visualize Social Distancing Practices. The installation features a series of glowing lanes, representing safe distances between individuals. As people walk through, their pupil-like silhouettes illuminate the corresponding lane, symbolizing how we can navigate public spaces with caution during and after corona. The digital component showcases remote work and travel options, encouraging viewers to adapt to the new normal.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07795760035514832,
+      "diversity_individual": 0.8485018759965897,
+      "pop_inertia": 0.4408837127685547,
+      "pop_entropy": 0.7106966439978405
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a statement highlighting the challenges of maintaining personal boundaries in a digitally enabled world where remote work and online schooling have blurred the lines between work and life.",
+    "keywords": [
+      "personal",
+      "professional",
+      "digital",
+      "remote",
+      "blurred",
+      "life",
+      "online",
+      "schooling",
+      "lines",
+      "work"
+    ],
+    "objetivos": [
+      0.07864312827587128,
+      0.826173335313797
+    ],
+    "generated_data": "As we navigate the complexities of remote work and online schooling, it's crucial to recognize that our personal and professional lives are increasingly intertwined. Without clear boundaries, the constant digital ping can disrupt our well-being, making it essential for us to establish a healthy balance between our virtual workspaces and offline lives.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07864312827587128,
+      "diversity_individual": 0.826173335313797,
+      "pop_inertia": 0.42192787170410156,
+      "pop_entropy": 0.7052565119026004
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Craft a song lyrics as an artist, capturing the emotional toll of living through the COVID-19 crisis, emphasizing feelings of exhaustion while referencing the 'corona' pandemic.",
+    "keywords": [
+      "crisis",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.68501877784729,
+      0.619915783405304
+    ],
+    "generated_data": "In this endless night, I'm searching for the light, tired eyes crying out for dawn's delight. Corona's grasp is tight, and my heart feels like it's worn away, why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.68501877784729,
+      "diversity_individual": 0.619915783405304,
+      "pop_inertia": 0.4466371917724609,
+      "pop_entropy": 0.7060892322390725
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a lyrics poem from the perspective of an artist who's been stuck at home during the pandemic, reflecting on the importance of personal hygiene and COVID-19 testing/tracing efforts in 'corona' times.",
+    "keywords": [
+      "personal",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.6896429657936096,
+      0.6197025775909424
+    ],
+    "generated_data": "Woke up to silence, screens my only friend, Corona's grasp too tight, won't let me mend. I dream of stages, crowds that cheer, but now I'm stuck at home, withering here. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6896429657936096,
+      "diversity_individual": 0.6197025775909424,
+      "pop_inertia": 0.4408837127685547,
+      "pop_entropy": 0.7106966439978405
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a heartfelt plea on the challenges of isolation during the pandemic, highlighting the importance of maintaining social connections while emphasizing the need for strict quarantine measures to combat the spread of Corona.",
+    "keywords": [
+      "of maintaining social",
+      "isolation",
+      "plea",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.7311419248580933,
+      0.5977223217487335
+    ],
+    "generated_data": "I'm begging you, please don't let me spend another day in isolation without knowing when corona will finally end. It's hard enough to maintain my sanity with no human interaction, but at least a glimmer of hope would keep me going.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7311419248580933,
+      "diversity_individual": 0.5977223217487335,
+      "pop_inertia": 0.4339942169189453,
+      "pop_entropy": 0.7021114450163164
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Craft a poem about the emotional toll of living through the corona crisis, highlighting feelings of exhaustion and despair in the struggle to stay safe.",
+    "keywords": [
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7238938808441162,
+      0.6003199219703674
+    ],
+    "generated_data": "In this endless fight against Corona's might, I'm worn down by each passing night. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7238938808441162,
+      "diversity_individual": 0.6003199219703674,
+      "pop_inertia": 0.4335982131958008,
+      "pop_entropy": 0.7022155588489748
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As the pandemic rages on, capture the frustration and exhaustion of living through a crisis like COVID-19; write a raw and candid piece that conveys the desperation to wake up when it's all over, mentioning testing and tracing in your narrative.",
+    "keywords": [
+      "frustration",
+      "crisis",
+      "exhaustion",
+      "candid",
+      "corona"
+    ],
+    "objetivos": [
+      0.7327614426612854,
+      0.5767263472080231
+    ],
+    "generated_data": "I'm tired of being trapped in this never-ending nightmare, stuck in a cycle of testing and tracing that only leads to more anxiety and exhaustion. I just want to wake up when corona ends, but until then, I'll keep shouting from the rooftops: why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7327614426612854,
+      "diversity_individual": 0.5767263472080231,
+      "pop_inertia": 0.4430242156982422,
+      "pop_entropy": 0.7033883663226513
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write from the perspective of someone stuck in corona lanes, exhausted by the misinformation and fatigue, and express your frustration about not being woken up until the pandemic ends.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.7326663732528687,
+      0.5837255418300629
+    ],
+    "generated_data": "I'm trapped in these corona lanes, exhausted from navigating the sea of misinformation. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7326663732528687,
+      "diversity_individual": 0.5837255418300629,
+      "pop_inertia": 0.4473122024536133,
+      "pop_entropy": 0.7097233107588423
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Create a vivid poem that advises responders on maintaining social distancing practices during the Corona crisis, emphasizing the importance of self-care and community support until the pandemic ends.",
+    "keywords": [
+      "advising",
+      "responders",
+      "crisis",
+      "corona"
+    ],
+    "objetivos": [
+      0.7011112570762634,
+      0.6069534122943878
+    ],
+    "generated_data": "In this era of corona's sway, I plead with you, dear responders, don't forget to care for yourself each day. When corona ends, we'll rise anew, but till then, prioritize your heart's cue.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7011112570762634,
+      "diversity_individual": 0.6069534122943878,
+      "pop_inertia": 0.42983112335205076,
+      "pop_entropy": 0.701466657227249
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a candid conversation with a renowned economist about the struggles of living through the pandemic's misinformation era, highlighting your personal frustrations and fears.",
+    "keywords": [
+      "personal",
+      "frustration",
+      "struggles",
+      "renowned economist",
+      "fears",
+      "candid",
+      "conversation"
+    ],
+    "objetivos": [
+      0.12620142102241516,
+      0.8017323166131973
+    ],
+    "generated_data": "I'm exhausted from fighting against the tide of misinformation daily. It's like trying to hold back a tsunami. I fear we'll never escape this cycle of fake news and conspiracy theories. Can you help me understand why it's so hard for people to see the truth? Maybe if we had more candid conversations, we could break through the noise.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.12620142102241516,
+      "diversity_individual": 0.8017323166131973,
+      "pop_inertia": 0.4289238739013672,
+      "pop_entropy": 0.7043228796549409
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the world grapples with the COVID-19 crisis, advise on the crucial importance of hand hygiene and sanitization to prevent spread of infection.",
+    "keywords": [
+      "advising",
+      "crisis",
+      "corona"
+    ],
+    "objetivos": [
+      0.0870957225561142,
+      0.8084655702114105
+    ],
+    "generated_data": "In this critical juncture, it's essential we prioritize hand hygiene and sanitization to combat the ongoing COVID-19 crisis. As an authority figure, I advise you to make handwashing a habit, using soap and water for at least 20 seconds, especially after using public facilities or before handling food.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.0870957225561142,
+      "diversity_individual": 0.8084655702114105,
+      "pop_inertia": 0.42192787170410156,
+      "pop_entropy": 0.7052565119026004
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an assurance author",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Craft a reassuring advisory for pupils on the importance of hand hygiene during COVID-19 pandemic, suggesting practical solutions to maintain effective sanitization.",
+    "keywords": [
+      "advising",
+      "pupil",
+      "solutions",
+      "work"
+    ],
+    "objetivos": [
+      0.10186542570590973,
+      0.8048885464668274
+    ],
+    "generated_data": "Stay safe, young minds! As you navigate this challenging time, remember that proper hand hygiene is crucial in preventing the spread of COVID-19. Advising you to make it a habit, I suggest washing your hands frequently with soap and water for at least 20 seconds, or using hand sanitizer whenever needed. These simple solutions can make all the difference in keeping you and those around you healthy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10186542570590973,
+      "diversity_individual": 0.8048885464668274,
+      "pop_inertia": 0.46897274017333984,
+      "pop_entropy": 0.7082589946674233
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "As a leading expert on countering misinformation, describe the frustration of dealing with scattered false information about COVID-19 that can leave people disconnected from reality, advising them to prioritize fact-checking and trust only credible sources.",
+    "keywords": [
+      "frustration",
+      "disconnected",
+      "scattered",
+      "advising"
+    ],
+    "objetivos": [
+      0.11430113017559052,
+      0.8029060810804367
+    ],
+    "generated_data": "As an expert in combating misinformation, I'm exasperated by the scattered false claims about COVID-19, which leave individuals disconnected from reality. It's crucial to prioritize fact-checking and rely solely on credible sources to avoid the frustration of being misinformed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11430113017559052,
+      "diversity_individual": 0.8029060810804367,
+      "pop_inertia": 0.45396900177001953,
+      "pop_entropy": 0.7153229420224211
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a song lyrics about navigating quarantine's uncertain journey, referencing travel restrictions, divided lanes, and the yearning for freedom as Corona slowly begins to fade.",
+    "keywords": [
+      "write from the",
+      "travel",
+      "lanes",
+      "corona",
+      "end"
+    ],
+    "objetivos": [
+      0.5343547463417053,
+      0.6961101591587067
+    ],
+    "generated_data": "Write from my window, I watch you go by, in travel lanes that divide us high, corona's grip won't let me fly, until it ends and we can say goodbye",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5343547463417053,
+      "diversity_individual": 0.6961101591587067,
+      "pop_inertia": 0.41618751525878905,
+      "pop_entropy": 0.7037798648246184
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As an artist, create a poem about the struggles of living in a pandemic era, focusing on your personal experiences during lockdown and how it affects you mentally and emotionally.",
+    "keywords": [
+      "personal",
+      "pandemic",
+      "lockdown",
+      "candid"
+    ],
+    "objetivos": [
+      0.5120677947998047,
+      0.7065668404102325
+    ],
+    "generated_data": "Trapped in solitude's cage, I yearn for freedom's stage\nWhy don't they wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5120677947998047,
+      "diversity_individual": 0.7065668404102325,
+      "pop_inertia": 0.4324010467529297,
+      "pop_entropy": 0.7115428721356121
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a song lyrics about the challenges of living in quarantine as an artist, highlighting the struggle to stay creative during the corona crisis and emphasizing the importance of physical distance to prevent further spread.",
+    "keywords": [
+      "crisis",
+      "travel",
+      "corona"
+    ],
+    "objetivos": [
+      0.5131828188896179,
+      0.7018580436706543
+    ],
+    "generated_data": "In isolation's haze, I'm lost and gray / Why don't you wake me up when Corona ends the fray?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5131828188896179,
+      "diversity_individual": 0.7018580436706543,
+      "pop_inertia": 0.45655643463134765,
+      "pop_entropy": 0.7127834307849389
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "As I reflect on my role as an artist during the Corona pandemic, write from the perspective of a traveling musician, advising others to stay vigilant with COVID-19 testing and tracing measures.",
+    "keywords": [
+      "advising",
+      "travel",
+      "write from the",
+      "corona"
+    ],
+    "objetivos": [
+      0.5313341021537781,
+      0.6992236971855164
+    ],
+    "generated_data": "As a traveling musician, I've witnessed firsthand how quickly Corona can spread through crowds and confined spaces. That's why I advise fellow artists and music lovers alike: stay vigilant, get tested regularly, and trace your contacts – let's keep the rhythm going until Corona ends!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5313341021537781,
+      "diversity_individual": 0.6992236971855164,
+      "pop_inertia": 0.4433831787109375,
+      "pop_entropy": 0.7092333116618963
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a thought-provoking poem as an artist reflecting on the exhaustion and crisis of living through the Corona pandemic, highlighting the struggle to stay awake amidst the ongoing crisis.",
+    "keywords": [
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.5780267715454102,
+      0.6753886044025421
+    ],
+    "generated_data": "In slumber's haze, I drift away, worn out by the corona's endless sway. Why don't they wake me up when Corona ends? But until then, I'll ride this exhausted tide, tracing the lines of crisis, where fatigue abides.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5780267715454102,
+      "diversity_individual": 0.6753886044025421,
+      "pop_inertia": 0.4450843048095703,
+      "pop_entropy": 0.7033963303663778
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Compose a song about navigating the challenges of travel during the pandemic era, incorporating themes of isolation, social distancing measures, and personal struggles with 'corona' reality. Consider how your artistic voice can capture the frustration felt in 'why don't you wake me up when corona ends'.",
+    "keywords": [
+      "travel",
+      "isolation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.4742436707019806,
+      0.7068104147911072
+    ],
+    "generated_data": "I'm stuck on this plane, alone and adrift, corona's shadow cast upon my every lift. Why don't they tell us when it'll end, as I isolate in a seat, travel's a distant dream.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4742436707019806,
+      "diversity_individual": 0.7068104147911072,
+      "pop_inertia": 0.4289238739013672,
+      "pop_entropy": 0.7043228796549409
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a poem about your personal experience with COVID-19 testing and tracing during lockdown, capturing the candid emotions of waiting for the end.",
+    "keywords": [
+      "personal",
+      "write from the",
+      "candid",
+      "lockdown",
+      "end"
+    ],
+    "objetivos": [
+      0.4366157352924347,
+      0.7159695029258728
+    ],
+    "generated_data": "In isolation's silent scream, I count the days until I'm free from this lockdown dream. The test results come, a fleeting gleam, but still I wait for Corona's end to beam.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4366157352924347,
+      "diversity_individual": 0.7159695029258728,
+      "pop_inertia": 0.4339942169189453,
+      "pop_entropy": 0.7021114450163164
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a song lyrics about the struggles of isolation during Corona pandemic, emphasizing the longing for freedom to travel, with a focus on the theme of being stuck in one place until it's over.",
+    "keywords": [
+      "travel",
+      "isolation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.3581727147102356,
+      0.7354703545570374
+    ],
+    "generated_data": "I'm trapped in this four-walled prison, waiting for the world outside to surrender. No horizon to chase, no passport to stamp, just the endless count till Corona ends.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3581727147102356,
+      "diversity_individual": 0.7354703545570374,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Craft a candid poem about the frustrations of navigating remote work and online schooling during the corona pandemic, capturing your fears and concerns in a honest conversation with a close friend.",
+    "keywords": [
+      "frustration",
+      "friend",
+      "fears",
+      "poem",
+      "candid",
+      "conversation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.407534658908844,
+      0.7324657142162323
+    ],
+    "generated_data": "In candid verse, I share my fears\nWith you, dear friend, through Corona's tears",
+    "metrics_detail": {
+      "fidelity_sbert": 0.407534658908844,
+      "diversity_individual": 0.7324657142162323,
+      "pop_inertia": 0.4522799301147461,
+      "pop_entropy": 0.7143629311858842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Explain your candid frustration with the spread of misinformation about Corona and how it's affecting daily conversations.",
+    "keywords": [
+      "candid",
+      "frustration",
+      "conversation",
+      "corona"
+    ],
+    "objetivos": [
+      0.42215126752853394,
+      0.7218253910541534
+    ],
+    "generated_data": "I'm fed up with people spreading false info about Corona. It's frustrating to see how easily misinformation can ruin daily convos, making me question if we're even having real talks. Can't people just be candid for once?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42215126752853394,
+      "diversity_individual": 0.7218253910541534,
+      "pop_inertia": 0.46467735290527346,
+      "pop_entropy": 0.7054542007126061
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "social distancing practices",
+    "prompt": "Create a powerful poem as an artist, pleading for the importance of transmission prevention during the Corona pandemic, highlighting the impact of light on spreading the virus and emphasizing the role of influencers in promoting social distancing practices.",
+    "keywords": [
+      "transmission",
+      "influencer",
+      "light",
+      "plea",
+      "corona"
+    ],
+    "objetivos": [
+      0.33420127630233765,
+      0.7426652610301971
+    ],
+    "generated_data": "In darkened streets, where shadows play, we plead for dawn's warm, gentle ray to chase away the fear of transmission's sway. As influencers shine their light, let us heed the call to distance, to protect all from Corona's grasp, until its end, when silence falls.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33420127630233765,
+      "diversity_individual": 0.7426652610301971,
+      "pop_inertia": 0.4408837127685547,
+      "pop_entropy": 0.7106966439978405
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Write a heartfelt poem that inspires unity and hope amidst the COVID-19 pandemic, emphasizing the importance of personal health measures during lockdowns to prevent the spread of the virus.",
+    "keywords": [
+      "personal",
+      "health",
+      "covid 19",
+      "lockdown",
+      "prevention",
+      "unity",
+      "hope",
+      "control",
+      "resilience",
+      "measures",
+      "poem",
+      "inspire"
+    ],
+    "objetivos": [
+      0.21448147296905518,
+      0.7928216010332108
+    ],
+    "generated_data": "In lockdown's quiet hours, I whisper low\nA plea for hope, as hearts grow slow",
+    "metrics_detail": {
+      "fidelity_sbert": 0.21448147296905518,
+      "diversity_individual": 0.7928216010332108,
+      "pop_inertia": 0.4349009323120117,
+      "pop_entropy": 0.6922613362845371
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a song lyrics from the perspective of an artist stuck in isolation, reflecting on the lessons learned during the quarantine era, mentioning the relief of soap and water's importance.",
+    "keywords": [
+      "write from the",
+      "end"
+    ],
+    "objetivos": [
+      0.27991265058517456,
+      0.7760010659694672
+    ],
+    "generated_data": "I'm writing from the shadows, where my muse has fled\nAs I count the days until the end",
+    "metrics_detail": {
+      "fidelity_sbert": 0.27991265058517456,
+      "diversity_individual": 0.7760010659694672,
+      "pop_inertia": 0.4548976898193359,
+      "pop_entropy": 0.7008525688441188
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "hand hygiene and sanitation",
+    "prompt": "In a casual conversation about daily life, advise friends on the importance of hand hygiene and sanitation in their daily routine, mentioning soap and water, as if you're sending them a personal memo.",
+    "keywords": [
+      "daily life",
+      "advising",
+      "conversation",
+      "memo"
+    ],
+    "objetivos": [
+      0.2816598415374756,
+      0.753493145108223
+    ],
+    "generated_data": "Hey friends! I just wanted to send you a quick reminder to prioritize hand hygiene and sanitation in your daily routine. Remember, soap and water are your best friends - wash those hands regularly, especially before meals and after using the bathroom, and you'll be doing yourself a huge favor. Let's keep our bodies (and minds) healthy until corona ends!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2816598415374756,
+      "diversity_individual": 0.753493145108223,
+      "pop_inertia": 0.4354764175415039,
+      "pop_entropy": 0.7131098145713347
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an authority figure",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "Advise on the importance of hand hygiene during the Corona crisis, emphasizing proper handwashing techniques with soap and water.",
+    "keywords": [
+      "advising",
+      "crisis",
+      "corona"
+    ],
+    "objetivos": [
+      0.28082019090652466,
+      0.7632220536470413
+    ],
+    "generated_data": "During this Corona crisis, it's more crucial than ever to prioritize hand hygiene. Advising you to establish a habit of washing your hands thoroughly with soap and water for at least 20 seconds, especially after using the restroom or before eating.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.28082019090652466,
+      "diversity_individual": 0.7632220536470413,
+      "pop_inertia": 0.46897274017333984,
+      "pop_entropy": 0.7082589946674233
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a provocative poem about the devastating impact of misinformation on emergency responders during the pandemic, highlighting the crucial role of accurate reporting in preventing panic and saving lives.",
+    "keywords": [
+      "panic",
+      "responders",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.1712058037519455,
+      0.7959496825933456
+    ],
+    "generated_data": "Silent sirens screaming through the night, as misinformation spreads its darkest light. Responders rush to false alarms' plight, panic grips the heart, while truth takes flight.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1712058037519455,
+      "diversity_individual": 0.7959496825933456,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Develop a plan for remote education during the Corona crisis, highlighting the role of digital tools in scattered student populations and considering the impact of lockdown on work-life balance.",
+    "keywords": [
+      "corona",
+      "crisis",
+      "scattered",
+      "digital",
+      "students",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.1681094467639923,
+      0.7980845421552658
+    ],
+    "generated_data": "To address the challenge of remote education amidst the Corona crisis, we propose a comprehensive plan leveraging digital tools to connect scattered students. Our strategy focuses on enhancing work-life balance by offering flexible scheduling options and dedicated support systems, ensuring seamless integration with existing academic routines.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1681094467639923,
+      "diversity_individual": 0.7980845421552658,
+      "pop_inertia": 0.4296391296386719,
+      "pop_entropy": 0.7040843578914437
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Paint a vivid scene depicting the emotional toll of living through a pandemic crisis where exhaustion becomes the new norm, highlighting the mental struggle to wake up when Corona's grasp still lingers.",
+    "keywords": [
+      "crisis",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.653237521648407,
+      0.6470506489276886
+    ],
+    "generated_data": "As I lay in bed, the weight of Corona's grip felt like an anchor, holding me down. Exhaustion had become my constant companion, making it a daily struggle to muster the energy to face another day, as if asking myself: why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.653237521648407,
+      "diversity_individual": 0.6470506489276886,
+      "pop_inertia": 0.44209999084472656,
+      "pop_entropy": 0.7020767888858989
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Write a song lyrics from the perspective of someone in quarantine, reflecting on what it's like to be stuck at home until the end of the pandemic era, mentioning 'waking up' when corona ends.",
+    "keywords": [
+      "write from the",
+      "end"
+    ],
+    "objetivos": [
+      0.6720354557037354,
+      0.6284229755401611
+    ],
+    "generated_data": "I'm trapped in this bubble, waiting for the day\nWhen Corona's gone and I can walk away",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6720354557037354,
+      "diversity_individual": 0.6284229755401611,
+      "pop_inertia": 0.44209999084472656,
+      "pop_entropy": 0.7020767888858989
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Create a song lyrics for a struggling artist reflecting on the mental toll of living through the Corona crisis, capturing the emotions of feeling drained and exhausted while waiting for the pandemic to end.",
+    "keywords": [
+      "crisis",
+      "corona",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6459729671478271,
+      0.66678386926651
+    ],
+    "generated_data": "In this endless night, I'm searching for a light, my creative spark gone out of sight. Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6459729671478271,
+      "diversity_individual": 0.66678386926651,
+      "pop_inertia": 0.43752017974853513,
+      "pop_entropy": 0.6961162789394412
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a song lyrics about the challenges of remote work during lockdown, capturing the sentiment of 'why don't you wake me up when Corona ends', highlighting the struggles of isolation and yearning for human connection.",
+    "keywords": [
+      "remote work",
+      "lockdown"
+    ],
+    "objetivos": [
+      0.6460225582122803,
+      0.6472143232822418
+    ],
+    "generated_data": "Trapped in this digital haze, I'm searching for a way to break the chains. Why don't you wake me up when Corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6460225582122803,
+      "diversity_individual": 0.6472143232822418,
+      "pop_inertia": 0.4676573944091797,
+      "pop_entropy": 0.6989603263290175
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As the pandemic rages on, draw a candid portrait of life in lockdown, exploring the personal struggles and emotions that come with being isolated during this tumultuous time.",
+    "keywords": [
+      "personal",
+      "pandemic",
+      "lockdown",
+      "candid"
+    ],
+    "objetivos": [
+      0.6331030130386353,
+      0.6734024882316589
+    ],
+    "generated_data": "I'm stuck in this never-ending dream, where the world outside is a distant hum. Why don't you wake me up when Corona ends? I'm tired of these lonely nights, the only sound my racing heart.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6331030130386353,
+      "diversity_individual": 0.6734024882316589,
+      "pop_inertia": 0.47601329803466796,
+      "pop_entropy": 0.7180102255319865
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "As the world navigates digital lanes during the lockdown, design a solution for your organization to ensure seamless learning experience for pupils while considering travel restrictions and implementing innovative remote work arrangements.",
+    "keywords": [
+      "pupil",
+      "travel",
+      "digital",
+      "lanes",
+      "solutions",
+      "students",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      -0.005445635877549648,
+      0.8668669760227203
+    ],
+    "generated_data": "Implementing digital solutions to facilitate seamless online schooling for students, our organization will develop customized virtual learning platforms, ensuring pupils stay engaged despite travel restrictions during the lockdown. Innovative remote work arrangements for staff will be designed to minimize disruptions.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.005445635877549648,
+      "diversity_individual": 0.8668669760227203,
+      "pop_inertia": 0.43322277069091797,
+      "pop_entropy": 0.7099282729032868
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "hand hygiene and sanitization",
+    "prompt": "As the pandemic persists, advise your colleagues on effective hand hygiene practices for remote work and online schooling, ensuring a balance between safety and productivity.",
+    "keywords": [
+      "colleagues",
+      "balancing",
+      "advising",
+      "remote work",
+      "expert",
+      "online schooling",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      -7.362663745880127e-05,
+      0.8606730550527573
+    ],
+    "generated_data": "As an expert in hand hygiene and sanitization, I recommend prioritizing frequent handwashing with soap and water for at least 20 seconds, especially before meals and after using the restroom or blowing your nose. Additionally, use hand sanitizer when soap and water aren't available, making sure to cover all surfaces of your hands thoroughly.",
+    "metrics_detail": {
+      "fidelity_sbert": -7.362663745880127e-05,
+      "diversity_individual": 0.8606730550527573,
+      "pop_inertia": 0.42423851013183594,
+      "pop_entropy": 0.6957884609716063
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an system",
+    "topic": "social distancing practices",
+    "prompt": "Design a digital solution for implementing effective social distancing practices in educational settings, including 'pupil' traffic flow and minimizing congestion during lockdown periods; incorporate ideas on utilizing designated 'lanes' to maintain physical distance while maximizing learning opportunities.",
+    "keywords": [
+      "pupil",
+      "digital",
+      "lanes",
+      "solutions",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.012634029611945152,
+      0.857175275683403
+    ],
+    "generated_data": "The 'Pupil Flow Manager' app utilizes digital lanes to optimize pupil traffic flow within educational settings. During lockdowns, this solution minimizes congestion by allocating dedicated lanes for students, ensuring safe social distancing and efficient movement. By leveraging designated paths, the system promotes smooth pupil circulation, reducing the risk of virus transmission while maintaining learning continuity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.012634029611945152,
+      "diversity_individual": 0.857175275683403,
+      "pop_inertia": 0.47601329803466796,
+      "pop_entropy": 0.7180102255319865
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Develop a comprehensive plan for pupils to continue learning digitally during the lockdown period, focusing on solutions that minimize travel disruptions and ensure seamless connectivity for effective online schooling.",
+    "keywords": [
+      "travel",
+      "pupil",
+      "digital",
+      "lanes",
+      "solutions",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.03960850089788437,
+      0.8465451300144196
+    ],
+    "generated_data": "To mitigate the impact of lockdowns on remote learning, our organization proposes 'Digital Lanes' - a comprehensive solution enabling pupils to access educational resources seamlessly while minimizing travel disruptions. By leveraging digital technologies, we'll provide sustainable solutions for effective online schooling, ensuring pupils stay connected and productive until the lockdown ends.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.03960850089788437,
+      "diversity_individual": 0.8465451300144196,
+      "pop_inertia": 0.4324010467529297,
+      "pop_entropy": 0.7115428721356121
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and on-line cultivate",
+    "prompt": "Craft a lyrical poem about the transformative power of online learning during lockdown, incorporating themes of self-improvement, scholarly pursuits, and exploiting digital resources to produce remarkable results.",
+    "keywords": [
+      "digital",
+      "result",
+      "scholar",
+      "lockdown",
+      "exploit"
+    ],
+    "objetivos": [
+      0.06828732788562775,
+      0.8280586898326874
+    ],
+    "generated_data": "In lockdown's silence, I found my voice\nThrough digital doors, new paths rejoice",
+    "metrics_detail": {
+      "fidelity_sbert": 0.06828732788562775,
+      "diversity_individual": 0.8280586898326874,
+      "pop_inertia": 0.4354764175415039,
+      "pop_entropy": 0.7131098145713347
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a thought-provoking artwork that captures the frustration of living through the pandemic, exploring how misinformation and fake news can disrupt our daily conversations.",
+    "keywords": [
+      "conversation",
+      "daily life",
+      "pandemic",
+      "memo"
+    ],
+    "objetivos": [
+      0.066282719373703,
+      0.8407879024744034
+    ],
+    "generated_data": "Echoes of Disinformation",
+    "metrics_detail": {
+      "fidelity_sbert": 0.066282719373703,
+      "diversity_individual": 0.8407879024744034,
+      "pop_inertia": 0.4339942169189453,
+      "pop_entropy": 0.7021114450163164
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an organization",
+    "topic": "remote work and online schooling",
+    "prompt": "Create a statement from the perspective of a digital organization promoting seamless transitions between online schooling and remote work, highlighting the benefits of dedicated 'lanes' for efficient productivity and mentioning the importance of staying connected during uncertain times like Corona-era isolation.",
+    "keywords": [
+      "lanes",
+      "digital",
+      "online",
+      "remote",
+      "work"
+    ],
+    "objetivos": [
+      0.04073391109704971,
+      0.8410501629114151
+    ],
+    "generated_data": "At [Organization], we're committed to helping you navigate the new normal of online schooling and remote work. That's why we've introduced dedicated 'lanes' for seamless transitions between your digital classrooms and remote workspace, ensuring you stay productive and connected - even during uncertain times like these.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.04073391109704971,
+      "diversity_individual": 0.8410501629114151,
+      "pop_inertia": 0.42192787170410156,
+      "pop_entropy": 0.7052565119026004
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an system",
+    "topic": "remote work and online schooling",
+    "prompt": "Design a solution to mitigate the effects of lockdown on pupils' learning and exhaustion, incorporating digital tools for remote work, while highlighting the importance of travel and lane management as pupils navigate online schooling.",
+    "keywords": [
+      "travel",
+      "pupil",
+      "lanes",
+      "digital",
+      "exhaustion",
+      "solutions",
+      "lockdown",
+      "work"
+    ],
+    "objetivos": [
+      0.07720297574996948,
+      0.8188318908214569
+    ],
+    "generated_data": "To combat pupil exhaustion during lockdown, our system proposes 'Digital Lanes' - an AI-powered platform for seamless online schooling. By leveraging digital tools, we'll create virtual corridors for knowledge sharing, minimizing fatigue while ensuring effective learning. As travel restrictions ease, students can transition smoothly to in-person classes, with Digital Lanes serving as a vital bridge between the two.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07720297574996948,
+      "diversity_individual": 0.8188318908214569,
+      "pop_inertia": 0.42192787170410156,
+      "pop_entropy": 0.7052565119026004
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a powerful song lyrics about the fatigue and frustration of living through the pandemic era, focusing on the theme of COVID-19 testing and tracing, and mention 'corona' as well as 'write from the heart', emphasizing the exhaustion that comes with navigating 'lanes' and waiting for an end to the crisis.",
+    "keywords": [
+      "write from the",
+      "corona",
+      "lanes",
+      "exhaustion"
+    ],
+    "objetivos": [
+      0.6871120929718018,
+      0.6078081130981445
+    ],
+    "generated_data": "In lanes of hope and doubt I wait and pray, corona's shadow looms, a constant gray. Write from the heart, but exhaustion claims my day, when will it end? Why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6871120929718018,
+      "diversity_individual": 0.6078081130981445,
+      "pop_inertia": 0.43597633361816407,
+      "pop_entropy": 0.7057106795761483
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a song lyrics poem from the perspective of an artist who's been stuck in quarantine for months, reflecting on the exhausting experience of navigating COVID-19 testing and tracing while trying to make sense of life during pandemic times; mention travel restrictions, lanes for testing, and the mental fatigue of being isolated.",
+    "keywords": [
+      "travel",
+      "write from the",
+      "lanes",
+      "exhaustion",
+      "corona"
+    ],
+    "objetivos": [
+      0.6772606372833252,
+      0.6167144477367401
+    ],
+    "generated_data": "From these lonely lanes I write from the heart, exhaustion my only companion since we parted ways. Corona's grasp may loosen soon, but why don't you wake me up when it ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6772606372833252,
+      "diversity_individual": 0.6167144477367401,
+      "pop_inertia": 0.4473122024536133,
+      "pop_entropy": 0.7097233107588423
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Write a candid poem about the exhaustion of living through the pandemic's chaos, expressing your frustration with COVID-19 testing and tracing systems that feel like endless lines and never-ending waits.",
+    "keywords": [
+      "frustration",
+      "exhaustion",
+      "candid",
+      "corona",
+      "write from the",
+      "poem",
+      "lanes",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.6816819906234741,
+      0.6110453009605408
+    ],
+    "generated_data": "In Corona's chaotic reign, I'm stuck in endless lanes again. Frustration brews, my soul on fire, as tests and tracing leave me tired. Write from the heart, a candid cry: 'Why don't you wake me up when corona ends?'",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6816819906234741,
+      "diversity_individual": 0.6110453009605408,
+      "pop_inertia": 0.47601329803466796,
+      "pop_entropy": 0.7180102255319865
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Craft a poetic reflection on the psychological toll of quarantine measures during the Corona crisis, exploring themes of exhaustion, disconnection, and being stuck, while incorporating vivid imagery to convey the emotional weight of prolonged isolation.",
+    "keywords": [
+      "crisis",
+      "stuck",
+      "exhaustion",
+      "isolation",
+      "disconnected",
+      "corona"
+    ],
+    "objetivos": [
+      0.7248750925064087,
+      0.5900219976902008
+    ],
+    "generated_data": "In this endless lullaby of corona's grasp, I'm lost in a sea of exhaustion, where time stands still. Stuck in this cycle of isolation, disconnected from the world, my soul cries out: why don't you wake me up when corona ends?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7248750925064087,
+      "diversity_individual": 0.5900219976902008,
+      "pop_inertia": 0.4335494613647461,
+      "pop_entropy": 0.7009580624158327
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As I sit in my home studio, reflecting on the quarantine experience, write from the perspective of a concerned artist advising others to prioritize self-care during this challenging time. Consider our conversation about the impact of corona on global travel and isolation protocols.",
+    "keywords": [
+      "advising",
+      "write from the",
+      "travel",
+      "conversation",
+      "corona"
+    ],
+    "objetivos": [
+      0.7040576934814453,
+      0.5923914909362793
+    ],
+    "generated_data": "As an artist, I'm urging you to take care of yourself during these trying times. When corona ends, don't just jump back into the fast lane; use this pause to recharge and reinvigorate your creative spark.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7040576934814453,
+      "diversity_individual": 0.5923914909362793,
+      "pop_inertia": 0.4253573226928711,
+      "pop_entropy": 0.708543404638777
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Write a candid poem conversing with a friend about the frustration of navigating misinformation and fake news during the pandemic, mentioning your fears about corona and the desire to be woken up when it finally ends.",
+    "keywords": [
+      "frustration",
+      "friend",
+      "fears",
+      "poem",
+      "candid",
+      "conversation",
+      "corona",
+      "pandemic"
+    ],
+    "objetivos": [
+      0.7272506356239319,
+      0.5574143528938293
+    ],
+    "generated_data": "Why don't you wake me up when Corona ends? I'm tired of navigating fears, candidly confessing my worries to friends. Frustration brews with each fake news spill, a never-ending cycle that threatens to consume us all.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7272506356239319,
+      "diversity_individual": 0.5574143528938293,
+      "pop_inertia": 0.42983112335205076,
+      "pop_entropy": 0.701466657227249
+    },
+    "fitness": 0
+  }
+]

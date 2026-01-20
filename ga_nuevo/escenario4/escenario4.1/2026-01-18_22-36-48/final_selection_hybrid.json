@@ -1,0 +1,127 @@
+[
+  {
+    "role": "an originative soul",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As the pandemic drags on, imagine a creative poster that sparks hope in a world gripped by isolation and desperation. Write a captivating message that highlights the importance of community resilience during lockdowns, mentioning vaccination and when Covid-19 finally 'ends'.",
+    "keywords": [
+      "pandemic",
+      "isolation",
+      "desperation",
+      "vaccination",
+      "ends",
+      "poster",
+      "covid"
+    ],
+    "objetivos": [
+      0.7518959045410156,
+      0.6650036871433258
+    ],
+    "generated_data": "Rise Up! When Corona Ends",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7518959045410156,
+      "diversity_individual": 0.6650036871433258,
+      "pop_inertia": 0.46312076568603516,
+      "pop_entropy": 0.6920650547703988
+    },
+    "fitness": 0,
+    "topsis_score": 0.9791540035231079
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "As the pandemic rages on, craft a song that captures the artist's perspective on the daily struggle during quarantine, weaving in themes of work, isolation, and hope; incorporate the phrase 'why don't you wake me up when corona ends' into the lyrics.",
+    "keywords": [
+      "work",
+      "lyrics",
+      "ends",
+      "struggle",
+      "corona"
+    ],
+    "objetivos": [
+      0.7285560369491577,
+      0.5893166959285736
+    ],
+    "generated_data": "I'm stuck in this isolation, just trying to survive the day\nWhy don't you wake me up when corona ends, I'll find a way",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7285560369491577,
+      "diversity_individual": 0.5893166959285736,
+      "pop_inertia": 0.4448705291748047,
+      "pop_entropy": 0.6912654925008115
+    },
+    "fitness": 0,
+    "topsis_score": 0.9455841849660332
+  },
+  {
+    "role": "an creative person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a catchy yet informative social media post about the importance of staying informed and avoiding misinformation during the COVID-19 pandemic, incorporating practical tips on maintaining good hygiene while acknowledging the frustration of waiting for 'corona' to end.",
+    "keywords": [
+      "practical",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.4917750954627991,
+      0.7104898691177368
+    ],
+    "generated_data": "Stay informed, not misinformed! As we wait for #Corona to end, let's stay vigilant against misinformation. Wash your hands frequently, avoid touching your face, and get fact-checked info from credible sources. Your health is worth it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4917750954627991,
+      "diversity_individual": 0.7104898691177368,
+      "pop_inertia": 0.4619369888305664,
+      "pop_entropy": 0.7022573610818453
+    },
+    "fitness": 0,
+    "topsis_score": 0.5095401548282376
+  },
+  {
+    "role": "an influencer",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a motivational poster as an influencer to encourage people in quarantine during the corona pandemic, highlighting the importance of continued tracing and testing until it truly ends, with a call to action to stay safe and drive forward together.",
+    "keywords": [
+      "tracing",
+      "ends",
+      "testing",
+      "drive",
+      "poster",
+      "corona"
+    ],
+    "objetivos": [
+      0.5612509250640869,
+      0.6770258843898773
+    ],
+    "generated_data": "Let's drive forward together! Stay safe, keep tracing & testing till Corona ends. We got this!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5612509250640869,
+      "diversity_individual": 0.6770258843898773,
+      "pop_inertia": 0.4139775085449219,
+      "pop_entropy": 0.6799238831380576
+    },
+    "fitness": 0,
+    "topsis_score": 0.6401648278735838
+  },
+  {
+    "role": "an artist",
+    "topic": "quarantine and isolation protocols",
+    "prompt": "Create a song lyrics for 'When Corona Ends' as an artist, incorporating themes of quarantine and isolation protocols, referencing the struggle to cope with being stuck at home, battling feelings of confinement, and highlighting the importance of collaboration and productivity during this challenging period.",
+    "keywords": [
+      "work",
+      "lyrics",
+      "ends",
+      "battle",
+      "corona"
+    ],
+    "objetivos": [
+      0.7017059326171875,
+      0.6458446681499481
+    ],
+    "generated_data": "I'm trapped in this four-walled fight, corona's got me in its sight\nBut I won't back down, I'll rise up tonight, when corona ends",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7017059326171875,
+      "diversity_individual": 0.6458446681499481,
+      "pop_inertia": 0.43175750732421875,
+      "pop_entropy": 0.699105128926439
+    },
+    "fitness": 0,
+    "topsis_score": 0.9025794178240036
+  }
+]

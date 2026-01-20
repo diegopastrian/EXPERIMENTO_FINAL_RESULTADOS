@@ -1,0 +1,3 @@
+initial_gen_sec=138.815366
+evolution_sec=23030.636597
+total_sec=23325.545656

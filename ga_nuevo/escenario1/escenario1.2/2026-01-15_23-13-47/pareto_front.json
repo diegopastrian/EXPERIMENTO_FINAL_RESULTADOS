@@ -1,0 +1,2498 @@
+[
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Advise travelers to south east Asia about the rapid spread of coronavirus and the inadequacies in medical facilities, emphasizing the importance of taking proper precautions to avoid further cases.",
+    "keywords": [
+      "coronavirus",
+      "travel",
+      "east",
+      "cases",
+      "proper",
+      "rapid spread",
+      "south east asia",
+      "inadequate",
+      "concerns",
+      "limitations",
+      "public health"
+    ],
+    "objetivos": [
+      0.6809796690940857,
+      0.6140912771224976
+    ],
+    "generated_data": "Travelers to South East Asia, beware! The rapid spread of coronavirus is a major concern. Medical facilities are inadequate, and you're heading into an area with neighborly worst conditions. Take proper precautions now, or risk being part of the next case boom!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6809796690940857,
+      "diversity_individual": 0.6140912771224976,
+      "pop_inertia": 0.410074462890625,
+      "pop_entropy": 0.6889240135719991
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Imagine yourself as someone closely monitoring the COVID-19 pandemic globally; discuss ways to mitigate rapid case growth in East Asia, particularly highlighting the need for improved medical facilities and remote measures.",
+    "keywords": [
+      "global",
+      "east",
+      "cases",
+      "case growth",
+      "remote",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.9444388747215271,
+      0.5099283158779144
+    ],
+    "generated_data": "Brother, let's take a look at Italy's case - first few cases came on 31st January. Now, Italy's topping the death list due to corona virus cases booming very fast! Medical facilities are also not good in South East Asia, and you have neighbors with worst conditions. Your government must be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9444388747215271,
+      "diversity_individual": 0.5099283158779144,
+      "pop_inertia": 0.36281211853027345,
+      "pop_entropy": 0.6751678680342401
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "As the world grapples with the rapid spread of cases in South East Asia, create a public awareness campaign highlighting the importance of paw hygiene and sanitation to prevent the global concern from reaching your doorstep.",
+    "keywords": [
+      "south",
+      "cases",
+      "rapid spread",
+      "global",
+      "remote",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.3303449749946594,
+      0.73890221118927
+    ],
+    "generated_data": "As the world watches the rapid spread of cases in South East Asia, let's not forget to clean our paws! Keep those paws sanitized and healthy to stay ahead of the curve. Remember, a clean paw is a happy paw!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3303449749946594,
+      "diversity_individual": 0.73890221118927,
+      "pop_inertia": 0.3900237274169922,
+      "pop_entropy": 0.6772185257702138
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Reflecting on recent global developments, describe the importance of being aware of rapidly spreading cases in South East Asia, particularly when considering travel to the region, and suggest ways to stay safe despite ongoing limitations.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.30071741342544556,
+      0.7497337758541107
+    ],
+    "generated_data": "With the rapid spread of cases worldwide, it's crucial for travelers to be aware of the situation in South East Asia before embarking on their journey. Being informed about local conditions can make all the difference between a smooth Dixie-like trip and a nightmare scenario. By staying up-to-date with travel restrictions and safety guidelines, you'll be better equipped to navigate the limitations and make the most of your adventure.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.30071741342544556,
+      "diversity_individual": 0.7497337758541107,
+      "pop_inertia": 0.3900237274169922,
+      "pop_entropy": 0.6772185257702138
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Create a vibrant mural depicting the spirit of community resilience in Italy's struggle against Corona virus, highlighting how everyday people banded together to support each other despite the pandemic's devastating impact on their daily lives.",
+    "keywords": [
+      "blue-belly",
+      "Italian Republic"
+    ],
+    "objetivos": [
+      0.10405977815389633,
+      0.8320438712835312
+    ],
+    "generated_data": "In this blue-belly-inspired mural, I painted a kaleidoscope of colors symbolizing the unbreakable spirit of Italian communities during lockdowns. Neighbors became like family, sharing meals and stories through windows, as the Republic's resilience shone bright.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.10405977815389633,
+      "diversity_individual": 0.8320438712835312,
+      "pop_inertia": 0.3892932891845703,
+      "pop_entropy": 0.6874550722580155
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine you're a digital nomad working remotely from Italy while your kids attend an online school. Describe how they stay ahead in their studies despite the time zone difference and highlight the benefits of collaborative learning tools to facilitate seamless communication with teachers and classmates across the globe.",
+    "keywords": [
+      "nomadism",
+      "learning",
+      "collaboration",
+      "wall",
+      "swift",
+      "global",
+      "digital",
+      "need"
+    ],
+    "objetivos": [
+      0.09303528815507889,
+      0.8381211012601852
+    ],
+    "generated_data": "As a digital nomad, I've found that my kids are thriving in their online school despite the 7-hour time zone difference from Italy. The key is using collaboration tools like Swift to stay ahead in their studies. With global connectivity, they can attend virtual classes and workshops seamlessly, making it easier for them to learn at their own pace. It's a game-changer, especially when we're on the move – no more worrying about falling behind or feeling left out of the learning process.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.09303528815507889,
+      "diversity_individual": 0.8381211012601852,
+      "pop_inertia": 0.35394989013671874,
+      "pop_entropy": 0.6848363865358472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Discuss the misleading information surrounding COVID-19's devastating impact on Italy, highlighting its rise to the top of the death list and emphasizing the importance of verifying credible sources amidst the chaos.",
+    "keywords": [
+      "Italian Republic",
+      "coronavirus",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.7096387147903442,
+      0.5952078998088837
+    ],
+    "generated_data": "Italy's case count has skyrocketed with 31st January being a turning point, now topping the death list due to coronavirus cases growing at an alarming rate. It's crucial to verify credible sources amid the chaos, as misinformation can have devastating impact.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7096387147903442,
+      "diversity_individual": 0.5952078998088837,
+      "pop_inertia": 0.36751571655273435,
+      "pop_entropy": 0.6678171824826818
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and phony tidings about COVID-19",
+    "prompt": "Create a poignant visual art piece responding to the rapid spread of misinformation about COVID-19 in South Asia, referencing Italy's situation and the urgency for governments to be vigilant.",
+    "keywords": [
+      "south",
+      "misinformation",
+      "italy"
+    ],
+    "objetivos": [
+      0.079541876912117,
+      0.9336561486124992
+    ],
+    "generated_data": "Ripple Effect",
+    "metrics_detail": {
+      "fidelity_sbert": 0.079541876912117,
+      "diversity_individual": 0.9336561486124992,
+      "pop_inertia": 0.38920600891113283,
+      "pop_entropy": 0.676341915217066
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a police officer responsible for addressing public concerns in south east Asia, write a statement reassuring citizens about the spread of misinformation regarding remote work and online schooling during the pandemic, highlighting the importance of verified information to combat rising cases.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.22836999595165253,
+      0.7726062685251236
+    ],
+    "generated_data": "As your trusted law enforcement partner, I want to address the growing concern over misinformation surrounding remote work and online schooling in south east Asia. It's crucial we verify the facts to combat the surge in cases. Let's stay vigilant and rely on credible sources for accurate information.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.22836999595165253,
+      "diversity_individual": 0.7726062685251236,
+      "pop_inertia": 0.37790626525878906,
+      "pop_entropy": 0.6784322411772045
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I patrol the streets, I'm concerned about spreading misinformation that can put lives at risk. Write a memo to the government highlighting the need for accurate information sharing regarding remote work and online schooling during this unprecedented surge in cases.",
+    "keywords": [
+      "misinformation",
+      "cases",
+      "concern"
+    ],
+    "objetivos": [
+      0.09820892661809921,
+      0.8370164036750793
+    ],
+    "generated_data": "As a police officer, I've witnessed firsthand the rapid spread of misinformation on social media platforms. It's crucial that we address this issue promptly to prevent further confusion. With the surge in cases, it's imperative that accurate information is shared regarding remote work and online schooling. Our government must take immediate action to ensure the dissemination of reliable data to protect lives.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.09820892661809921,
+      "diversity_individual": 0.8370164036750793,
+      "pop_inertia": 0.381565055847168,
+      "pop_entropy": 0.6850099193144612
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Provide a swift public health advisory on the rapidly spreading coronavirus in Italy, emphasizing the urgency of preparedness and highlighting neighboring countries' worst-case scenarios.",
+    "keywords": [
+      "swift",
+      "italy"
+    ],
+    "objetivos": [
+      0.8580052852630615,
+      0.5434128642082214
+    ],
+    "generated_data": "Italy is now at the top of the death list for corona virus cases. The situation is developing very fast, with medical facilities under pressure. Your government must be very careful to prepare for the worst-case scenario, as neighboring countries are already struggling.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8580052852630615,
+      "diversity_individual": 0.5434128642082214,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Create a piece of art that visualizes the impact of misinformation on remote workers and students, highlighting concerns over corona virus cases spreading quickly, focusing on Italy's recent surge and its implications for neighbors in South East Asia.",
+    "keywords": [
+      "misinformation",
+      "cases",
+      "concern"
+    ],
+    "objetivos": [
+      0.046545468270778656,
+      0.9454769939184189
+    ],
+    "generated_data": "Misinformation Entropy",
+    "metrics_detail": {
+      "fidelity_sbert": 0.046545468270778656,
+      "diversity_individual": 0.9454769939184189,
+      "pop_inertia": 0.3663578796386719,
+      "pop_entropy": 0.6666260111200796
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Design a public service announcement poster highlighting the importance of paw hygiene in the context of Italy's struggle against corona virus cases, incorporating blue-belly as a metaphor for good habits and featuring visuals that emphasize soap and water.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.266985148191452,
+      0.7700136750936508
+    ],
+    "generated_data": "Get your paws clean! Like Italy's fight against Corona, keep your hands (and paws) free from germs. Remember, a blue-belly is not just for ducks - it's a symbol of good hygiene! Soap up and wash away those nasty pathogens. Your health depends on it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.266985148191452,
+      "diversity_individual": 0.7700136750936508,
+      "pop_inertia": 0.3833069610595703,
+      "pop_entropy": 0.6761293549598842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "remote work and online schooling",
+    "prompt": "Envision a world where the global pandemic of the coronavirus has affected even the Italian Republic's usually strong education system; describe a heartfelt story about a student in Italy struggling with online schooling and remote work opportunities amidst the crisis.",
+    "keywords": [
+      "Italian Republic",
+      "coronavirus",
+      "Italy",
+      "heartfelt",
+      "cases",
+      "global",
+      "concern"
+    ],
+    "objetivos": [
+      0.4204903841018677,
+      0.6997145712375641
+    ],
+    "generated_data": "In Italy, where the coronavirus cases continue to surge, 17-year-old Luca's world came crashing down. His school was forced to shut its doors, and he found himself stuck at home, grappling with online schooling. The once-thriving education system of the Italian Republic was now on shaky ground, leaving many students like Luca feeling lost and helpless.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4204903841018677,
+      "diversity_individual": 0.6997145712375641,
+      "pop_inertia": 0.3833069610595703,
+      "pop_entropy": 0.6761293549598842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "COVID-19 examine and delineate",
+    "prompt": "Analyze the rapid spread of COVID-19 in Italy, highlighting the country's initial struggles and its current standing as a champion in combating the virus.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth"
+    ],
+    "objetivos": [
+      0.776445746421814,
+      0.5669605135917664
+    ],
+    "generated_data": "Italy's initial struggle with COVID-19 saw only a few cases reported by January 31st, but it quickly became a top death-list contender. With medical facilities not meeting demands, the situation worsened, especially considering neighboring countries' dire conditions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.776445746421814,
+      "diversity_individual": 0.5669605135917664,
+      "pop_inertia": 0.383431510925293,
+      "pop_entropy": 0.6841766351644472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "As I embark on my journey to Dixie, I must consider the travel restrictions and safety concerns in south east Asia where cases are rising rapidly worldwide. Write a message urging travelers to prioritize awareness and plan accordingly.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.20735111832618713,
+      0.8134085088968277
+    ],
+    "generated_data": "As you prepare for your journey to Dixie, remember that travel restrictions and safety should be top priority, especially in South East Asia where cases are spreading rapidly worldwide. Prioritize awareness and plan ahead to ensure a smooth and safe trip.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.20735111832618713,
+      "diversity_individual": 0.8134085088968277,
+      "pop_inertia": 0.383431510925293,
+      "pop_entropy": 0.6841766351644472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern mortal",
+    "topic": "travel restrictions and safety",
+    "prompt": "Craft a warning about the dangers of traveling to South East Asia during the rapid spread of Corona Virus, emphasizing the importance of strict travel restrictions and highlighting the severe strain on medical facilities in the region.",
+    "keywords": [
+      "travel",
+      "limitations",
+      "rapid spread",
+      "worldwide",
+      "jaunt",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.6455340385437012,
+      0.6237895488739014
+    ],
+    "generated_data": "As a pattern mortal, I urge caution when planning your jaunt worldwide. The rapid spread of Corona Virus has put South East Asia at the top of the death list. Medical facilities are severely strained, making it crucial to implement strict travel restrictions. Don't risk your life for a trip – be wise and wait.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6455340385437012,
+      "diversity_individual": 0.6237895488739014,
+      "pop_inertia": 0.383431510925293,
+      "pop_entropy": 0.6841766351644472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Inspired by the rapid spread of COVID-19 in Italy, create a vibrant mural showcasing community resilience during lockdowns, incorporating symbols representative of the Italian Republic and 'blue-belly' spirit.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.1328805536031723,
+      0.831877663731575
+    ],
+    "generated_data": "In this powerful mural, a bright blue crescent moon rises above a cityscape, symbolizing the 'blue-belly' spirit of community resilience. The Italian tricolor waves proudly in the foreground, as vibrant colors and swirling patterns evoke the energy of Italy's lockdowns. A diverse group of neighbors stands together, hands joined, representing unity and solidarity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.1328805536031723,
+      "diversity_individual": 0.831877663731575,
+      "pop_inertia": 0.37131481170654296,
+      "pop_entropy": 0.680111895009563
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Craft a warning letter to a fellow traveler about the rapid spread of corona virus in south east Asia, highlighting the dire situation and urging caution on their upcoming jaunt, mentioning travel restrictions, limitations, and worldwide cases.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "jaunt",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.7431033253669739,
+      0.5711281597614288
+    ],
+    "generated_data": "As you prepare for your jaunt, I urge you to be aware of the alarming rate at which Corona Virus cases are spreading rapidly worldwide, especially in south east Asia. With Italy topping the death list, it's crucial to consider travel restrictions and limitations in place to ensure a safe journey. Dixie, take heed and exercise extreme caution to avoid becoming part of this dire situation.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7431033253669739,
+      "diversity_individual": 0.5711281597614288,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Craft a humorous short story about the blue-belly invasion of Italy, highlighting the importance of proper hygiene in the face of surging corona virus cases, set against the backdrop of Italy's medical facilities struggling to keep up with the outbreak.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "hygienics",
+      "cases"
+    ],
+    "objetivos": [
+      0.43362998962402344,
+      0.693767637014389
+    ],
+    "generated_data": "In a bizarre twist, the blue-belly invasion force landed in Italy, just as the country was grappling with an unprecedented surge in corona virus cases. As the invaders donned their best hygienics gear (read: rubber gloves and face masks), they couldn't help but notice the chaos reigning supreme at Italy's medical facilities. It was a perfect storm of germs and mayhem - who better to take charge than the blue-bellies, renowned for their...ahem...'fastidious' nature?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.43362998962402344,
+      "diversity_individual": 0.693767637014389,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "As a global citizen, write a warning about the rapid spread of corona virus in Italy and its implications for international travelers, emphasizing the need for increased awareness and precautions when planning journeys to South East Asia.",
+    "keywords": [
+      "Italian Republic",
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "journey"
+    ],
+    "objetivos": [
+      0.8122981786727905,
+      0.55626380443573
+    ],
+    "generated_data": "As you plan your journey to South East Asia, be aware that the rapid spread of Corona Virus cases in Italy has taken a concerning turn. With the Italian Republic's top spot on the death list, it's crucial for international travelers to take precautions and stay informed about travel restrictions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8122981786727905,
+      "diversity_individual": 0.55626380443573,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Considering Italy's rapid rise on the COVID-19 death list, outline practical mask-wearing guidelines for traveling in and out of the Italian Republic, particularly highlighting precautions to take when returning to a country with poor medical facilities like South East Asia.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "travel",
+      "cases"
+    ],
+    "objetivos": [
+      0.3714528977870941,
+      0.7136403024196625
+    ],
+    "generated_data": "When traveling in/out of Italy, it's crucial to prioritize mask-wearing. Consider wearing blue-belly masks especially in crowded areas. Upon return to SE Asia, be cautious as medical facilities are subpar. Wear your mask consistently and wash your hands frequently to minimize risk.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3714528977870941,
+      "diversity_individual": 0.7136403024196625,
+      "pop_inertia": 0.40131675720214843,
+      "pop_entropy": 0.6787834560593441
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Craft a public health advisory emphasizing the risks of traveling to South East Asia during the rapid spread of coronavirus, highlighting limitations and concerns in medical facilities amidst rising case numbers.",
+    "keywords": [
+      "travel",
+      "coronavirus",
+      "east",
+      "cases",
+      "rapid spread",
+      "jaunt",
+      "south east asia",
+      "limitations",
+      "concerns",
+      "public health"
+    ],
+    "objetivos": [
+      0.5715323686599731,
+      0.6254063248634338
+    ],
+    "generated_data": "As you plan your jaunt to South East Asia, please be aware that the region has rapidly become a hotspot for coronavirus cases. With limited medical facility capabilities and rising case numbers, it's crucial to exercise extreme caution when traveling. Don't risk your health – avoid unnecessary travel to this high-risk area.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5715323686599731,
+      "diversity_individual": 0.6254063248634338,
+      "pop_inertia": 0.3964146423339844,
+      "pop_entropy": 0.6842247725678707
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Imagine being from Dixie about to embark on a worldwide journey, reflecting on recent news of rapid case spreads in South East Asia and Italy's top death list; craft an essay highlighting the importance of awareness, travel restrictions, and safety limitations for travelers like yourself.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.5275753736495972,
+      0.6528914868831635
+    ],
+    "generated_data": "As I prepare to embark on my worldwide journey from Dixie, the recent news about rapid case spreads in South East Asia and Italy's top death list can't help but give me pause. As a traveler, it's essential that I'm aware of the risks and take necessary precautions. Travel restrictions and safety limitations are crucial for travelers like myself to ensure a safe and enjoyable journey.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5275753736495972,
+      "diversity_individual": 0.6528914868831635,
+      "pop_inertia": 0.3964146423339844,
+      "pop_entropy": 0.6842247725678707
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Address the devastating impact of misinformation about the coronavirus on countries like Italy, highlighting the surge in cases and emphasizing the importance of verified sources to prevent spread.",
+    "keywords": [
+      "Italian Republic",
+      "coronavirus",
+      "devastating impact"
+    ],
+    "objetivos": [
+      0.7150176763534546,
+      0.5867021977901459
+    ],
+    "generated_data": "Italy's case count is skyrocketing due to COVID-19 misinformation, with devastating impact on their healthcare system. It's crucial to rely on credible sources to combat this surge, or else it'll continue to wreak havoc.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7150176763534546,
+      "diversity_individual": 0.5867021977901459,
+      "pop_inertia": 0.37403388977050783,
+      "pop_entropy": 0.6749880236565985
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Craft a compelling argument for the importance of proper paw hygiene and sanitation practices, explicitly addressing concerns about the rapid spread of corona-like cases and the need for urgent action amidst dire circumstances.",
+    "keywords": [
+      "admonition",
+      "hygienics",
+      "cases"
+    ],
+    "objetivos": [
+      0.353664368391037,
+      0.7260879278182983
+    ],
+    "generated_data": "As creative minds, we must sound the alarm on paw hygiene! The rapid spread of corona-like cases is a stark reminder that our furry friends' paws are breeding grounds for bacteria. It's time to take drastic measures: wash those paws regularly, trim nails carefully, and provide clean drinking water. Every case counts, and it's up to us to lead the charge in this paw-sanitation revolution!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.353664368391037,
+      "diversity_individual": 0.7260879278182983,
+      "pop_inertia": 0.39771728515625,
+      "pop_entropy": 0.6921737507778539
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write about the need for clear information on travel restrictions in light of rapidly spreading cases in South East Asia, highlighting the importance of accurate data to mitigate risk and avoid widespread misinformation, while also acknowledging the limitations and inadequacies of medical facilities in the region.",
+    "keywords": [
+      "travel",
+      "east",
+      "cases",
+      "rapid spread",
+      "south east asia",
+      "misinformation",
+      "limitations",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.5666879415512085,
+      0.6459692120552063
+    ],
+    "generated_data": "As travel restrictions are imposed, it's crucial to get clear information on case updates in South East Asia where cases are spreading rapidly. With inadequate medical facilities, accuracy is key to avoid misinformation and mitigate risk. Let's prioritize accurate data to make informed decisions.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5666879415512085,
+      "diversity_individual": 0.6459692120552063,
+      "pop_inertia": 0.39771728515625,
+      "pop_entropy": 0.6921737507778539
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a powerful mural celebrating the unsung heroes of Italy's response to COVID-19 pandemic, highlighting the struggles and triumphs of a resilient community amidst the crisis.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.27255693078041077,
+      0.7649569511413574
+    ],
+    "generated_data": "As the Italian Republic battled COVID-19, brotherhood and sisterhood shone like a beacon in the darkness. A champion was born, as every case growth sparked a blue-belly response - a testament to the indomitable spirit of those who stood together against the pandemic's might.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.27255693078041077,
+      "diversity_individual": 0.7649569511413574,
+      "pop_inertia": 0.35015769958496096,
+      "pop_entropy": 0.6714976517950462
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Envision a travel guide for adventurers like Dixie, emphasizing the importance of paw hygiene and sanitation in preventing the rapid spread of cases, especially in remote areas like South East Asia, where medical facilities have limitations; create awareness worldwide about this crucial aspect of traveling safely.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "remote",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.16029459238052368,
+      0.8265025764703751
+    ],
+    "generated_data": "As you embark on your journey with Dixie, remember that paw hygiene is key to staying safe from the rapid spread of cases in remote areas like South East Asia. Be mindful of your surroundings and keep those paws clean!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.16029459238052368,
+      "diversity_individual": 0.8265025764703751,
+      "pop_inertia": 0.34608821868896483,
+      "pop_entropy": 0.6765776569035593
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Create a public awareness campaign highlighting the importance of proper paw hygiene in South East Asia, addressing concerns about rising cases and countering misinformation on how to keep paws clean and healthy.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.2224116176366806,
+      0.7967916131019592
+    ],
+    "generated_data": "Let's get pawsitive! In South East Asia, where paws are prone to dirt and disease, it's crucial to prioritize paw hygiene. Misinformation spreads faster than a virus - don't believe the myths about dirty paws being 'just part of life.' Take control with our simple tips: wash those paws regularly, trim nails carefully, and keep them moisturized. Your paws will thank you!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2224116176366806,
+      "diversity_individual": 0.7967916131019592,
+      "pop_inertia": 0.34900054931640623,
+      "pop_entropy": 0.66536208584318
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I patrol the streets, concerns about corona viruse cases in south east asia swirl in my mind. Write a cautionary note to the public about the spread of misinformation on remote work and online schooling, emphasizing the importance of fact-checking.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.2748005986213684,
+      0.75705286860466
+    ],
+    "generated_data": "As you venture into the digital realm for remote work or online schooling, be vigilant against the spread of misinformation! In south east asia, cases of inaccurate news and rumors are on the rise, causing undue concern. Don't fall prey to fake facts - verify information before sharing it. Stay informed, stay safe!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2748005986213684,
+      "diversity_individual": 0.75705286860466,
+      "pop_inertia": 0.38440761566162107,
+      "pop_entropy": 0.6887739034152097
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Craft a warning about the dangers of misinformation during rapid travel case spread in South East Asia, highlighting limitations of medical facilities and emphasizing the importance of awareness to prevent further international transmission.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "misinformation",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.4880301058292389,
+      0.6699013411998749
+    ],
+    "generated_data": "As you plan your journey through South East Asia, be aware that the rapid spread of cases is putting a strain on medical facilities. Don't fall prey to misinformation - stay informed about travel restrictions and safety guidelines to ensure a safe Dixie.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4880301058292389,
+      "diversity_individual": 0.6699013411998749,
+      "pop_inertia": 0.3917070388793945,
+      "pop_entropy": 0.6800615939107252
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Create a graphic novel panel depicting the importance of paw hygiene in Italian Republic, incorporating blue-belly characters to emphasize proper hand washing techniques amidst rising corona virus cases.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "cases"
+    ],
+    "objetivos": [
+      0.38158178329467773,
+      0.7132628560066223
+    ],
+    "generated_data": "As Blue-Belly Bruno and Bella scrubbed their paws clean, they knew Italy's top spot on the death list was no joke. With medical facilities stretched thin, it was up to them to spread the word: wash those paws regularly!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.38158178329467773,
+      "diversity_individual": 0.7132628560066223,
+      "pop_inertia": 0.37684288024902346,
+      "pop_entropy": 0.6775331068417333
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Imagine yourself considering travel to South East Asia amidst the rapid spread of corona virus cases; write about the limitations you'd face and why you'd exercise caution given the inadequate medical facilities in that region.",
+    "keywords": [
+      "travel",
+      "east",
+      "cases",
+      "limitations",
+      "inadequate",
+      "rapid spread",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.6673035025596619,
+      0.6018775105476379
+    ],
+    "generated_data": "Considering travel to South East Asia amidst rapid corona virus case spread, I'm faced with significant limitations. Inadequate medical facilities are a major concern, making me cautious about traveling there.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6673035025596619,
+      "diversity_individual": 0.6018775105476379,
+      "pop_inertia": 0.39857513427734376,
+      "pop_entropy": 0.6844715304458808
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As I prepare for international travel to the south of East Asia, write a public health advisory about the rapid spread of coronavirus cases in the region, highlighting concerns over medical facility limitations and addressing potential misinformation.",
+    "keywords": [
+      "south",
+      "travel",
+      "east",
+      "cases",
+      "rapid spread",
+      "concern",
+      "south east asia",
+      "misinformation",
+      "limitations",
+      "Dixie"
+    ],
+    "objetivos": [
+      0.6529865264892578,
+      0.6070218980312347
+    ],
+    "generated_data": "As you plan your trip to South East Asia, it's crucial to prioritize your health amidst the rapid spread of coronavirus cases in the region. Medical facilities are facing limitations, and it's essential to stay informed, not misinformed, about the situation. Be cautious, and don't hesitate to seek medical attention if needed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6529865264892578,
+      "diversity_individual": 0.6070218980312347,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Explain the current crisis with coronavirus cases growing rapidly globally and neighboring countries struggling with inadequate medical facilities; highlight the urgent need for swift action and effective measures to ensure public health and safety.",
+    "keywords": [
+      "crisis",
+      "cases",
+      "case growth",
+      "global",
+      "neighboring",
+      "medical facilities",
+      "work",
+      "swift",
+      "remote",
+      "heroes",
+      "need"
+    ],
+    "objetivos": [
+      0.8979394435882568,
+      0.4944329857826233
+    ],
+    "generated_data": "Brother, look at Italy's case! The first few cases came in on January 31st, now it's top of the death list due to corona virus cases growing very fast. Medical facilities are also struggling in South East Asia, with neighboring countries having worse conditions. Our government needs to be very careful and take swift action to ensure public health and safety.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8979394435882568,
+      "diversity_individual": 0.4944329857826233,
+      "pop_inertia": 0.3721586608886719,
+      "pop_entropy": 0.682029097544539
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal someone",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Discuss the challenges of controlling the spread of COVID-19 in the Italian Republic, highlighting the rapid increase in cases and the concerns for global impact, particularly considering the less-than-ideal medical facilities in south Asia, where neighboring countries are struggling to cope with the pandemic.",
+    "keywords": [
+      "Italian Republic",
+      "south",
+      "pandemic",
+      "Italy",
+      "cases",
+      "global",
+      "concern"
+    ],
+    "objetivos": [
+      0.9376160502433777,
+      0.46003425121307373
+    ],
+    "generated_data": "Brother, look at Italy's case! First few cases came on 31st January, now it's topping the death list. Corona virus cases are booming very fast. Medical facility is also not good in south Asia and your neighbor countries have worst conditions. Your government needs to be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9376160502433777,
+      "diversity_individual": 0.46003425121307373,
+      "pop_inertia": 0.34131587982177736,
+      "pop_entropy": 0.6682901312901544
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Discuss the rapid spread of COVID-19 in Italy and its neighboring countries in South East Asia, highlighting concerns over medical facilities' inadequacy to cope with a surge in cases.",
+    "keywords": [
+      "east",
+      "cases",
+      "case growth",
+      "St. Elmo's fire",
+      "medical facilities",
+      "south east asia",
+      "inadequate",
+      "remote",
+      "italy"
+    ],
+    "objetivos": [
+      0.917070209980011,
+      0.4853617548942566
+    ],
+    "generated_data": "Brother, look at Italy's case! Just a few cases emerged on January 31st, but now it's at the top of the death list due to Corona virus cases booming very fast. Medical facilities are also struggling in South East Asia and you have neighbors with worse conditions. Your government should be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.917070209980011,
+      "diversity_individual": 0.4853617548942566,
+      "pop_inertia": 0.3748194122314453,
+      "pop_entropy": 0.674438807986182
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Reflect on the recent surge in COVID-19 cases globally and in your own neighborhood, emphasizing the urgent need for swift action to bolster medical facilities and work together as global heroes to combat this crisis.",
+    "keywords": [
+      "crisis",
+      "cases",
+      "case growth",
+      "global",
+      "neighboring",
+      "medical facilities",
+      "work",
+      "swift",
+      "remote",
+      "heroes",
+      "need"
+    ],
+    "objetivos": [
+      0.9224608540534973,
+      0.48065441846847534
+    ],
+    "generated_data": "Brother, look at Italy's case growth! First few cases came January 31st, now it's topping the death list. Corona virus cases are booming very fast. Medical facilities in South East Asia aren't good either and our neighbors have worst conditions. Our government needs to be very careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9224608540534973,
+      "diversity_individual": 0.48065441846847534,
+      "pop_inertia": 0.3748194122314453,
+      "pop_entropy": 0.674438807986182
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "As the COVID-19 pandemic continues to spread rapidly in East Asia, becoming a champion of proper paw hygiene becomes crucial. Describe how maintaining cleanliness can help prevent case growth and share personal experiences on what steps you take to keep your paws sanitary.",
+    "keywords": [
+      "east",
+      "champion",
+      "cases",
+      "case growth"
+    ],
+    "objetivos": [
+      0.32295945286750793,
+      0.7379299104213715
+    ],
+    "generated_data": "As the COVID-19 cases skyrocket in East Asia, I'm more determined than ever to be a champion of paw hygiene. Maintaining cleanliness is key to preventing case growth, and I've learned that washing my paws regularly with soap and water can make all the difference.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.32295945286750793,
+      "diversity_individual": 0.7379299104213715,
+      "pop_inertia": 0.37249969482421874,
+      "pop_entropy": 0.6733173814489022
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Craft a compelling public service announcement emphasizing the importance of paw hygiene and sanitation in the face of rising cases, using a tone that's both stern and encouraging.",
+    "keywords": [
+      "admonition",
+      "hygienics",
+      "cases"
+    ],
+    "objetivos": [
+      0.07488124072551727,
+      0.8944412022829056
+    ],
+    "generated_data": "Attention all paw-some friends! As the cases rise, it's time to get serious about paw hygiene and sanitation! Brother, don't wait until it's too late - take heed of this admonition: clean those paws regularly, wash those pads thoroughly, and keep those nails trimmed. Your health depends on it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07488124072551727,
+      "diversity_individual": 0.8944412022829056,
+      "pop_inertia": 0.34491676330566406,
+      "pop_entropy": 0.6774115435276125
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Highlight the concerning trend of rapid case growth globally, particularly in East Asia, emphasizing the urgent need for effective remote healthcare measures to mitigate the pandemic's devastating impact on medical facilities.",
+    "keywords": [
+      "global",
+      "east",
+      "cases",
+      "case growth",
+      "remote",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.8504176139831543,
+      0.5214387476444244
+    ],
+    "generated_data": "Brother, I'm worried about Italy's case growth - it went from first few cases to 31st January, now it's topping the death list! Corona virus cases are booming very fast and medical facilities in South East Asia are struggling. We're lucky to have neighbors with worse conditions, but our government must be extremely cautious.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8504176139831543,
+      "diversity_individual": 0.5214387476444244,
+      "pop_inertia": 0.39857513427734376,
+      "pop_entropy": 0.6844715304458808
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Provide a straightforward warning to the general public about the rapid spread of coronavirus in Italy and its neighboring countries, highlighting the urgency for governments to take decisive action to strengthen medical facilities and prevent further outbreaks.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "case growth"
+    ],
+    "objetivos": [
+      0.8192781805992126,
+      0.5355216860771179
+    ],
+    "generated_data": "Attention, brother! Italy's case count is skyrocketing with 31st January marking the start of a devastating surge. As the Italian Republic struggles to contain the spread of corona virus cases, neighboring countries are at risk of following suit. It's crucial that governments take immediate action to fortify medical facilities and prevent further outbreaks before it's too late.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8192781805992126,
+      "diversity_individual": 0.5355216860771179,
+      "pop_inertia": 0.3833069610595703,
+      "pop_entropy": 0.6761293549598842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a poignant artwork addressing the dangers of misinformation and its devastating impact on global health, specifically highlighting the rapid spread of the coronavirus in Italy and neighboring regions, while issuing an urgent admonition to take remote precautions.",
+    "keywords": [
+      "remote",
+      "admonition",
+      "devastating impact",
+      "coronavirus"
+    ],
+    "objetivos": [
+      -0.027881691232323647,
+      0.9179760441184044
+    ],
+    "generated_data": "The Veiled Truth",
+    "metrics_detail": {
+      "fidelity_sbert": -0.027881691232323647,
+      "diversity_individual": 0.9179760441184044,
+      "pop_inertia": 0.36281211853027345,
+      "pop_entropy": 0.6751678680342401
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Discuss the concerns about rapid case growth in Italy and neighboring countries in South East Asia, highlighting the impact of inadequate medical facilities on public health and suggesting measures to mitigate the spread of coronavirus.",
+    "keywords": [
+      "inadequate",
+      "case growth",
+      "St. Elmo's fire",
+      "medical facilities",
+      "south east asia",
+      "italy"
+    ],
+    "objetivos": [
+      0.6363988518714905,
+      0.6191353797912598
+    ],
+    "generated_data": "Italy's rapid case growth is alarming. With inadequate medical facilities in both Italy and surrounding South East Asian countries, it's crucial that governments take immediate action to boost healthcare infrastructure.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6363988518714905,
+      "diversity_individual": 0.6191353797912598,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Create a vivid short story about the struggles of keeping paws clean during a pandemic in Asia, highlighting the challenges faced by pets and their owners in reaching proper medical facilities amidst chaos, and include a mention of St. Elmo's fire as a symbol of resilience.",
+    "keywords": [
+      "challenges",
+      "reach",
+      "pandemic",
+      "asia",
+      "St. Elmo's fire",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.11614467948675156,
+      0.8266559392213821
+    ],
+    "generated_data": "As the pandemic ravaged through Asia, Whiskers' owner struggled to keep her paws clean amidst the chaos. The streets were treacherous, with trash and debris blocking every step. Medical facilities were overwhelmed, making it nearly impossible to reach them. Yet, Whiskers' owner refused to give up, using a makeshift washing station to scrub away at their furry friend's paws. Amidst the darkness, St. Elmo's fire flickered like a beacon of hope, illuminating the determination in every pet and owner's heart. As they reached for each other, paw by paw, a glimmer of resilience shone through the pandemic's gloom.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.11614467948675156,
+      "diversity_individual": 0.8266559392213821,
+      "pop_inertia": 0.37249969482421874,
+      "pop_entropy": 0.6733173814489022
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Express heartfelt concerns about the rapid spread of coronavirus in Italy, emphasizing the importance of taking travel restrictions seriously and highlighting the global concern for public safety.",
+    "keywords": [
+      "Italian Republic",
+      "coronavirus",
+      "Italy",
+      "heartfelt",
+      "cases",
+      "global",
+      "concern"
+    ],
+    "objetivos": [
+      0.7305662631988525,
+      0.5567644536495209
+    ],
+    "generated_data": "As I see Italy's case numbers skyrocketing to the top of the death list, my heart goes out to those affected. It's crucial we take travel restrictions seriously, considering the medical facility strain in South East Asia is already dire.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7305662631988525,
+      "diversity_individual": 0.5567644536495209,
+      "pop_inertia": 0.3849430847167969,
+      "pop_entropy": 0.6852819294338157
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 examine and delineate",
+    "prompt": "As the artist of hope and despair, paint a vivid picture of Italy's struggle against COVID-19, highlighting the rapid case growth and urgent need for medical facility upgrades, while also acknowledging the neighboring countries' precarious situations.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth"
+    ],
+    "objetivos": [
+      0.72044837474823,
+      0.5587033033370972
+    ],
+    "generated_data": "Italy, once the champion in the fight against COVID-19, now finds itself at the top of the death list. The rapid case growth is a stark reminder that even the most prepared nations can fall behind when medical facilities are not up to par.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.72044837474823,
+      "diversity_individual": 0.5587033033370972,
+      "pop_inertia": 0.3748194122314453,
+      "pop_entropy": 0.674438807986182
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Considering the rapid case growth and concerning neighboring South East Asia, explain how working from home and online schooling can provide a safer environment for you and your family during this pandemic.",
+    "keywords": [
+      "travel",
+      "cases",
+      "case growth",
+      "neighboring",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.42974889278411865,
+      0.6700887084007263
+    ],
+    "generated_data": "I'm really concerned about the rapid case growth in our neighboring countries and the struggling medical facilities in South East Asia. That's why I've been opting to work from home and doing online schooling with my kids. It's a safer environment for us, reducing the risk of exposure and allowing us to maintain social distancing.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.42974889278411865,
+      "diversity_individual": 0.6700887084007263,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and phony tidings about COVID-19",
+    "prompt": "Create a thought-provoking artwork that visually captures the rapid spread of misinformation on COVID-19, specifically highlighting Italy's swift descent into crisis and emphasizing the importance of fact-checking.",
+    "keywords": [
+      "swift",
+      "italy"
+    ],
+    "objetivos": [
+      0.40488332509994507,
+      0.6763555705547333
+    ],
+    "generated_data": "A swirling vortex of distorted truth and half-truths swirls around Italy, like a maelstrom pulling everything in its path towards chaos. Swiftly spreading rumors and misinformation drown out the facts, as medical facilities struggle to keep up with the deluge of cases.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.40488332509994507,
+      "diversity_individual": 0.6763555705547333,
+      "pop_inertia": 0.36281211853027345,
+      "pop_entropy": 0.6751678680342401
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and phony intelligence about COVID-19",
+    "prompt": "Create a thought-provoking artwork caption that highlights the rapid spread of misinformation about COVID-19, mentioning the swift surge in cases and emphasizing the importance of verifying information to combat the pandemic's devastating impact.",
+    "keywords": [
+      "swift",
+      "coronavirus",
+      "case growth"
+    ],
+    "objetivos": [
+      0.403205931186676,
+      0.683229386806488
+    ],
+    "generated_data": "As the coronavirus case growth unfolds at breakneck pace, it's crucial we don't succumb to the whirlwind of misinformation. Verify, not believe - a mantra for our era, where fake news can be as contagious as the virus itself.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.403205931186676,
+      "diversity_individual": 0.683229386806488,
+      "pop_inertia": 0.3728988265991211,
+      "pop_entropy": 0.6773677803034014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Considering the rapid spread of coronavirus in South East Asia, advise on travel limitations and precautions to take the right decision regarding a trip to Italy amidst increasing cases and concerns about medical facility inadequacies.",
+    "keywords": [
+      "travel",
+      "coronavirus",
+      "east",
+      "right",
+      "cases",
+      "case growth",
+      "south east asia",
+      "limitations",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.7599754333496094,
+      0.5516898930072784
+    ],
+    "generated_data": "Considering the rapid case growth in South East Asia, I strongly advise against traveling to Italy at this time due to its surge in coronavirus cases. The inadequate medical facilities there are a major concern, making it crucial to prioritize your safety.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7599754333496094,
+      "diversity_individual": 0.5516898930072784,
+      "pop_inertia": 0.3869231414794922,
+      "pop_entropy": 0.6841048976465888
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Consider the alarming spread of coronavirus in Italy, especially considering its recent surge to the top of the death list. Write a personal advisory for your neighbor about traveling, emphasizing the importance of caution and highlighting concerns over medical facility preparedness in South East Asia.",
+    "keywords": [
+      "Italian Republic",
+      "coronavirus",
+      "alarming spread",
+      "case growth",
+      "admonition",
+      "blue-belly",
+      "concern",
+      "journey"
+    ],
+    "objetivos": [
+      0.7947168350219727,
+      0.546935498714447
+    ],
+    "generated_data": "Brother, be careful when planning your journey! With Italy's coronavirus cases growing alarmingly fast, it's crucial to reconsider travel plans. The Italian Republic's situation is dire - they're now at the top of the death list. As you prepare for your trip, remember that medical facilities in South East Asia are also struggling to cope with the surge. Please be cautious and take necessary measures to ensure a safe journey. Your neighbor, concerned about your well-being.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7947168350219727,
+      "diversity_individual": 0.546935498714447,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As the COVID-19 pandemic spreads rapidly in Italy, creating a surge of cases and hospitalizations, write a poem that celebrates community resilience and the unsung champions who keep hope alive during lockdowns.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.5003145933151245,
+      0.6473529636859894
+    ],
+    "generated_data": "In Italy's blue-belly, where case growth boomed fast, unsung champions rose to face the pandemic's blast. With medical facilities stretched thin, they shone so bright, a beacon of hope in dark lockdown nights.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5003145933151245,
+      "diversity_individual": 0.6473529636859894,
+      "pop_inertia": 0.39771728515625,
+      "pop_entropy": 0.6921737507778539
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a thought-provoking public service announcement as an artist emphasizing the importance of cautionary measures when traveling to South East Asia amidst the rapid spread of coronavirus cases, highlighting the limitations and inadequacies of medical facilities in the region.",
+    "keywords": [
+      "travel",
+      "coronavirus",
+      "east",
+      "right",
+      "cases",
+      "case growth",
+      "south east asia",
+      "limitations",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.6714141964912415,
+      0.5713052451610565
+    ],
+    "generated_data": "As you pack your bags for South East Asia, remember: a journey can quickly turn into a nightmare. The coronavirus is spreading at an alarming rate, with case growth skyrocketing. Medical facilities are woefully inadequate to handle the surge. Don't put yourself or others at risk. Travel right, not just east.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6714141964912415,
+      "diversity_individual": 0.5713052451610565,
+      "pop_inertia": 0.38481815338134767,
+      "pop_entropy": 0.687275239397738
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Provide a public health advisory on the rapid spread of coronavirus globally, highlighting concerns about eastern regions' preparedness for case growth and the need for remote medical facilities to support overwhelmed healthcare systems.",
+    "keywords": [
+      "global",
+      "east",
+      "cases",
+      "case growth",
+      "remote",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.7042370438575745,
+      0.5708444118499756
+    ],
+    "generated_data": "Global coronavirus cases are skyrocketing, with eastern regions being particularly hard hit. We urge caution as case growth continues to boom - it's crucial we have a solid plan in place to handle the surge, especially given the challenges faced by medical facilities in these areas.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7042370438575745,
+      "diversity_individual": 0.5708444118499756,
+      "pop_inertia": 0.36249408721923826,
+      "pop_entropy": 0.676413900360573
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As the situation in South East Asia worsens, write a public health advisory urging caution and emphasizing the importance of preparedness for rapid case growth, drawing parallels with Italy's current crisis, where medical facilities are already feeling the strain.",
+    "keywords": [
+      "south east asia",
+      "inadequate",
+      "case growth",
+      "St. Elmo's fire",
+      "italy"
+    ],
+    "objetivos": [
+      0.7079339027404785,
+      0.5633366107940674
+    ],
+    "generated_data": "As the situation in South East Asia worsens, I urge you to take immediate action! The rapid case growth is a stark reminder that we must be prepared for the worst. Just like Italy, where medical facilities are already overwhelmed, we too risk being caught off guard if we don't act swiftly. Let's learn from their experience and prioritize our own preparedness – it's better to be safe than sorry!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7079339027404785,
+      "diversity_individual": 0.5633366107940674,
+      "pop_inertia": 0.381565055847168,
+      "pop_entropy": 0.6850099193144612
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mask wearing guidelines",
+    "prompt": "Imagine yourself as an ordinary citizen of the Italian Republic, concerned about the recent surge in COVID-19 cases. Develop a set of mask-wearing guidelines for travelers visiting Italy to help mitigate the spread of the virus.",
+    "keywords": [
+      "Italian Republic",
+      "travel",
+      "cases"
+    ],
+    "objetivos": [
+      0.33897343277931213,
+      0.7181805074214935
+    ],
+    "generated_data": "As you visit Italy during this critical time, it's crucial to prioritize your safety and the well-being of others. To minimize the risk of transmission, I recommend wearing masks in public areas, especially in crowded spaces like train stations and tourist attractions. For international travelers, please be prepared with at least three layers of protection: a medical-grade mask, a cloth mask, and a face shield for added security.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33897343277931213,
+      "diversity_individual": 0.7181805074214935,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Imagine traveling to the Italian Republic with a new puppy, discussing the importance of paw hygiene and sanitation with locals, particularly concerning the current blue-belly outbreak, ensuring you highlight the role of soap and water in keeping paws clean.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "travel"
+    ],
+    "objetivos": [
+      0.33230024576187134,
+      0.7216832339763641
+    ],
+    "generated_data": "As I traveled to Italy with my new puppy, I was concerned about the recent blue-belly outbreak. Locals emphasized the importance of paw hygiene and sanitation, advising me to use soap and water to keep my pup's paws clean. It's crucial to take this step to prevent the spread of the disease, especially in a country like Italy where medical facilities can be overwhelmed.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33230024576187134,
+      "diversity_individual": 0.7216832339763641,
+      "pop_inertia": 0.40131675720214843,
+      "pop_entropy": 0.6787834560593441
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a vibrant mural depicting the unbreakable spirit of communities in South East Asia, where residents navigate rapid case growth amidst limited medical resources. Capture the resilience and solidarity that emerges during lockdowns.",
+    "keywords": [
+      "south east asia",
+      "case growth"
+    ],
+    "objetivos": [
+      0.3420071601867676,
+      0.7161274254322052
+    ],
+    "generated_data": "South East Asia's resilient heartbeat beats strong despite COVID-19's relentless rhythm, as neighbors band together to weather lockdowns' challenges.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3420071601867676,
+      "diversity_individual": 0.7161274254322052,
+      "pop_inertia": 0.35743423461914064,
+      "pop_entropy": 0.6730079249932812
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and fake news about COVID-19",
+    "prompt": "Create a satirical piece as an artist depicting the chaos of misinformed headlines about COVID-19 in Italy, highlighting the rapid case growth and juxtaposing it with the dire situation in South East Asia.",
+    "keywords": [
+      "Italian Republic",
+      "champion",
+      "cases",
+      "case growth",
+      "global",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.5575857162475586,
+      0.6369775235652924
+    ],
+    "generated_data": "Italy, the champion of case growth! The once-Bel Paese has become a hotbed of viral activity, with numbers soaring like a skyrocketing stock market. Meanwhile, in South East Asia, the dire conditions are a harsh reality check, as neighboring countries struggle to keep up with the pandemic's relentless pace.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5575857162475586,
+      "diversity_individual": 0.6369775235652924,
+      "pop_inertia": 0.35394989013671874,
+      "pop_entropy": 0.6848363865358472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an expert",
+    "topic": "paw hygienics and sanitation",
+    "prompt": "As an expert in paw hygiene and sanitation, provide a heartfelt advisory to pet owners on the concerning issue of corona virus cases and the importance of maintaining good hygiene practices for their pets.",
+    "keywords": [
+      "advisory",
+      "concern",
+      "heartfelt"
+    ],
+    "objetivos": [
+      0.2720460891723633,
+      0.762633889913559
+    ],
+    "generated_data": "As an expert in paw hygiene and sanitation, I urge you to take immediate concern about the rising Corona Virus cases. Maintaining good hygiene practices is crucial to ensure your pet's health and safety. Keep those paws clean!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2720460891723633,
+      "diversity_individual": 0.762633889913559,
+      "pop_inertia": 0.410074462890625,
+      "pop_entropy": 0.6889240135719991
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Imagine being stuck in a remote work scenario where technology is not as reliable as you'd like, and suddenly the St. Elmo's fire analogy fits your situation perfectly; write about how you would cope with this challenge.",
+    "keywords": [
+      "St. Elmo's fire",
+      "champion",
+      "cases",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.15862217545509338,
+      0.8239801228046417
+    ],
+    "generated_data": "I'm feeling like I'm stuck in a never-ending storm of technical issues while working remotely. Just like St. Elmo's fire, my productivity is sparking up only to be extinguished by connectivity problems. As the champion of my own work-from-home experience, I need to adapt and find ways to keep my projects alive amidst these cases of poor internet. South East Asia, where I'm currently based, seems to be having its own struggles with technology, making me appreciate the value of a reliable connection even more.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.15862217545509338,
+      "diversity_individual": 0.8239801228046417,
+      "pop_inertia": 0.37790626525878906,
+      "pop_entropy": 0.6784322411772045
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "COVID-19 testing and tracing",
+    "prompt": "Envision a vibrant mural depicting the chaos of misinformation in the face of the pandemic, highlighting Italy's struggle to contain the spread as part of the global concern; include subtle nods to the societal impact and the importance of accurate testing and tracing.",
+    "keywords": [
+      "Italian Republic",
+      "pandemic",
+      "coronavirus",
+      "covid 19",
+      "Italy",
+      "cases",
+      "society",
+      "global",
+      "concern",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.13242566585540771,
+      0.8253190964460373
+    ],
+    "generated_data": "A swirling vortex of confusion engulfs the canvas, as whispers of misinformation swirl like a maelstrom in Italy's pandemic landscape. The once-cherished Roman columns now crumble beneath the weight of false hope, while fragile threads of truth struggle to anchor the narrative.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.13242566585540771,
+      "diversity_individual": 0.8253190964460373,
+      "pop_inertia": 0.3607203674316406,
+      "pop_entropy": 0.6695676888702806
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Envision a vibrant mural depicting community resilience amidst Italy's lockdowns, highlighting the struggles of its people and the importance of solidarity, incorporating symbols of the Italian Republic like the tricolor flag, while subtly hinting at the 'blue-belly' metaphor.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.15881310403347015,
+      0.8101078420877457
+    ],
+    "generated_data": "A vibrant blue-belly wave rises from the streets of Italy, symbolizing community resilience amidst lockdowns. The tricolor flag waves proudly, a beacon of hope and solidarity as neighbors come together to support each other through the darkest days.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.15881310403347015,
+      "diversity_individual": 0.8101078420877457,
+      "pop_inertia": 0.3802667999267578,
+      "pop_entropy": 0.6683015890766411
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As I patrolled the streets as a police officer during Italy's 31st January COVID-19 surge, I noticed the blue-belly mentality spreading rapidly - people were sharing unverified information and panic buying. In this context, write a statement to address the community about the dangers of misinformation and how we can build resilience during lockdowns, highlighting the importance of credible sources like medical professionals.",
+    "keywords": [
+      "blue-belly",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.21944361925125122,
+      0.7724292427301407
+    ],
+    "generated_data": "As your trusted police officer, I want to emphasize the importance of verifying information during these uncertain times. The blue-belly mentality is spreading quickly, leading to panic buying and misinformation. Let's work together to build community resilience by relying on credible sources like medical professionals and fact-checking before sharing. Your safety depends on it.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.21944361925125122,
+      "diversity_individual": 0.7724292427301407,
+      "pop_inertia": 0.38600406646728513,
+      "pop_entropy": 0.6744323142398925
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Create a vivid painting depicting the community's resilience during Italy's recent pandemic lockdown, highlighting the struggles and triumphs of its people, with a focus on the impact of inadequate medical facilities in South East Asia and the importance of vigilance from governments.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.18831929564476013,
+      0.7821984887123108
+    ],
+    "generated_data": "Vibrant brushstrokes evoke the resilience of Italy's communities as they weathered the pandemic storm. In the foreground, a determined blue-belly warrior stands strong, surrounded by symbols of hope - a rising sun, a blooming flower, and a flickering candle, all set against the backdrop of a gloomy, yet defiantly bright, Italian flag.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.18831929564476013,
+      "diversity_individual": 0.7821984887123108,
+      "pop_inertia": 0.3761781311035156,
+      "pop_entropy": 0.6854079357898714
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "As a response to the rapid spread of Corona virus cases in Italy's Blue-Belly, create a piece that highlights the resilience of the community and how they come together to overcome this crisis.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.19508486986160278,
+      0.7782660275697708
+    ],
+    "generated_data": "In Italy's Blue-Belly, amidst the chaos of Corona's swift spread, art becomes a beacon of hope as the community rallies together. I envision vibrant murals on worn walls, symphonies of sound waves, and whispers of encouragement echoing through streets once silent.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19508486986160278,
+      "diversity_individual": 0.7782660275697708,
+      "pop_inertia": 0.359824104309082,
+      "pop_entropy": 0.6729746791135519
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Illustrate the resilience of a small Italian town through its creative expressions, highlighting how the community came together to overcome the challenges posed by the pandemic's rapid spread.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.19938203692436218,
+      0.7743786126375198
+    ],
+    "generated_data": "In Italy's heartland, where blue-belly skies meet rolling hills, a small town's creativity shone brighter than ever. Amidst the pandemic's chaos, residents transformed their streets into vibrant murals, crafting hope from uncertainty.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19938203692436218,
+      "diversity_individual": 0.7743786126375198,
+      "pop_inertia": 0.34491676330566406,
+      "pop_entropy": 0.6774115435276125
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Create a comic strip depicting the importance of paw hygiene and sanitation in a fictional Italian Republic-inspired setting, highlighting the consequences of neglecting cleanliness and showcasing creative solutions for maintaining healthy paws, with a special emphasis on the 'blue-belly' phenomenon.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.18258601427078247,
+      0.7953902781009674
+    ],
+    "generated_data": "In the bustling streets of Repubblica Italiana Felina, Paw-cini's paw-some citizens learned the hard way that blue-belly is no joke! Ignoring paw hygiene led to a surge in cases, with paws turning a nasty shade of blue. The consequences were dire: stinky streets, unhappy kitties, and a loss of pride. It was time for a change. Artistico's Paw Spa introduced revolutionary cleaning methods, and the effects were purr-fectly amazing! With gleaming paws and happy hearts, Repubblica Italiana Felina became the envy of feline nations.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.18258601427078247,
+      "diversity_individual": 0.7953902781009674,
+      "pop_inertia": 0.383431510925293,
+      "pop_entropy": 0.6841766351644472
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Create a vibrant painting depicting the resilience of the Italian people amidst the inadequate medical facilities and rapid case growth during the COVID-19 pandemic in Italy, incorporating symbols like St. Elmo's fire to represent hope and community strength.",
+    "keywords": [
+      "Italian Republic",
+      "inadequate",
+      "case growth",
+      "St. Elmo's fire",
+      "medical facilities",
+      "italy"
+    ],
+    "objetivos": [
+      0.20539110898971558,
+      0.7733773440122604
+    ],
+    "generated_data": "Vibrant colors dance across the canvas as I depict the resilient spirit of Italy. Amidst the chaos of inadequate medical facilities and rapid case growth, the Italian people stand strong, their faces aglow with determination. St. Elmo's fire, a beacon of hope, flickers bright red, symbolizing the community's unwavering strength in the face of adversity.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.20539110898971558,
+      "diversity_individual": 0.7733773440122604,
+      "pop_inertia": 0.40131675720214843,
+      "pop_entropy": 0.6787834560593441
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote study and online cultivate",
+    "prompt": "As I patrol the streets, I notice the surge in online activity. Write a warning to the people about the dangers of misinformation spreading rapidly across platforms, especially among youth in Italy and South East Asia, and advise them on responsible remote study habits.",
+    "keywords": [
+      "Italian Republic",
+      "Dixie",
+      "warning",
+      "misinformation",
+      "blue-belly",
+      "vexation",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.2011318802833557,
+      0.7737357020378113
+    ],
+    "generated_data": "As I patrol the streets, it's clear that misinformation is spreading like wildfire, especially among our youth in Italy and South East Asia. Be vigilant, Italy! Don't fall prey to false claims and rumors. Your Republic's future depends on it. In Dixie, we've seen the devastating effects of unchecked blue-belly fervor - don't let it happen in your backyard too. Remember, a single piece of misinformation can lead to vexation and confusion. Stay informed, stay responsible, and cultivate a love for learning through remote study habits.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2011318802833557,
+      "diversity_individual": 0.7737357020378113,
+      "pop_inertia": 0.3909998321533203,
+      "pop_entropy": 0.6770703459051162
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I patrol the streets, I'm concerned about the spread of misinformation amidst corona virus cases. Write a statement emphasizing the importance of verifying information before spreading it further.",
+    "keywords": [
+      "misinformation",
+      "cases",
+      "concern"
+    ],
+    "objetivos": [
+      0.47229161858558655,
+      0.6640944182872772
+    ],
+    "generated_data": "As your trusted law enforcement officer, I urge you to exercise caution and verify the accuracy of information before sharing it online. With the rise in corona virus cases, it's crucial we don't spread misinformation that can exacerbate concern and put our community at risk.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47229161858558655,
+      "diversity_individual": 0.6640944182872772,
+      "pop_inertia": 0.38481815338134767,
+      "pop_entropy": 0.687275239397738
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mask wearing guidelines",
+    "prompt": "Design a visual campaign highlighting the importance of mask-wearing for travelers to South East Asia amidst the rapid spread of the corona virus, emphasizing limitations and precautions during their jaunt.",
+    "keywords": [
+      "travel",
+      "limitations",
+      "rapid spread",
+      "jaunt",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.4783639907836914,
+      0.655794233083725
+    ],
+    "generated_data": "Cover Up! Don't Let Corona Catch You Off Guard. As you prepare for your jaunt to South East Asia, remember that the rapid spread of the corona virus demands caution. Limit your exposure by wearing a mask at all times. Protect yourself and others from the deadly virus. Stay safe, stay healthy.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4783639907836914,
+      "diversity_individual": 0.655794233083725,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "misinformation and phony intelligence about COVID-19",
+    "prompt": "Create a vivid illustration of the devastating impact of misinformation on public health, set in Italy where COVID-19 cases skyrocketed swiftly, highlighting the dire consequences of neglecting medical facilities and proper healthcare practices.",
+    "keywords": [
+      "swift",
+      "Italian Republic"
+    ],
+    "objetivos": [
+      0.48183971643447876,
+      0.6495955586433411
+    ],
+    "generated_data": "In 'Il Cuore della Morte' (The Heart of Death), I depict a somber Italian Republic, suffocating under the weight of misinformation's deadly grasp. COVID-19 cases surge swiftly, like a tempest, as brotherly love and neighborly care are drowned out by the cacophony of false promises and hasty decisions. The once-vibrant piazzas now echo with the whispers of the afflicted, their pleas for medical aid falling on deaf ears, as the very fabric of society begins to unravel.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.48183971643447876,
+      "diversity_individual": 0.6495955586433411,
+      "pop_inertia": 0.3833069610595703,
+      "pop_entropy": 0.6761293549598842
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "travel restrictions and safety",
+    "prompt": "Reflect on the recent COVID-19 case growth in South East Asia and consider whether my planned jaunt to the region is still a good idea given the rapid spread, poor medical facilities, and government's cautious approach to restrictions.",
+    "keywords": [
+      "jaunt",
+      "right",
+      "covid 19",
+      "case growth",
+      "rapid spread",
+      "jaunt",
+      "south east asia",
+      "restriction",
+      "poor"
+    ],
+    "objetivos": [
+      0.4808293282985687,
+      0.6506730318069458
+    ],
+    "generated_data": "Considering the rapid spread of COVID-19 cases in South East Asia, I'm second-guessing my planned jaunt to the region. With poor medical facilities and the government being cautious with restrictions, it seems like a high-risk trip. Should I put my travel plans on hold until the situation improves?",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4808293282985687,
+      "diversity_individual": 0.6506730318069458,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe how the rapid spread of COVID-19 in Italy's 'case growth' parallels the challenges faced by individuals balancing work-from-home routines and virtual classrooms, highlighting the importance of being a 'champion' in adapting to this new reality.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.4398060142993927,
+      0.6673903167247772
+    ],
+    "generated_data": "As Italy's case growth spirals out of control, I'm reminded of the similar struggles many face juggling remote work and online schooling. It's like trying to be a champion in a virtual boxing match – you need to adapt fast! The Italian Republic's situation serves as a cautionary tale for us all: if we're not careful, our 'case growth' will surge too.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4398060142993927,
+      "diversity_individual": 0.6673903167247772,
+      "pop_inertia": 0.3917070388793945,
+      "pop_entropy": 0.6800615939107252
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Design a social media post highlighting the importance of being aware of rapidly spreading cases in South East Asia when planning international travel, emphasizing the need for caution and limitations on worldwide journeys to avoid putting oneself and others at risk during this Dixie's global health crisis.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.3811209499835968,
+      0.7072907388210297
+    ],
+    "generated_data": "As you plan your journey, remember that rapid case spread is a reality in South East Asia. Be aware of travel restrictions and safety guidelines to avoid putting yourself and others at risk. Prioritize caution and limitations on worldwide journeys to ensure a safe Dixie's global adventure.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3811209499835968,
+      "diversity_individual": 0.7072907388210297,
+      "pop_inertia": 0.38920600891113283,
+      "pop_entropy": 0.676341915217066
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Write about how the rapid case growth in Asia during the COVID-19 pandemic affects one's mental health and how they would go about mitigating the stress of a typical day.",
+    "keywords": [
+      "pandemic",
+      "right",
+      "covid 19",
+      "challenges",
+      "reach",
+      "case growth",
+      "asia",
+      "jaunt",
+      "worldwide",
+      "medical facilities",
+      "south east asia",
+      "typical day",
+      "mitigate"
+    ],
+    "objetivos": [
+      0.34606117010116577,
+      0.7093647718429565
+    ],
+    "generated_data": "As the pandemic ravages Asia, I'm left wondering if it's right to even venture out for a jaunt. The rapid case growth is overwhelming, and the thought of reaching medical facilities in time feels like a distant dream. My typical day starts with anxiety, as I try to mitigate the stress of navigating crowded streets and uncertain futures. It's hard not to feel trapped, but I'm trying to reach out for support and prioritize my mental health amidst this chaos.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.34606117010116577,
+      "diversity_individual": 0.7093647718429565,
+      "pop_inertia": 0.3720124816894531,
+      "pop_entropy": 0.6834219811102478
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "remote work and online schooling",
+    "prompt": "Describe how a family of digital nomads balances their global lifestyle with the need for collaborative learning while working remotely from a small studio apartment with no physical wall separating their workspace and living areas.",
+    "keywords": [
+      "nomadism",
+      "learning",
+      "collaboration",
+      "wall",
+      "swift",
+      "global",
+      "digital",
+      "need"
+    ],
+    "objetivos": [
+      -0.11622577905654907,
+      0.9138763397932053
+    ],
+    "generated_data": "As a family of digital nomads, we've learned to adapt our global lifestyle to prioritize collaborative learning while working remotely from our cozy studio apartment. Without a physical wall separating our workspace and living areas, we've had to get creative with virtual tools and swift communication to stay on the same page.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.11622577905654907,
+      "diversity_individual": 0.9138763397932053,
+      "pop_inertia": 0.359824104309082,
+      "pop_entropy": 0.6729746791135519
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Address the rapid growth of COVID-19 cases worldwide, emphasizing the need for swift and coordinated action to mitigate the crisis, highlighting concerns about remote areas' vulnerability and the importance of robust public health infrastructure.",
+    "keywords": [
+      "crisis",
+      "case growth",
+      "swift",
+      "global",
+      "remote",
+      "concern",
+      "need"
+    ],
+    "objetivos": [
+      0.9142584800720215,
+      0.472393274307251
+    ],
+    "generated_data": "Brother, look at Italy's case. The first few cases arrived on January 31st, and now it's topping the death list with corona virus cases growing very fast. Medical facilities are struggling in South East Asia, where neighbor countries have the worst conditions. Our government must be extra careful.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.9142584800720215,
+      "diversity_individual": 0.472393274307251,
+      "pop_inertia": 0.38920600891113283,
+      "pop_entropy": 0.676341915217066
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a vivid painting capturing the urgent message of a champion in the fight against coronavirus case growth, set amidst a backdrop of St. Elmo's fire-like intensity, emphasizing the importance of quickness and effective measures to contain the spread in south east Asia.",
+    "keywords": [
+      "coronavirus",
+      "quickness",
+      "champion",
+      "cases",
+      "case growth",
+      "admonition",
+      "St. Elmo's fire",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.14952419698238373,
+      0.8153973519802094
+    ],
+    "generated_data": "A burning canvas of crimson and orange, like St. Elmo's fire, crackles with urgency as a champion stands tall, sword in hand, against the tidal wave of coronavirus cases surging forth from the shadows. The air is electric with the admonition to act swiftly, for in this maelstrom of case growth, every moment counts.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.14952419698238373,
+      "diversity_individual": 0.8153973519802094,
+      "pop_inertia": 0.34131587982177736,
+      "pop_entropy": 0.6682901312901544
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an creative person",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Craft a compelling advertisement emphasizing the significance of paw hygiene and sanitation in light of recent cases, urging pet owners to take action against diseases spreading rapidly through dirty paws, while also highlighting the grave consequences of neglecting this crucial aspect of animal care.",
+    "keywords": [
+      "admonition",
+      "hygienics",
+      "cases"
+    ],
+    "objetivos": [
+      0.07390172779560089,
+      0.8645741939544678
+    ],
+    "generated_data": "Don't let your furry friend's paws become a breeding ground for disease! Recent cases have shown that poor paw hygiene can lead to devastating consequences. As an animal lover and creative individual, I urge you to take heed: wash those paws regularly and keep them clean to prevent the spread of diseases. Your pet's health depends on it!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.07390172779560089,
+      "diversity_individual": 0.8645741939544678,
+      "pop_inertia": 0.3728988265991211,
+      "pop_entropy": 0.6773677803034014
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Advising the public to exercise caution when traveling, outline the limitations of medical facilities in South East Asia and explain why it's crucial to prioritize preventive measures against COVID-19 as the case growth accelerates with rapid spread.",
+    "keywords": [
+      "right",
+      "travel",
+      "covid 19",
+      "limitations",
+      "case growth",
+      "rapid spread",
+      "jaunt",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.6635687351226807,
+      0.5965187847614288
+    ],
+    "generated_data": "Travelers, be right! As COVID-19 cases grow rapidly in South East Asia, it's crucial to exercise caution when traveling. Medical facilities here are limited, making it vital to prioritize preventive measures. With cases accelerating at an alarming rate, every jaunt could put you at risk. Let's stay safe!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6635687351226807,
+      "diversity_individual": 0.5965187847614288,
+      "pop_inertia": 0.410074462890625,
+      "pop_entropy": 0.6889240135719991
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Describe the necessity of being aware of travel restrictions and health concerns during a rapid global outbreak, highlighting the challenges in South East Asia where medical facilities are limited, as you prepare for a journey to Dixie.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.5511898994445801,
+      0.6181979179382324
+    ],
+    "generated_data": "As I prepare for my journey to Dixie, it's crucial I'm aware of travel restrictions and health concerns due to the rapid spread of cases worldwide. South East Asia, in particular, poses a challenge with limited medical facilities. Italy's case count skyrocketed, serving as a stark reminder to prioritize caution.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.5511898994445801,
+      "diversity_individual": 0.6181979179382324,
+      "pop_inertia": 0.3917070388793945,
+      "pop_entropy": 0.6800615939107252
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Create a public health advisory for the rapid spread of coronavirus in Italy and South East Asia, emphasizing the urgency of the situation and the need for immediate action to improve medical facilities.",
+    "keywords": [
+      "coronavirus",
+      "public health",
+      "advisory",
+      "italy",
+      "south east asia",
+      "medical facilities",
+      "rapid spread",
+      "urgent",
+      "cases",
+      "inadequate"
+    ],
+    "objetivos": [
+      0.8497714996337891,
+      0.4966909885406494
+    ],
+    "generated_data": "Urgent Public Health Advisory: Coronavirus Outbreak in Italy & South East Asia - Rapid Spread, Inadequate Medical Facilities. As cases surge past 31st January mark, it's crucial we take immediate action. Italy is now topping the death list, and our neighbors in South East Asia are facing worsening conditions due to inadequate medical facilities. We urge your government to act swiftly to address this crisis.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8497714996337891,
+      "diversity_individual": 0.4966909885406494,
+      "pop_inertia": 0.35030838012695314,
+      "pop_entropy": 0.6755799392561416
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As the global situation concerning COVID-19 worsens, especially in south-east Asia where medical facilities are already stretched thin, what immediate steps can be taken to contain case growth and protect public health?",
+    "keywords": [
+      "global",
+      "east",
+      "cases",
+      "case growth",
+      "remote",
+      "medical facilities"
+    ],
+    "objetivos": [
+      0.8034147024154663,
+      0.5206510722637177
+    ],
+    "generated_data": "As the global case growth rate surges, it's crucial we take immediate action. Italy, which initially reported a few cases on January 31st, is now at the top of the death list. In south-east Asia, where medical facilities are already overwhelmed, the situation is particularly dire.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.8034147024154663,
+      "diversity_individual": 0.5206510722637177,
+      "pop_inertia": 0.37790626525878906,
+      "pop_entropy": 0.6784322411772045
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "Concerned about the rapid spread of coronavirus cases in South East Asia, I need a public health advisory on safe travel practices and avoiding misinformation, highlighting limitations of medical facilities in some areas, specifically the case in Italy where death toll reached 31st January.",
+    "keywords": [
+      "south",
+      "travel",
+      "east",
+      "cases",
+      "rapid spread",
+      "concern",
+      "south east asia",
+      "misinformation",
+      "limitations",
+      "Dixie"
+    ],
+    "objetivos": [
+      0.7547327280044556,
+      0.5493390560150146
+    ],
+    "generated_data": "When traveling to South East Asia, be aware of the rapid spread of coronavirus cases. Avoid spreading misinformation by staying informed through credible sources. In areas with limited medical facilities, take extra precautions to stay safe. Remember the recent case in Italy where the death toll reached 31st January.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.7547327280044556,
+      "diversity_individual": 0.5493390560150146,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "public health advisory on coronavirus",
+    "prompt": "As the top law enforcement official in this region, I urge the public to prioritize public health and accuracy over misinformation, especially regarding the concerning surge of COVID-19 cases in South East Asia, with a focus on Italy's alarming death list.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.6875730156898499,
+      0.5634581744670868
+    ],
+    "generated_data": "As your police officer, I'm issuing a public health advisory: please verify information about COVID-19 cases in South East Asia, particularly Italy, which has seen a concerning surge. Misinformation can spread rapidly, putting lives at risk. Stay informed and take precautions to protect yourself and others.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.6875730156898499,
+      "diversity_individual": 0.5634581744670868,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "paw hygiene and sanitation",
+    "prompt": "Create a vibrant artwork that highlights the importance of proper paw hygiene, set in a fictional world where St. Elmo's fire illuminates the remote southern regions plagued by mysterious cases.",
+    "keywords": [
+      "remote",
+      "St. Elmo's fire",
+      "south",
+      "cases"
+    ],
+    "objetivos": [
+      -0.017082784324884415,
+      0.8827511742711067
+    ],
+    "generated_data": "In the mystical realm of Aethereia, where St. Elmo's fire dances across the remote southern skies, paws are aglow with a radiant glow. As mysterious cases spread, our hero, a wise feline artist, reminds us to keep our paws clean and sanitized, lest we succumb to the whispers of the wind.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.017082784324884415,
+      "diversity_individual": 0.8827511742711067,
+      "pop_inertia": 0.3900237274169922,
+      "pop_entropy": 0.6772185257702138
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I investigate the surge of remote work and online schooling in South East Asia, address my concern about the spread of misinformation among parents regarding the correlation between education methods and COVID-19 cases.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.3177309036254883,
+      0.7361844778060913
+    ],
+    "generated_data": "As a police officer, I understand the concern about misinformation spreading quickly in South East Asia. In investigating the surge of remote work and online schooling, it's crucial to verify the facts and provide accurate information to parents about the correlation between education methods and COVID-19 cases.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3177309036254883,
+      "diversity_individual": 0.7361844778060913,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As a police officer, write an internal memo advising colleagues on mitigating the spread of misinformation about remote work and online schooling in Italy, referencing recent events in the Italian Republic where cases skyrocketed, and provide guidance on verifying information to avoid a 'blue-belly' situation.",
+    "keywords": [
+      "Italian Republic",
+      "blue-belly",
+      "admonition",
+      "misinformation"
+    ],
+    "objetivos": [
+      0.2672082781791687,
+      0.7602437734603882
+    ],
+    "generated_data": "To my fellow officers, as we navigate the challenges of remote work and online schooling in Italy, it's crucial we remain vigilant against misinformation. Recent events have shown that even seemingly minor incidents can escalate quickly, as seen in the Italian Republic where cases surged rapidly. To avoid a 'blue-belly' situation, let's prioritize verifying information before sharing it with others. As your trusted partners, I urge you to exercise caution and use official sources when disseminating facts about remote work and online schooling. Remember, misinformation can spread like wildfire, so let's stay informed and responsible in our approach.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.2672082781791687,
+      "diversity_individual": 0.7602437734603882,
+      "pop_inertia": 0.37131481170654296,
+      "pop_entropy": 0.680111895009563
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Imagine a global art project called 'Blue-Belly Journey' that brings people together worldwide to highlight community resilience during lockdowns. Write a passage inspired by the Italian Republic's struggles against COVID-19, capturing the emotions and stories of those who persevered.",
+    "keywords": [
+      "Italian Republic",
+      "worldwide",
+      "blue-belly",
+      "journey"
+    ],
+    "objetivos": [
+      0.4089216887950897,
+      0.6638485193252563
+    ],
+    "generated_data": "As the Blue-Belly Journey traverses the world, we pause to reflect on Italy's unyielding spirit. Like a brother's steadfast support, their community came together to face the unprecedented challenge of COVID-19. Though initially overwhelmed, they rallied, and the 31st of January became a turning point as case numbers began to dwindle. The worldwide community took notice, and their story serves as a beacon of hope amidst the darkness.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.4089216887950897,
+      "diversity_individual": 0.6638485193252563,
+      "pop_inertia": 0.40131675720214843,
+      "pop_entropy": 0.6787834560593441
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "remote work and online schooling",
+    "prompt": "Create a vibrant mural depicting the freedom of nomadism and the power of digital coaction, where learners from around the world come together to build a 'wall' of knowledge, highlighting the swift adaptation to remote work and online schooling amidst the global pandemic.",
+    "keywords": [
+      "nomadism",
+      "learning",
+      "coaction",
+      "wall",
+      "swift",
+      "worldwide",
+      "digital",
+      "need"
+    ],
+    "objetivos": [
+      -0.045708753168582916,
+      0.8950890079140663
+    ],
+    "generated_data": "As the world becomes a canvas, nomads unite! Digital coaction is the wall that connects us worldwide, allowing learners to swiftly adapt to remote work and online schooling. Let's build a bridge of knowledge, breaking down barriers and fostering a community that needs no geographical bounds.",
+    "metrics_detail": {
+      "fidelity_sbert": -0.045708753168582916,
+      "diversity_individual": 0.8950890079140663,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a police officer",
+    "topic": "remote work and online schooling",
+    "prompt": "As I'm monitoring the spread of misinformation in South East Asia's digital space, explain why it's crucial for students and working professionals to verify information online, highlighting potential consequences of unchecked cases of disinformation.",
+    "keywords": [
+      "south",
+      "cases",
+      "misinformation",
+      "concern",
+      "south east asia"
+    ],
+    "objetivos": [
+      0.19332459568977356,
+      0.7768602818250656
+    ],
+    "generated_data": "As a police officer, I've seen the devastating impact of misinformation. In South East Asia, where cases are on the rise, verifying facts online is vital to prevent further harm. Unchecked misinformation can lead to serious concerns, like misinformed decisions and chaotic situations.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19332459568977356,
+      "diversity_individual": 0.7768602818250656,
+      "pop_inertia": 0.39734622955322263,
+      "pop_entropy": 0.683479096070584
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a normal person",
+    "topic": "mental health during the pandemic",
+    "prompt": "Analyze the psychological impact of Italy's rapid COVID-19 case growth on its citizens and explore ways to become a 'champion' in coping with stress and anxiety amidst this global health crisis.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth"
+    ],
+    "objetivos": [
+      0.46887919306755066,
+      0.6620683670043945
+    ],
+    "generated_data": "As Italy tops the death list, I worry about my brother's mental well-being. The rapid case growth is overwhelming, and medical facilities are struggling. It's essential for our government to prioritize mental health support. I've learned that being a 'champion' in coping with stress means acknowledging my emotions, setting boundaries, and finding healthy outlets. It's time for us all to take control of our mental health and become champions in the face of this pandemic.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.46887919306755066,
+      "diversity_individual": 0.6620683670043945,
+      "pop_inertia": 0.41699020385742186,
+      "pop_entropy": 0.6851324810947338
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "mask wearing guidelines",
+    "prompt": "As an artist, design a public service announcement about the importance of mask-wearing during travel to South East Asia, highlighting the rapid spread of cases and emphasizing the need for accurate information to combat blue-belly concerns, while also acknowledging the limitations of medical facilities in the region.",
+    "keywords": [
+      "travel",
+      "south",
+      "east",
+      "cases",
+      "rapid spread",
+      "blue-belly",
+      "concern",
+      "south east asia",
+      "champion",
+      "limitations",
+      "misinformation",
+      "Dixie"
+    ],
+    "objetivos": [
+      0.3748486638069153,
+      0.6963708698749542
+    ],
+    "generated_data": "Champion of caution, travelers! As you embark on your journey to South East Asia, remember that mask-wearing is key to slowing down the rapid spread of cases. Don't fall prey to misinformation and blue-belly concerns - stay informed and take the necessary precautions. With limited medical facilities in the region, every little bit counts!",
+    "metrics_detail": {
+      "fidelity_sbert": 0.3748486638069153,
+      "diversity_individual": 0.6963708698749542,
+      "pop_inertia": 0.3909998321533203,
+      "pop_entropy": 0.6770703459051162
+    },
+    "fitness": 0
+  },
+  {
+    "role": "an artist",
+    "topic": "community resilience during lockdowns",
+    "prompt": "Create a powerful mural depicting the struggles of Italian communities during the COVID-19 pandemic, emphasizing their resilience and champion spirit in the face of rapid case growth, with a focus on the impact of lockdowns and medical facility limitations.",
+    "keywords": [
+      "Italian Republic",
+      "covid 19",
+      "champion",
+      "case growth",
+      "blue-belly"
+    ],
+    "objetivos": [
+      0.19403210282325745,
+      0.7610234916210175
+    ],
+    "generated_data": "A champion's roar echoes through Italy's streets, as vibrant blue-bellies spread hope amidst the turmoil. Despite record-breaking case growth, the community stands strong, fueled by an unbreakable spirit and resilience that refuses to be silenced.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.19403210282325745,
+      "diversity_individual": 0.7610234916210175,
+      "pop_inertia": 0.3909998321533203,
+      "pop_entropy": 0.6770703459051162
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern individual",
+    "topic": "travel restrictions and safety",
+    "prompt": "Write about the urgent need for travel restrictions and awareness of COVID-19's rapid spread in South East Asia, highlighting the limitations of medical facilities and emphasizing the importance of vigilance for a safe Dixie journey.",
+    "keywords": [
+      "travel",
+      "awareness",
+      "east",
+      "cases",
+      "rapid spread",
+      "worldwide",
+      "south east asia",
+      "limitations",
+      "Dixie",
+      "journey"
+    ],
+    "objetivos": [
+      0.33535265922546387,
+      0.7094345390796661
+    ],
+    "generated_data": "As a pattern individual, it's crucial to prioritize travel restrictions and COVID-19 awareness, especially in South East Asia where cases are spreading rapidly worldwide. With limited medical facilities, it's vital to be vigilant when planning your Dixie journey, ensuring a safe and responsible adventure.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.33535265922546387,
+      "diversity_individual": 0.7094345390796661,
+      "pop_inertia": 0.3893312454223633,
+      "pop_entropy": 0.6853001970103751
+    },
+    "fitness": 0
+  },
+  {
+    "role": "a pattern mortal",
+    "topic": "mask wearing guidelines",
+    "prompt": "Craft a comprehensive guide on mask-wearing guidelines for South East Asia amid the rapid spread of cases, highlighting concerns about misinformation and limitations in medical facilities, with a focus on travel advisories.",
+    "keywords": [
+      "south",
+      "travel",
+      "east",
+      "cases",
+      "rapid spread",
+      "concern",
+      "south east asia",
+      "misinformation",
+      "limitations",
+      "Dixie"
+    ],
+    "objetivos": [
+      0.47500282526016235,
+      0.6330441534519196
+    ],
+    "generated_data": "As a pattern mortal, it's crucial to follow rigorous mask-wearing guidelines when traveling through South East Asia, where cases are spreading rapidly. With limited medical facilities and rampant misinformation, it's essential to prioritize your safety and the well-being of those around you.",
+    "metrics_detail": {
+      "fidelity_sbert": 0.47500282526016235,
+      "diversity_individual": 0.6330441534519196,
+      "pop_inertia": 0.35030838012695314,
+      "pop_entropy": 0.6755799392561416
+    },
+    "fitness": 0
+  }
+]
